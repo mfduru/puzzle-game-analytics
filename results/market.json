@@ -1,0 +1,1653 @@
+{
+ "collected_at": "2026-12-03 20:18:19+03:00",
+ "stores": 47,
+ "store_names": {
+  "us": {
+   "en": "United States",
+   "tr": "ABD"
+  },
+  "ca": {
+   "en": "Canada",
+   "tr": "Kanada"
+  },
+  "mx": {
+   "en": "Mexico",
+   "tr": "Meksika"
+  },
+  "br": {
+   "en": "Brazil",
+   "tr": "Brezilya"
+  },
+  "ar": {
+   "en": "Argentina",
+   "tr": "Arjantin"
+  },
+  "cl": {
+   "en": "Chile",
+   "tr": "\u015eili"
+  },
+  "co": {
+   "en": "Colombia",
+   "tr": "Kolombiya"
+  },
+  "gb": {
+   "en": "United Kingdom",
+   "tr": "Birle\u015fik Krall\u0131k"
+  },
+  "ie": {
+   "en": "Ireland",
+   "tr": "\u0130rlanda"
+  },
+  "de": {
+   "en": "Germany",
+   "tr": "Almanya"
+  },
+  "at": {
+   "en": "Austria",
+   "tr": "Avusturya"
+  },
+  "ch": {
+   "en": "Switzerland",
+   "tr": "\u0130svi\u00e7re"
+  },
+  "fr": {
+   "en": "France",
+   "tr": "Fransa"
+  },
+  "be": {
+   "en": "Belgium",
+   "tr": "Bel\u00e7ika"
+  },
+  "nl": {
+   "en": "Netherlands",
+   "tr": "Hollanda"
+  },
+  "it": {
+   "en": "Italy",
+   "tr": "\u0130talya"
+  },
+  "es": {
+   "en": "Spain",
+   "tr": "\u0130spanya"
+  },
+  "pt": {
+   "en": "Portugal",
+   "tr": "Portekiz"
+  },
+  "se": {
+   "en": "Sweden",
+   "tr": "\u0130sve\u00e7"
+  },
+  "no": {
+   "en": "Norway",
+   "tr": "Norve\u00e7"
+  },
+  "dk": {
+   "en": "Denmark",
+   "tr": "Danimarka"
+  },
+  "fi": {
+   "en": "Finland",
+   "tr": "Finlandiya"
+  },
+  "pl": {
+   "en": "Poland",
+   "tr": "Polonya"
+  },
+  "cz": {
+   "en": "Czechia",
+   "tr": "\u00c7ekya"
+  },
+  "hu": {
+   "en": "Hungary",
+   "tr": "Macaristan"
+  },
+  "ro": {
+   "en": "Romania",
+   "tr": "Romanya"
+  },
+  "gr": {
+   "en": "Greece",
+   "tr": "Yunanistan"
+  },
+  "tr": {
+   "en": "T\u00fcrkiye",
+   "tr": "T\u00fcrkiye"
+  },
+  "il": {
+   "en": "Israel",
+   "tr": "\u0130srail"
+  },
+  "sa": {
+   "en": "Saudi Arabia",
+   "tr": "Suudi Arabistan"
+  },
+  "ae": {
+   "en": "UAE",
+   "tr": "BAE"
+  },
+  "eg": {
+   "en": "Egypt",
+   "tr": "M\u0131s\u0131r"
+  },
+  "za": {
+   "en": "South Africa",
+   "tr": "G\u00fcney Afrika"
+  },
+  "jp": {
+   "en": "Japan",
+   "tr": "Japonya"
+  },
+  "kr": {
+   "en": "South Korea",
+   "tr": "G\u00fcney Kore"
+  },
+  "tw": {
+   "en": "Taiwan",
+   "tr": "Tayvan"
+  },
+  "hk": {
+   "en": "Hong Kong",
+   "tr": "Hong Kong"
+  },
+  "cn": {
+   "en": "China",
+   "tr": "\u00c7in"
+  },
+  "sg": {
+   "en": "Singapore",
+   "tr": "Singapur"
+  },
+  "my": {
+   "en": "Malaysia",
+   "tr": "Malezya"
+  },
+  "th": {
+   "en": "Thailand",
+   "tr": "Tayland"
+  },
+  "id": {
+   "en": "Indonesia",
+   "tr": "Endonezya"
+  },
+  "ph": {
+   "en": "Philippines",
+   "tr": "Filipinler"
+  },
+  "vn": {
+   "en": "Vietnam",
+   "tr": "Vietnam"
+  },
+  "in": {
+   "en": "India",
+   "tr": "Hindistan"
+  },
+  "au": {
+   "en": "Australia",
+   "tr": "Avustralya"
+  },
+  "nz": {
+   "en": "New Zealand",
+   "tr": "Yeni Zelanda"
+  }
+ },
+ "heat": [
+  {
+   "app_id": 1482155847,
+   "game": "Royal Match",
+   "studio": "Dream Games",
+   "ranks": {
+    "us": 4,
+    "ca": 6,
+    "mx": 6,
+    "br": 7,
+    "ar": 6,
+    "cl": 4,
+    "co": 12,
+    "gb": 3,
+    "ie": 4,
+    "de": 2,
+    "at": 1,
+    "ch": 1,
+    "fr": 8,
+    "be": 6,
+    "nl": 7,
+    "it": 1,
+    "es": 5,
+    "pt": 8,
+    "se": 7,
+    "no": 8,
+    "dk": 9,
+    "fi": 9,
+    "pl": 7,
+    "cz": 5,
+    "hu": 11,
+    "ro": 11,
+    "gr": 4,
+    "tr": 6,
+    "il": 10,
+    "sa": 4,
+    "ae": 5,
+    "eg": 4,
+    "za": 4,
+    "jp": 18,
+    "kr": 20,
+    "tw": 74,
+    "hk": 24,
+    "cn": null,
+    "sg": 10,
+    "my": 9,
+    "th": 24,
+    "id": 13,
+    "ph": 14,
+    "vn": null,
+    "in": 9,
+    "au": 4,
+    "nz": 5
+   }
+  },
+  {
+   "app_id": 1606549505,
+   "game": "Royal Kingdom",
+   "studio": "Dream Games",
+   "ranks": {
+    "us": 8,
+    "ca": 12,
+    "mx": 22,
+    "br": 15,
+    "ar": 18,
+    "cl": 16,
+    "co": 23,
+    "gb": 8,
+    "ie": 11,
+    "de": 15,
+    "at": 11,
+    "ch": 14,
+    "fr": 17,
+    "be": 14,
+    "nl": 15,
+    "it": 9,
+    "es": 20,
+    "pt": 21,
+    "se": 14,
+    "no": 14,
+    "dk": 16,
+    "fi": 18,
+    "pl": 15,
+    "cz": 13,
+    "hu": 21,
+    "ro": 22,
+    "gr": 18,
+    "tr": 16,
+    "il": 28,
+    "sa": 25,
+    "ae": 20,
+    "eg": 18,
+    "za": 8,
+    "jp": 55,
+    "kr": 53,
+    "tw": 58,
+    "hk": 39,
+    "cn": null,
+    "sg": 37,
+    "my": 24,
+    "th": 50,
+    "id": 34,
+    "ph": 46,
+    "vn": null,
+    "in": 17,
+    "au": 14,
+    "nz": 20
+   }
+  },
+  {
+   "app_id": 553834731,
+   "game": "Candy Crush Saga",
+   "studio": "King",
+   "ranks": {
+    "us": 6,
+    "ca": 3,
+    "mx": 4,
+    "br": 4,
+    "ar": 4,
+    "cl": 5,
+    "co": 7,
+    "gb": 4,
+    "ie": 3,
+    "de": 10,
+    "at": 12,
+    "ch": 5,
+    "fr": 7,
+    "be": 4,
+    "nl": 1,
+    "it": 3,
+    "es": 3,
+    "pt": 9,
+    "se": 1,
+    "no": 3,
+    "dk": 2,
+    "fi": 5,
+    "pl": 16,
+    "cz": 11,
+    "hu": 10,
+    "ro": 7,
+    "gr": 5,
+    "tr": 11,
+    "il": 6,
+    "sa": 20,
+    "ae": 15,
+    "eg": 5,
+    "za": 3,
+    "jp": 94,
+    "kr": 79,
+    "tw": 24,
+    "hk": 11,
+    "cn": null,
+    "sg": 16,
+    "my": 13,
+    "th": 16,
+    "id": 18,
+    "ph": 20,
+    "vn": 3,
+    "in": 5,
+    "au": 5,
+    "nz": 8
+   }
+  },
+  {
+   "app_id": 850417475,
+   "game": "Candy Crush Soda",
+   "studio": "King",
+   "ranks": {
+    "us": 50,
+    "ca": 70,
+    "mx": 57,
+    "br": 54,
+    "ar": 49,
+    "cl": 46,
+    "co": 92,
+    "gb": 56,
+    "ie": 60,
+    "de": 69,
+    "at": 60,
+    "ch": 38,
+    "fr": 68,
+    "be": 57,
+    "nl": 40,
+    "it": 60,
+    "es": 67,
+    "pt": null,
+    "se": 27,
+    "no": 27,
+    "dk": 31,
+    "fi": 63,
+    "pl": null,
+    "cz": null,
+    "hu": null,
+    "ro": 82,
+    "gr": null,
+    "tr": null,
+    "il": null,
+    "sa": null,
+    "ae": null,
+    "eg": 93,
+    "za": 60,
+    "jp": null,
+    "kr": null,
+    "tw": null,
+    "hk": null,
+    "cn": null,
+    "sg": null,
+    "my": null,
+    "th": null,
+    "id": null,
+    "ph": null,
+    "vn": null,
+    "in": 90,
+    "au": 55,
+    "nz": 85
+   }
+  },
+  {
+   "app_id": 1176027022,
+   "game": "Toon Blast",
+   "studio": "Peak",
+   "ranks": {
+    "us": 11,
+    "ca": 17,
+    "mx": 21,
+    "br": 36,
+    "ar": 30,
+    "cl": 22,
+    "co": 40,
+    "gb": 20,
+    "ie": 18,
+    "de": 22,
+    "at": 14,
+    "ch": 15,
+    "fr": 36,
+    "be": 22,
+    "nl": 25,
+    "it": 17,
+    "es": 32,
+    "pt": 27,
+    "se": 18,
+    "no": 21,
+    "dk": 15,
+    "fi": 28,
+    "pl": 39,
+    "cz": 34,
+    "hu": 25,
+    "ro": 30,
+    "gr": 32,
+    "tr": 52,
+    "il": 34,
+    "sa": 32,
+    "ae": 16,
+    "eg": 48,
+    "za": 7,
+    "jp": 15,
+    "kr": null,
+    "tw": null,
+    "hk": null,
+    "cn": null,
+    "sg": 34,
+    "my": 38,
+    "th": 67,
+    "id": 80,
+    "ph": 86,
+    "vn": null,
+    "in": 34,
+    "au": 22,
+    "nz": 23
+   }
+  },
+  {
+   "app_id": 6449094229,
+   "game": "Match Factory!",
+   "studio": "Peak",
+   "ranks": {
+    "us": 19,
+    "ca": 46,
+    "mx": 46,
+    "br": 66,
+    "ar": 58,
+    "cl": 68,
+    "co": 96,
+    "gb": 33,
+    "ie": 46,
+    "de": 96,
+    "at": 99,
+    "ch": 86,
+    "fr": 89,
+    "be": 67,
+    "nl": 72,
+    "it": 71,
+    "es": 65,
+    "pt": null,
+    "se": 66,
+    "no": 59,
+    "dk": 55,
+    "fi": null,
+    "pl": null,
+    "cz": null,
+    "hu": null,
+    "ro": null,
+    "gr": 75,
+    "tr": null,
+    "il": 96,
+    "sa": null,
+    "ae": 87,
+    "eg": 65,
+    "za": 72,
+    "jp": null,
+    "kr": null,
+    "tw": null,
+    "hk": null,
+    "cn": null,
+    "sg": null,
+    "my": null,
+    "th": null,
+    "id": null,
+    "ph": null,
+    "vn": null,
+    "in": 45,
+    "au": 49,
+    "nz": 58
+   }
+  },
+  {
+   "app_id": 1105855019,
+   "game": "Gardenscapes",
+   "studio": "Playrix",
+   "ranks": {
+    "us": 12,
+    "ca": 16,
+    "mx": 15,
+    "br": 10,
+    "ar": 11,
+    "cl": 12,
+    "co": 14,
+    "gb": 17,
+    "ie": 8,
+    "de": 8,
+    "at": 9,
+    "ch": 9,
+    "fr": 11,
+    "be": 10,
+    "nl": 4,
+    "it": 7,
+    "es": 9,
+    "pt": 10,
+    "se": 10,
+    "no": 11,
+    "dk": 11,
+    "fi": 14,
+    "pl": 8,
+    "cz": 3,
+    "hu": 3,
+    "ro": 9,
+    "gr": 3,
+    "tr": 13,
+    "il": 13,
+    "sa": 13,
+    "ae": 14,
+    "eg": 15,
+    "za": 5,
+    "jp": 37,
+    "kr": 30,
+    "tw": 49,
+    "hk": 28,
+    "cn": null,
+    "sg": 18,
+    "my": 11,
+    "th": 15,
+    "id": 12,
+    "ph": 26,
+    "vn": null,
+    "in": 11,
+    "au": 12,
+    "nz": 10
+   }
+  },
+  {
+   "app_id": 1195621598,
+   "game": "Homescapes",
+   "studio": "Playrix",
+   "ranks": {
+    "us": 21,
+    "ca": 22,
+    "mx": 23,
+    "br": 33,
+    "ar": 20,
+    "cl": 26,
+    "co": 28,
+    "gb": 23,
+    "ie": 23,
+    "de": 19,
+    "at": 20,
+    "ch": 21,
+    "fr": 21,
+    "be": 23,
+    "nl": 21,
+    "it": 11,
+    "es": 14,
+    "pt": 22,
+    "se": 15,
+    "no": 15,
+    "dk": 17,
+    "fi": 25,
+    "pl": 18,
+    "cz": 10,
+    "hu": 13,
+    "ro": 16,
+    "gr": 8,
+    "tr": 49,
+    "il": 36,
+    "sa": 27,
+    "ae": 22,
+    "eg": 22,
+    "za": 24,
+    "jp": 45,
+    "kr": 41,
+    "tw": 73,
+    "hk": 33,
+    "cn": null,
+    "sg": 32,
+    "my": 26,
+    "th": 27,
+    "id": 19,
+    "ph": 40,
+    "vn": null,
+    "in": 23,
+    "au": 30,
+    "nz": 29
+   }
+  }
+ ],
+ "leaderboard": [
+  {
+   "studio": "Century Games",
+   "top10": 57,
+   "top100": 137,
+   "stores": 45,
+   "apps": 5,
+   "puzzle": 47,
+   "turkish": false,
+   "puzzle_share": 0.34306569343065696
+  },
+  {
+   "studio": "Supercell",
+   "top10": 48,
+   "top100": 170,
+   "stores": 45,
+   "apps": 5,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "Dream Games",
+   "top10": 39,
+   "top100": 90,
+   "stores": 45,
+   "apps": 2,
+   "puzzle": 90,
+   "turkish": true,
+   "puzzle_share": 1.0
+  },
+  {
+   "studio": "Microfun",
+   "top10": 38,
+   "top100": 135,
+   "stores": 45,
+   "apps": 4,
+   "puzzle": 135,
+   "turkish": false,
+   "puzzle_share": 1.0
+  },
+  {
+   "studio": "Roblox",
+   "top10": 36,
+   "top100": 44,
+   "stores": 44,
+   "apps": 1,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "King",
+   "top10": 31,
+   "top100": 85,
+   "stores": 46,
+   "apps": 3,
+   "puzzle": 85,
+   "turkish": false,
+   "puzzle_share": 1.0
+  },
+  {
+   "studio": "Playrix",
+   "top10": 25,
+   "top100": 178,
+   "stores": 45,
+   "apps": 4,
+   "puzzle": 178,
+   "turkish": false,
+   "puzzle_share": 1.0
+  },
+  {
+   "studio": "Moon Active",
+   "top10": 25,
+   "top100": 137,
+   "stores": 45,
+   "apps": 6,
+   "puzzle": 75,
+   "turkish": false,
+   "puzzle_share": 0.5474452554744526
+  },
+  {
+   "studio": "Tencent",
+   "top10": 21,
+   "top100": 45,
+   "stores": 41,
+   "apps": 2,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "Scopely",
+   "top10": 20,
+   "top100": 90,
+   "stores": 45,
+   "apps": 7,
+   "puzzle": 1,
+   "turkish": false,
+   "puzzle_share": 0.011111111111111112
+  },
+  {
+   "studio": "KONAMI",
+   "top10": 9,
+   "top100": 40,
+   "stores": 35,
+   "apps": 5,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "EA",
+   "top10": 8,
+   "top100": 81,
+   "stores": 43,
+   "apps": 5,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "HoYoverse",
+   "top10": 7,
+   "top100": 63,
+   "stores": 37,
+   "apps": 4,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "FUNFLY PTE. LTD.",
+   "top10": 7,
+   "top100": 45,
+   "stores": 45,
+   "apps": 1,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  },
+  {
+   "studio": "GARENA INTERNATIONAL I PRIVATE LIMITED",
+   "top10": 7,
+   "top100": 38,
+   "stores": 28,
+   "apps": 2,
+   "puzzle": 0,
+   "turkish": false,
+   "puzzle_share": 0.0
+  }
+ ],
+ "per_store": [
+  {
+   "store": "us",
+   "name_en": "United States",
+   "name_tr": "ABD",
+   "slots": 100,
+   "puzzle_top100": 46,
+   "turkish_top100": 11,
+   "turkish_top10": 2,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "ca",
+   "name_en": "Canada",
+   "name_tr": "Kanada",
+   "slots": 100,
+   "puzzle_top100": 40,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    6,
+    1482155847
+   ]
+  },
+  {
+   "store": "mx",
+   "name_en": "Mexico",
+   "name_tr": "Meksika",
+   "slots": 100,
+   "puzzle_top100": 37,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    6,
+    1482155847
+   ]
+  },
+  {
+   "store": "br",
+   "name_en": "Brazil",
+   "name_tr": "Brezilya",
+   "slots": 100,
+   "puzzle_top100": 36,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 5,
+   "best_turkish": [
+    7,
+    1482155847
+   ]
+  },
+  {
+   "store": "ar",
+   "name_en": "Argentina",
+   "name_tr": "Arjantin",
+   "slots": 100,
+   "puzzle_top100": 27,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    6,
+    1482155847
+   ]
+  },
+  {
+   "store": "cl",
+   "name_en": "Chile",
+   "name_tr": "\u015eili",
+   "slots": 100,
+   "puzzle_top100": 41,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "co",
+   "name_en": "Colombia",
+   "name_tr": "Kolombiya",
+   "slots": 100,
+   "puzzle_top100": 28,
+   "turkish_top100": 8,
+   "turkish_top10": 0,
+   "puzzle_top10": 2,
+   "best_turkish": [
+    12,
+    1482155847
+   ]
+  },
+  {
+   "store": "gb",
+   "name_en": "United Kingdom",
+   "name_tr": "Birle\u015fik Krall\u0131k",
+   "slots": 100,
+   "puzzle_top100": 44,
+   "turkish_top100": 11,
+   "turkish_top10": 2,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    3,
+    1482155847
+   ]
+  },
+  {
+   "store": "ie",
+   "name_en": "Ireland",
+   "name_tr": "\u0130rlanda",
+   "slots": 100,
+   "puzzle_top100": 44,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 6,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "de",
+   "name_en": "Germany",
+   "name_tr": "Almanya",
+   "slots": 100,
+   "puzzle_top100": 35,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    2,
+    1482155847
+   ]
+  },
+  {
+   "store": "at",
+   "name_en": "Austria",
+   "name_tr": "Avusturya",
+   "slots": 100,
+   "puzzle_top100": 38,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    1,
+    1482155847
+   ]
+  },
+  {
+   "store": "ch",
+   "name_en": "Switzerland",
+   "name_tr": "\u0130svi\u00e7re",
+   "slots": 100,
+   "puzzle_top100": 35,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    1,
+    1482155847
+   ]
+  },
+  {
+   "store": "fr",
+   "name_en": "France",
+   "name_tr": "Fransa",
+   "slots": 100,
+   "puzzle_top100": 30,
+   "turkish_top100": 8,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    8,
+    1482155847
+   ]
+  },
+  {
+   "store": "be",
+   "name_en": "Belgium",
+   "name_tr": "Bel\u00e7ika",
+   "slots": 100,
+   "puzzle_top100": 38,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    6,
+    1482155847
+   ]
+  },
+  {
+   "store": "nl",
+   "name_en": "Netherlands",
+   "name_tr": "Hollanda",
+   "slots": 100,
+   "puzzle_top100": 36,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    7,
+    1482155847
+   ]
+  },
+  {
+   "store": "it",
+   "name_en": "Italy",
+   "name_tr": "\u0130talya",
+   "slots": 100,
+   "puzzle_top100": 31,
+   "turkish_top100": 8,
+   "turkish_top10": 2,
+   "puzzle_top10": 5,
+   "best_turkish": [
+    1,
+    1482155847
+   ]
+  },
+  {
+   "store": "es",
+   "name_en": "Spain",
+   "name_tr": "\u0130spanya",
+   "slots": 100,
+   "puzzle_top100": 30,
+   "turkish_top100": 7,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    5,
+    1482155847
+   ]
+  },
+  {
+   "store": "pt",
+   "name_en": "Portugal",
+   "name_tr": "Portekiz",
+   "slots": 100,
+   "puzzle_top100": 34,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    8,
+    1482155847
+   ]
+  },
+  {
+   "store": "se",
+   "name_en": "Sweden",
+   "name_tr": "\u0130sve\u00e7",
+   "slots": 100,
+   "puzzle_top100": 47,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 5,
+   "best_turkish": [
+    7,
+    1482155847
+   ]
+  },
+  {
+   "store": "no",
+   "name_en": "Norway",
+   "name_tr": "Norve\u00e7",
+   "slots": 100,
+   "puzzle_top100": 47,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    8,
+    1482155847
+   ]
+  },
+  {
+   "store": "dk",
+   "name_en": "Denmark",
+   "name_tr": "Danimarka",
+   "slots": 100,
+   "puzzle_top100": 43,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    9,
+    1482155847
+   ]
+  },
+  {
+   "store": "fi",
+   "name_en": "Finland",
+   "name_tr": "Finlandiya",
+   "slots": 100,
+   "puzzle_top100": 37,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    9,
+    1482155847
+   ]
+  },
+  {
+   "store": "pl",
+   "name_en": "Poland",
+   "name_tr": "Polonya",
+   "slots": 100,
+   "puzzle_top100": 33,
+   "turkish_top100": 8,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    7,
+    1482155847
+   ]
+  },
+  {
+   "store": "cz",
+   "name_en": "Czechia",
+   "name_tr": "\u00c7ekya",
+   "slots": 100,
+   "puzzle_top100": 31,
+   "turkish_top100": 7,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    5,
+    1482155847
+   ]
+  },
+  {
+   "store": "hu",
+   "name_en": "Hungary",
+   "name_tr": "Macaristan",
+   "slots": 100,
+   "puzzle_top100": 36,
+   "turkish_top100": 9,
+   "turkish_top10": 0,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    11,
+    1482155847
+   ]
+  },
+  {
+   "store": "ro",
+   "name_en": "Romania",
+   "name_tr": "Romanya",
+   "slots": 100,
+   "puzzle_top100": 29,
+   "turkish_top100": 6,
+   "turkish_top10": 0,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    11,
+    1482155847
+   ]
+  },
+  {
+   "store": "gr",
+   "name_en": "Greece",
+   "name_tr": "Yunanistan",
+   "slots": 100,
+   "puzzle_top100": 34,
+   "turkish_top100": 11,
+   "turkish_top10": 1,
+   "puzzle_top10": 5,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "tr",
+   "name_en": "T\u00fcrkiye",
+   "name_tr": "T\u00fcrkiye",
+   "slots": 100,
+   "puzzle_top100": 29,
+   "turkish_top100": 6,
+   "turkish_top10": 1,
+   "puzzle_top10": 2,
+   "best_turkish": [
+    6,
+    1482155847
+   ]
+  },
+  {
+   "store": "il",
+   "name_en": "Israel",
+   "name_tr": "\u0130srail",
+   "slots": 100,
+   "puzzle_top100": 33,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    10,
+    1482155847
+   ]
+  },
+  {
+   "store": "sa",
+   "name_en": "Saudi Arabia",
+   "name_tr": "Suudi Arabistan",
+   "slots": 100,
+   "puzzle_top100": 31,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 1,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "ae",
+   "name_en": "UAE",
+   "name_tr": "BAE",
+   "slots": 100,
+   "puzzle_top100": 28,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 2,
+   "best_turkish": [
+    5,
+    1482155847
+   ]
+  },
+  {
+   "store": "eg",
+   "name_en": "Egypt",
+   "name_tr": "M\u0131s\u0131r",
+   "slots": 100,
+   "puzzle_top100": 34,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "za",
+   "name_en": "South Africa",
+   "name_tr": "G\u00fcney Afrika",
+   "slots": 100,
+   "puzzle_top100": 44,
+   "turkish_top100": 12,
+   "turkish_top10": 3,
+   "puzzle_top10": 8,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "jp",
+   "name_en": "Japan",
+   "name_tr": "Japonya",
+   "slots": 100,
+   "puzzle_top100": 19,
+   "turkish_top100": 3,
+   "turkish_top10": 0,
+   "puzzle_top10": 1,
+   "best_turkish": [
+    15,
+    1176027022
+   ]
+  },
+  {
+   "store": "kr",
+   "name_en": "South Korea",
+   "name_tr": "G\u00fcney Kore",
+   "slots": 100,
+   "puzzle_top100": 16,
+   "turkish_top100": 2,
+   "turkish_top10": 0,
+   "puzzle_top10": 0,
+   "best_turkish": [
+    20,
+    1482155847
+   ]
+  },
+  {
+   "store": "tw",
+   "name_en": "Taiwan",
+   "name_tr": "Tayvan",
+   "slots": 100,
+   "puzzle_top100": 11,
+   "turkish_top100": 2,
+   "turkish_top10": 0,
+   "puzzle_top10": 0,
+   "best_turkish": [
+    58,
+    1606549505
+   ]
+  },
+  {
+   "store": "hk",
+   "name_en": "Hong Kong",
+   "name_tr": "Hong Kong",
+   "slots": 100,
+   "puzzle_top100": 17,
+   "turkish_top100": 2,
+   "turkish_top10": 0,
+   "puzzle_top10": 0,
+   "best_turkish": [
+    24,
+    1482155847
+   ]
+  },
+  {
+   "store": "cn",
+   "name_en": "China",
+   "name_tr": "\u00c7in",
+   "slots": 100,
+   "puzzle_top100": 4,
+   "turkish_top100": 0,
+   "turkish_top10": 0,
+   "puzzle_top10": 0,
+   "best_turkish": [
+    null,
+    null
+   ]
+  },
+  {
+   "store": "sg",
+   "name_en": "Singapore",
+   "name_tr": "Singapur",
+   "slots": 100,
+   "puzzle_top100": 19,
+   "turkish_top100": 4,
+   "turkish_top10": 1,
+   "puzzle_top10": 1,
+   "best_turkish": [
+    10,
+    1482155847
+   ]
+  },
+  {
+   "store": "my",
+   "name_en": "Malaysia",
+   "name_tr": "Malezya",
+   "slots": 100,
+   "puzzle_top100": 21,
+   "turkish_top100": 4,
+   "turkish_top10": 1,
+   "puzzle_top10": 2,
+   "best_turkish": [
+    9,
+    1482155847
+   ]
+  },
+  {
+   "store": "th",
+   "name_en": "Thailand",
+   "name_tr": "Tayland",
+   "slots": 100,
+   "puzzle_top100": 22,
+   "turkish_top100": 3,
+   "turkish_top10": 0,
+   "puzzle_top10": 1,
+   "best_turkish": [
+    24,
+    1482155847
+   ]
+  },
+  {
+   "store": "id",
+   "name_en": "Indonesia",
+   "name_tr": "Endonezya",
+   "slots": 100,
+   "puzzle_top100": 27,
+   "turkish_top100": 7,
+   "turkish_top10": 0,
+   "puzzle_top10": 2,
+   "best_turkish": [
+    13,
+    1482155847
+   ]
+  },
+  {
+   "store": "ph",
+   "name_en": "Philippines",
+   "name_tr": "Filipinler",
+   "slots": 100,
+   "puzzle_top100": 22,
+   "turkish_top100": 6,
+   "turkish_top10": 0,
+   "puzzle_top10": 1,
+   "best_turkish": [
+    14,
+    1482155847
+   ]
+  },
+  {
+   "store": "vn",
+   "name_en": "Vietnam",
+   "name_tr": "Vietnam",
+   "slots": 100,
+   "puzzle_top100": 10,
+   "turkish_top100": 0,
+   "turkish_top10": 0,
+   "puzzle_top10": 2,
+   "best_turkish": [
+    null,
+    null
+   ]
+  },
+  {
+   "store": "in",
+   "name_en": "India",
+   "name_tr": "Hindistan",
+   "slots": 99,
+   "puzzle_top100": 33,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 3,
+   "best_turkish": [
+    9,
+    1482155847
+   ]
+  },
+  {
+   "store": "au",
+   "name_en": "Australia",
+   "name_tr": "Avustralya",
+   "slots": 100,
+   "puzzle_top100": 37,
+   "turkish_top100": 10,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    4,
+    1482155847
+   ]
+  },
+  {
+   "store": "nz",
+   "name_en": "New Zealand",
+   "name_tr": "Yeni Zelanda",
+   "slots": 100,
+   "puzzle_top100": 36,
+   "turkish_top100": 9,
+   "turkish_top10": 1,
+   "puzzle_top10": 4,
+   "best_turkish": [
+    5,
+    1482155847
+   ]
+  }
+ ],
+ "totals": {
+  "slots": 4699,
+  "puzzle_top100": 1480,
+  "turkish_top100": 375,
+  "top10_slots": 470,
+  "turkish_top10": 40,
+  "puzzle_top10": 143,
+  "turkish_puzzle_top100": 371
+ },
+ "turkish_apps": [
+  {
+   "studio": "Dream Games",
+   "app_id": 1482155847,
+   "name": "Royal Match",
+   "stores": 45,
+   "best": 1,
+   "median_rank": 7.0
+  },
+  {
+   "studio": "Dream Games",
+   "app_id": 1606549505,
+   "name": "Royal Kingdom",
+   "stores": 45,
+   "best": 8,
+   "median_rank": 18.0
+  },
+  {
+   "studio": "Peak Games",
+   "app_id": 1176027022,
+   "name": "Toon Blast",
+   "stores": 42,
+   "best": 7,
+   "median_rank": 26.0
+  },
+  {
+   "studio": "Grand Games",
+   "app_id": 6752672568,
+   "name": "Block Out! - Color Sort Puzzle",
+   "stores": 39,
+   "best": 16,
+   "median_rank": 42.0
+  },
+  {
+   "studio": "Rollic Games",
+   "app_id": 6504332779,
+   "name": "Color Block Jam",
+   "stores": 37,
+   "best": 27,
+   "median_rank": 54.0
+  },
+  {
+   "studio": "Grand Games",
+   "app_id": 6499209744,
+   "name": "Magic Sort!",
+   "stores": 32,
+   "best": 38,
+   "median_rank": 74.0
+  },
+  {
+   "studio": "Rollic Games",
+   "app_id": 6757140488,
+   "name": "Sand Blocks: Drop Puzzle",
+   "stores": 30,
+   "best": 19,
+   "median_rank": 70.5
+  },
+  {
+   "studio": "Loom Games",
+   "app_id": 6751056652,
+   "name": "Pixel Flow!",
+   "stores": 29,
+   "best": 27,
+   "median_rank": 71.0
+  },
+  {
+   "studio": "Peak Games",
+   "app_id": 6449094229,
+   "name": "Match Factory!",
+   "stores": 28,
+   "best": 19,
+   "median_rank": 66.0
+  },
+  {
+   "studio": "Peak Games",
+   "app_id": 890378044,
+   "name": "Toy Blast",
+   "stores": 19,
+   "best": 64,
+   "median_rank": 82.0
+  },
+  {
+   "studio": "Grand Games",
+   "app_id": 6762192889,
+   "name": "Maze Out! - Tap Puzzle",
+   "stores": 16,
+   "best": 40,
+   "median_rank": 77.5
+  },
+  {
+   "studio": "Rollic Games",
+   "app_id": 6740766025,
+   "name": "Gecko Out",
+   "stores": 7,
+   "best": 70,
+   "median_rank": 94.0
+  },
+  {
+   "studio": "Panteon",
+   "app_id": 6746447166,
+   "name": "Arcane Arena: Defensa Torres",
+   "stores": 2,
+   "best": 61,
+   "median_rank": 63.5
+  },
+  {
+   "studio": "Panteon",
+   "app_id": 1662335371,
+   "name": "Raid Rush: Defesa da Torre TD",
+   "stores": 2,
+   "best": 99,
+   "median_rank": 99.0
+  },
+  {
+   "studio": "Gram Games",
+   "app_id": 1208952944,
+   "name": "Merge Dragons!",
+   "stores": 1,
+   "best": 78,
+   "median_rank": 78.0
+  },
+  {
+   "studio": "Good Job Games",
+   "app_id": 6479752688,
+   "name": "Match Villains",
+   "stores": 1,
+   "best": 94,
+   "median_rank": 94.0
+  }
+ ],
+ "lifetime": [
+  {
+   "app_id": 1482155847,
+   "avg_rating": 4.69025,
+   "rating_count": 3909367,
+   "version": "40700",
+   "current_version_date": "2026-11-23 09:58:58+03:00",
+   "release_date": "2021-02-25 11:00:00+03:00",
+   "game": "Royal Match"
+  },
+  {
+   "app_id": 1606549505,
+   "avg_rating": 4.71678,
+   "rating_count": 1183288,
+   "version": "35759",
+   "current_version_date": "2026-11-30 10:59:26+03:00",
+   "release_date": "2024-11-21 11:00:00+03:00",
+   "game": "Royal Kingdom"
+  },
+  {
+   "app_id": 553834731,
+   "avg_rating": 4.70348,
+   "rating_count": 4060187,
+   "version": "1.342.1.1",
+   "current_version_date": "2026-12-02 08:42:55+03:00",
+   "release_date": "2012-11-14 16:41:32+02:00",
+   "game": "Candy Crush Saga"
+  },
+  {
+   "app_id": 850417475,
+   "avg_rating": 4.71446,
+   "rating_count": 783265,
+   "version": "1.332.6",
+   "current_version_date": "2026-11-24 13:35:48+03:00",
+   "release_date": "2014-11-11 11:57:44+02:00",
+   "game": "Candy Crush Soda"
+  },
+  {
+   "app_id": 1176027022,
+   "avg_rating": 4.71793,
+   "rating_count": 2836219,
+   "version": "24522",
+   "current_version_date": "2026-11-23 11:00:28+03:00",
+   "release_date": "2017-08-15 11:15:03+03:00",
+   "game": "Toon Blast"
+  },
+  {
+   "app_id": 6449094229,
+   "avg_rating": 4.79589,
+   "rating_count": 797540,
+   "version": "1.82.48",
+   "current_version_date": "2026-11-30 21:53:09+03:00",
+   "release_date": "2023-11-01 10:00:00+03:00",
+   "game": "Match Factory!"
+  },
+  {
+   "app_id": 1105855019,
+   "avg_rating": 4.68789,
+   "rating_count": 1701786,
+   "version": "10.1.0",
+   "current_version_date": "2026-11-26 20:57:36+03:00",
+   "release_date": "2016-08-25 07:13:46+03:00",
+   "game": "Gardenscapes"
+  },
+  {
+   "app_id": 1195621598,
+   "avg_rating": 4.64973,
+   "rating_count": 2180795,
+   "version": "9.3.101",
+   "current_version_date": "2026-11-21 22:52:27+03:00",
+   "release_date": "2017-09-19 13:45:36+03:00",
+   "game": "Homescapes"
+  }
+ ]
+}

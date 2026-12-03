@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--__HEAD__-->
+<style>
+/* VOICE    a studio analytics review for game teams: calm, exact, sure of its numbers
+   IDEA     a level map: the reader clears one stage at a time, market to player, each ending in a verdict
+   PICTURE  the first screen is the evidence for the headline: a ladder of star ratings by review topic
+   COLOUR and TYPE  the site's plum ink, bone paper and hot pink, violet as support; one system sans throughout
+   LAYOUT   1080px column; a deep plum hero band, then bone and paper bands; every chart folds a table under it */
+:root{color-scheme:light;
+  --page:#fff5ec;--surface:#fffaf6;--ink:#2a1320;--ink-2:#6b5560;--s1:#d92a6b;--s2:#5b45d6;--muted:#b9a8b0;
+  --grid:#f0e2e0;--axis:#d6c3c8;--line:rgba(42,19,32,.12);--chance:rgba(42,19,32,.10);--wash:rgba(217,42,107,.14);
+  --i0:#ec8db1;--i1:#e2608f;--i2:#d92a6b;--i3:#a8174f;--i4:#6e0b33;--none:#f0e3e1;
+  --on0:#2a1320;--on1:#2a1320;--on2:#ffffff;--on3:#ffffff;--on4:#ffffff;
+  --tipbg:#2a1320;--tipink:#fff5ec;--code:#f5e9e4;--plum:#2a1320}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
+  --page:#160d12;--surface:#21141b;--ink:#f6e9ee;--ink-2:#b9a3ad;--s1:#f2558c;--s2:#8f8cff;--muted:#5d4a55;
+  --grid:#2e1f27;--axis:#4a3742;--line:rgba(255,255,255,.12);--chance:rgba(255,255,255,.11);--wash:rgba(242,85,140,.17);
+  --i0:#8f2453;--i1:#bd3368;--i2:#f2558c;--i3:#f78db3;--i4:#fcc6da;--none:#2b1c24;
+  --on0:#ffffff;--on1:#ffffff;--on2:#160d12;--on3:#160d12;--on4:#160d12;
+  --tipbg:#f6e9ee;--tipink:#21141b;--code:#1b1016;--plum:#2a1320}}
+:root[data-theme=dark]{color-scheme:dark;
+  --page:#160d12;--surface:#21141b;--ink:#f6e9ee;--ink-2:#b9a3ad;--s1:#f2558c;--s2:#8f8cff;--muted:#5d4a55;
+  --grid:#2e1f27;--axis:#4a3742;--line:rgba(255,255,255,.12);--chance:rgba(255,255,255,.11);--wash:rgba(242,85,140,.17);
+  --i0:#8f2453;--i1:#bd3368;--i2:#f2558c;--i3:#f78db3;--i4:#fcc6da;--none:#2b1c24;
+  --on0:#ffffff;--on1:#ffffff;--on2:#160d12;--on3:#160d12;--on4:#160d12;
+  --tipbg:#f6e9ee;--tipink:#21141b;--code:#1b1016;--plum:#2a1320}
+[data-lang=en] [lang=tr],[data-lang=tr] [lang=en]{display:none!important}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--page);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--s1);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--s1);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(40px,5vw,76px) 0}
+.band.alt{background:var(--surface)}
+p{margin:0 0 1em;max-width:68ch}
+h1,h2,h3{text-wrap:balance;color:var(--ink)}
+h2{font-size:clamp(28px,3.4vw,40px);line-height:1.08;letter-spacing:-.02em;font-weight:760;margin:0 0 .55em;max-width:24ch}
+h3{font-size:20px;line-height:1.25;letter-spacing:-.01em;font-weight:700;margin:1.8em 0 .5em;max-width:40ch}
+.small{font-size:14px;color:var(--ink-2)}
+/* top bar and hero: plum in both themes */
+.hero,.topbar{--page:#2a1320;--surface:#2a1320;--ink:#f6e9ee;--ink-2:#cdb7c1;--s1:#f2558c;--s2:#8f8cff;--muted:#6b5562;
+  --grid:#3e2634;--axis:#5c4050;--line:rgba(255,255,255,.14);--wash:rgba(242,85,140,.2);background:var(--plum);color:var(--ink)}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:56px}
+.brand{font-weight:700;text-decoration:none;font-size:16px;padding:10px 0}
+.langs{display:flex;gap:4px}
+.langs button,.langs a{font:inherit;font-size:14px;font-weight:650;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;min-width:48px;min-height:40px;padding:0 12px;cursor:pointer}
+.langs a{display:inline-flex;align-items:center;justify-content:center;text-decoration:none}
+.langs button[aria-pressed=true],.langs a[aria-current=page]{background:var(--ink);color:var(--plum);border-color:var(--ink)}
+.hero{padding:clamp(20px,3vw,40px) 0 clamp(36px,4vw,60px)}
+.eyebrow{font-size:15px;color:var(--ink-2);margin:0 0 10px}
+h1{font-size:clamp(32px,5vw,52px);line-height:1.05;letter-spacing:-.025em;font-weight:780;margin:0 0 14px;max-width:21ch}
+.dek{font-size:18px;color:var(--ink-2);max-width:62ch;margin:0 0 26px}
+.dek b{color:var(--ink);font-weight:650}
+.get{margin:-8px 0 28px;display:flex;flex-wrap:wrap;gap:10px}
+.dl{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 18px;border:1px solid var(--line);border-radius:999px;background:rgba(255,255,255,.06);font-weight:650;text-decoration:none}
+.dl:hover{border-color:var(--s1)}
+.dl .ico{flex:none}
+.lead{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:24px;align-items:start}
+.tiles{display:grid;gap:10px}
+.tile{padding:14px 16px 15px;border-radius:14px;background:rgba(255,255,255,.07)}
+.tile .v{font-size:clamp(30px,3.4vw,40px);font-weight:720;letter-spacing:-.02em;line-height:1.05;margin:0}
+.tile .l{font-size:14px;line-height:1.45;color:var(--ink-2);margin:.35em 0 0}
+@media (max-width:860px){.lead{grid-template-columns:minmax(0,1fr)}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:420px){.tiles{grid-template-columns:minmax(0,1fr)}}
+/* section links */
+.toc{background:var(--page);border-bottom:1px solid var(--line);z-index:20}
+.toc .wrap{display:flex;gap:4px 22px;overflow-x:auto;white-space:nowrap;scrollbar-width:none}
+.toc a{flex:none;font-size:15px;text-decoration:none;color:var(--ink-2);padding:12px 0;min-height:44px;display:flex;align-items:center}
+.toc a:hover{color:var(--ink)}
+@media (min-width:900px){.toc{position:sticky;top:0}}
+/* figures */
+.fig{margin:26px 0 34px;padding:18px 20px 6px;background:var(--surface);border-radius:16px}
+.band.alt .fig{background:var(--page)}
+.hero .fig{margin:0;padding:16px 18px 4px;background:rgba(255,255,255,.04)}
+.ft{font-size:17px;font-weight:700;line-height:1.3;margin:0 0 3px;letter-spacing:0;max-width:none}
+.fs{font-size:14px;line-height:1.5;color:var(--ink-2);margin:0 0 10px;max-width:90ch}
+.plot{position:relative;width:100%}
+.plot.scroll{overflow-x:auto}
+.plot svg{display:block;overflow:visible}
+.lg{display:flex;flex-wrap:wrap;gap:4px 18px;font-size:13px;color:var(--ink-2);margin:2px 0 10px}
+.lg span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:3px;flex:none}
+.sw.dot{border-radius:50%;width:10px;height:10px}
+.sw.ln{height:2px;width:16px;border-radius:1px}
+.sw.s1,.bar.s1{background:var(--s1)}.sw.s2,.bar.s2{background:var(--s2)}.sw.mu,.bar.mu{background:var(--muted)}
+.sw.wash{background:var(--wash)}.sw.chance{background:var(--chance)}.sw.none{background:var(--none)}
+.sw.i0{background:var(--i0)}.sw.i1{background:var(--i1)}.sw.i2{background:var(--i2)}.sw.i3{background:var(--i3)}.sw.i4{background:var(--i4)}
+details.tv{border-top:1px solid var(--line);margin-top:8px}
+details.tv summary{cursor:pointer;font-size:14px;color:var(--ink-2);min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
+details.tv summary::-webkit-details-marker{display:none}
+details.tv summary::before{content:"";width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(-45deg);transition:transform .15s}
+details.tv[open] summary::before{transform:rotate(45deg)}
+details.tv[open] summary{color:var(--ink)}
+.tbl{padding:2px 0 14px}
+/* svg marks */
+svg text{fill:var(--ink-2);font-size:13px;font-family:inherit}
+svg .ink{fill:var(--ink)} svg .em{font-weight:700} svg .num{font-variant-numeric:tabular-nums}
+svg .sm{font-size:12px}
+.grid{stroke:var(--grid);stroke-width:1}.axis{stroke:var(--axis);stroke-width:1}
+.ref{stroke:var(--ink-2);stroke-width:1;opacity:.7}
+.ring{stroke:var(--surface);stroke-width:2}
+.hero .ring{stroke:#33202a}
+svg text.halo{paint-order:stroke;stroke:var(--surface);stroke-width:5px;stroke-linejoin:round}
+.hero svg text.halo{stroke:#33202a}
+.f-s1{fill:var(--s1)}.f-s2{fill:var(--s2)}.f-mu{fill:var(--muted)}.f-ink2{fill:var(--ink-2)}
+.f-band{fill:var(--wash)}.f-chance{fill:var(--chance)}
+.l-s1{stroke:var(--s1);stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.l-ci{stroke:var(--s1);stroke-width:2;stroke-linecap:round;opacity:.5}
+.l-s2{stroke:var(--s2);stroke-width:2;stroke-linecap:round}
+.l-ink2{stroke:var(--ink-2);stroke-width:2;stroke-linecap:round}
+.l-thin{stroke:var(--ink-2);stroke-width:1.25}
+.i0{fill:var(--i0)}.i1{fill:var(--i1)}.i2{fill:var(--i2)}.i3{fill:var(--i3)}.i4{fill:var(--i4)}.i-none{fill:var(--none)}
+svg text.on2{fill:var(--on2)} svg text.on3{fill:var(--on3)} svg text.on4{fill:var(--on4)}
+.hit{fill:transparent}
+[data-t]{cursor:default}
+[data-t]:focus{outline:none} [data-t]:focus-visible .hit,[data-t].hit:focus-visible{fill:var(--wash)}
+.xh{stroke:var(--ink-2);stroke-width:1;pointer-events:none}
+@media (prefers-reduced-motion:no-preference){.anim .dot{animation:slide 1s cubic-bezier(.2,.75,.2,1) both}.anim .l-ci{animation:fade 1.2s ease-out both}}
+@keyframes slide{from{transform:translateX(var(--dx))}}@keyframes fade{from{opacity:0}}
+/* html bar rows */
+.rows{display:grid;gap:5px;margin:4px 0 10px}
+.row{display:grid;grid-template-columns:minmax(84px,150px) minmax(0,1fr);gap:12px;align-items:center;font-size:14px;min-height:24px;border-radius:6px}
+.row:hover,.row:focus-visible{background:var(--wash)}
+.row .lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right}
+.row .lab.em{font-weight:700}
+.trk{display:flex;align-items:center;gap:8px}
+.trk .bar{height:16px;border-radius:0 4px 4px 0;flex:none}
+.trk .val{font-size:13px;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.pns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 36px}
+.pt{font-size:14px;font-weight:650;margin:0 0 6px;display:flex;align-items:center;gap:8px}
+.pns .row{grid-template-columns:minmax(70px,110px) minmax(0,1fr)}
+@media (max-width:640px){.pns{grid-template-columns:minmax(0,1fr)}}
+/* tables */
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:650;color:var(--ink-2);font-size:13px}
+td.r,th.r{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.numtab td,.numtab th{white-space:nowrap}
+.sig td:nth-child(3){max-width:34ch}
+/* tooltip */
+#tip{position:fixed;z-index:60;pointer-events:none;background:var(--tipbg);color:var(--tipink);font-size:13px;line-height:1.4;padding:9px 11px;border-radius:9px;max-width:300px;box-shadow:0 8px 28px rgba(20,5,12,.25)}
+#tip b{display:block;margin-bottom:4px;font-size:13.5px}
+#tip table{font-size:13px;width:auto}#tip td{border:0;padding:1px 0;white-space:normal;color:inherit}
+#tip td+td{padding-left:14px;text-align:right;font-variant-numeric:tabular-nums}
+/* text blocks */
+.steps h3:first-child{margin-top:.4em}
+.play{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 40px;margin-top:10px}
+.play h3{font-size:19px;margin:1.1em 0 .35em}
+.play p{font-size:16px;color:var(--ink-2)}
+ul.list{padding-left:1.2em;max-width:72ch}ul.list li{margin:0 0 .6em}
+.refs{list-style:none;padding:0;margin:0 0 6px;max-width:80ch;font-size:15px;color:var(--ink-2)}.refs li{padding-left:1.6em;text-indent:-1.6em;margin:0 0 .55em}.refs cite{font-style:normal;color:var(--ink)}.refh{margin:22px 0 8px;font-size:15px;font-weight:600;color:var(--ink)}
+.codehead{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px}
+.codehead p{margin:0;font-size:14px;color:var(--ink-2)}
+.copy{font:inherit;font-size:14px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px;min-height:40px;padding:0 14px;cursor:pointer;flex:none}
+pre{background:var(--code);padding:14px 16px;border-radius:12px;overflow-x:auto;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:8px 0 0}
+code{overflow-wrap:anywhere}
+footer{padding:36px 0 56px;font-size:14px;color:var(--ink-2);border-top:1px solid var(--line)}
+@media (max-width:600px){body{font-size:16px}table{font-size:13px}
+  .stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}
+  .stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8.5em;text-align:start;white-space:normal}
+  .stack td::before{content:attr(data-l);float:inline-start;width:8em;margin-inline-start:-8.5em;white-space:normal;color:var(--ink-2);font-size:12.5px}
+  [data-lang=tr] .stack td[data-ltr]::before{content:attr(data-ltr)}
+  .stack td:empty{display:none}}
+</style>
+<script>/*__DATA__*/</script>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;const h=c.closest('table').rows[0].cells[i],en=h&&h.querySelector('[lang=en]'),tr=h&&h.querySelector('[lang=tr]');c.dataset.l=(en||h)?.textContent||'';if(tr)c.dataset.ltr=tr.textContent}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="https://duruunalan.com">duruunalan.com</a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-setlang="en" aria-pressed="true" title="English">EN</button>
+      <button type="button" data-setlang="tr" aria-pressed="false" title="Türkçe">TR</button>
+    </div>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="eyebrow"><span lang="en">A data study of mobile puzzle games, December 2026</span><span lang="tr">Mobil bulmaca oyunları üzerine bir veri çalışması, Aralık 2026</span></p>
+    <h1><span lang="en">Players forgive a hard level. They punish pressure to pay.</span><span lang="tr">Oyuncu zor seviyeyi affediyor, ödeme baskısını affetmiyor.</span></h1>
+    <p class="dek" lang="en">This study looks at four public datasets with the methods of a studio analytics team. They are <b>App Store top grossing charts from <span data-f="stores"></span> countries</b>, <b><span data-f="cc_players"></span> Candy Crush players</b>, the <b>best known mobile A/B test</b> and <b><span data-f="rev_en"></span> written reviews</b> of eight puzzle games. All the work, from raw data to this page, was done in Python, SQL and R.</p>
+    <p class="dek" lang="tr">Bu çalışma dört açık veri setini bir stüdyo analitik ekibinin yöntemleriyle inceliyor. Veri setleri şunlar: <b><span data-f="stores"></span> ülkenin App Store hasılat listeleri</b>, <b><span data-f="cc_players"></span> Candy Crush oyuncusu</b>, <b>en bilinen mobil A/B testi</b> ve sekiz bulmaca oyununa yazılmış <b><span data-f="rev_en"></span> yorum</b>. Ham veriden bu sayfaya kadar tüm iş Python, SQL ve R ile yapıldı.</p>
+    <p class="get"><a class="dl" href="https://duruunalan.com/puzzle/puzzle_game_data.xlsx" download><svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v8M4.5 7 8 10.5 11.5 7M3 13.5h10" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span lang="en">Download the cleaned data (Excel)</span><span lang="tr">Temizlenmiş veriyi indir (Excel)</span></a><a class="dl" href="https://github.com/mfduru/puzzle-game-analytics"><svg class="ico" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.5 4.5 2 8l3.5 3.5M10.5 4.5 14 8l-3.5 3.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg><span lang="en">See the code on GitHub</span><span lang="tr">Kodu GitHub'da gör</span></a></p>
+
+    <div class="lead">
+      <figure class="fig" id="c-stars">
+        <h2 class="ft"><span lang="en">Expected stars of a review about each topic</span><span lang="tr">Her konu için bir yorumun beklenen yıldızı</span></h2>
+        <p class="fs"><span lang="en">App Store reviews of eight puzzle games, last 12 months. Ordinal regression with game and country held fixed; lines are bootstrap 95% intervals.</span><span lang="tr">Sekiz bulmaca oyununa son 12 ayda yazılan App Store yorumları. Oyun ve ülke sabit tutulan sıralı regresyon; çizgiler bootstrap %95 aralıklarıdır.</span></p>
+        <div class="plot"></div>
+        <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+      </figure>
+      <div class="tiles">
+        <div class="tile"><p class="v" data-f="robust"></p>
+          <p class="l" lang="en">Cookie Cats: day 7 retention gain from the earlier gate, after fixing the unequal groups. Raw result: <span data-f="naive"></span>.</p>
+          <p class="l" lang="tr">Cookie Cats: grup dengesizliği düzeltilince erken kapının 7. gün elde tutma kazancı. Ham sonuç: <span data-f="naive"></span>.</p></div>
+        <div class="tile"><p class="v" data-f="skill_ratio"></p>
+          <p class="l" lang="en">more tries a struggling player needs than a skilled one on the same Candy Crush level.</p>
+          <p class="l" lang="tr">Aynı Candy Crush seviyesinde zorlanan oyuncunun becerikli oyuncuya göre ihtiyaç duyduğu deneme katı.</p></div>
+        <div class="tile"><p class="v" data-f="puzzle_share"></p>
+          <p class="l" lang="en">of top 100 grossing slots across <span data-f="stores"></span> App Store countries go to puzzle games.</p>
+          <p class="l" lang="tr"><span data-f="stores"></span> App Store ülkesinde en çok hasılat yapan ilk 100 sıranın bulmaca oyunlarına düşen payı.</p></div>
+        <div class="tile"><p class="v" data-f="dream_top10"></p>
+          <p class="l" lang="en">of <span data-f="top10_slots"></span> top 10 grossing slots are held by Dream Games' two titles, the most for any studio based in Türkiye.</p>
+          <p class="l" lang="tr"><span data-f="top10_slots"></span> ilk 10 hasılat sırasından Dream Games'in iki oyununa düşen sayı. Türkiye merkezli stüdyolar arasında en yüksek sayı bu.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<nav class="toc" aria-label="Sections">
+  <div class="wrap">
+    <a href="#market"><span lang="en">Market</span><span lang="tr">Pazar</span></a>
+    <a href="#difficulty"><span lang="en">Difficulty</span><span lang="tr">Zorluk</span></a>
+    <a href="#experiment"><span lang="en">Experiment</span><span lang="tr">Deney</span></a>
+    <a href="#reviews"><span lang="en">Reviews</span><span lang="tr">Yorumlar</span></a>
+    <a href="#playbook"><span lang="en">Advice</span><span lang="tr">Öneriler</span></a>
+    <a href="#methods"><span lang="en">Methods</span><span lang="tr">Yöntem</span></a>
+  </div>
+</nav>
+
+<main>
+<!-- ───────────────────────── market ───────────────────────── -->
+<section class="band" id="market"><div class="wrap">
+  <h2><span lang="en">Puzzle games take a third of the top grossing slots</span><span lang="tr">En çok hasılat yapan sıraların üçte biri bulmaca oyunlarında</span></h2>
+  <p lang="en">On <span data-f="collected"></span>, the top grossing games charts of <span data-f="stores"></span> App Store countries were collected from Apple's public RSS feed. That gives <span data-f="slots"></span> ranked slots. A game counts as puzzle when it also appears in the same country's Puzzle chart. So the label comes from Apple's own classification. Puzzle games keep their share at the very top: <span data-f="puzzle_top10_share"></span> of top 10 slots.</p>
+  <p lang="tr"><span data-f="collected"></span> tarihinde <span data-f="stores"></span> ülkenin App Store en çok hasılat yapan oyunlar listesi, Apple'ın açık RSS akışından toplandı. Toplam <span data-f="slots"></span> sıra var. Bir oyun, aynı ülkenin Bulmaca listesinde de yer alıyorsa bulmaca sayıldı. Böylece etiket Apple'ın kendi sınıflandırmasından geliyor. Bulmacanın payı en tepede de korunuyor: ilk 10 sıralarda pay <span data-f="puzzle_top10_share"></span>.</p>
+  <p lang="en">Studios based in Türkiye hold <span data-f="tr_slots"></span> of the top 100 slots (<span data-f="tr_share"></span>). <span data-f="tr_puzzle_share"></span> of those are puzzle games. In the top 10 they hold <span data-f="tr_top10"></span> slots. Royal Match is on the chart in <span data-f="rm_present"></span> of the <span data-f="stores"></span> countries and in the top 10 in <span data-f="rm_top10"></span> of them. Its median rank is <span data-f="rm_median"></span>.</p>
+  <p lang="tr">Türkiye merkezli stüdyolar ilk 100 sıranın <span data-f="tr_slots"></span> tanesini tutuyor (<span data-f="tr_share"></span>). Bu sıralarda bulmacanın payı <span data-f="tr_puzzle_share"></span>. İlk 10'da <span data-f="tr_top10"></span> sıraları var. Royal Match <span data-f="stores"></span> ülkenin <span data-f="rm_present"></span> tanesinde listede ve <span data-f="rm_top10"></span> tanesinde ilk 10'da. Medyan sırası <span data-f="rm_median"></span>.</p>
+
+  <figure class="fig" id="c-lead">
+    <h3 class="ft"><span lang="en">Top 10 grossing slots by studio across <span data-f="stores"></span> App Store countries</span><span lang="tr"><span data-f="stores"></span> App Store ülkesinde stüdyolara göre ilk 10 hasılat sırası</span></h3>
+    <p class="fs"><span lang="en">Twelve studios with the most top 10 positions, all genres. Hover a row for its top 100 count and puzzle share.</span><span lang="tr">Tüm türlerde en çok ilk 10 sırasına sahip on iki stüdyo. İlk 100 sayısı ve bulmaca payı için satırın üzerine gelin.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <figure class="fig" id="c-heat">
+    <h3 class="ft"><span lang="en">Where eight puzzle games rank, country by country</span><span lang="tr">Sekiz bulmaca oyununun ülke ülke sıralaması</span></h3>
+    <p class="fs"><span lang="en">Top grossing rank in each App Store country on <span data-f="collected"></span>. Rows are sorted by median rank. None of the eight is in China's top 100. Japan and Korea rank them far lower than Western markets do.</span><span lang="tr"><span data-f="collected"></span> tarihinde her App Store ülkesindeki hasılat sırası. Satırlar medyan sıraya göre dizildi. Sekiz oyunun hiçbiri Çin'de ilk 100'de değil. Japonya ve Kore bu oyunları Batı pazarlarından çok daha aşağıda sıralıyor.</span></p>
+    <div class="plot scroll"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+</div></section>
+
+<!-- ───────────────────────── difficulty ───────────────────────── -->
+<section class="band alt" id="difficulty"><div class="wrap">
+  <h2><span lang="en">Difficulty depends on the player</span><span lang="tr">Zorluk oyuncuya göre değişiyor</span></h2>
+  <p lang="en">The data has <span data-f="cc_rows"></span> rows from Candy Crush Saga. Each row is one player on one level on one day. It covers an episode of 15 levels in the first week of January 2014 (OpenML #43471): <span data-f="cc_players"></span> players and <span data-f="cc_attempts"></span> attempts. <span data-f="cc_bad"></span> rows report more wins than attempts, and <span data-f="cc_empty"></span> rows are empty. Both kinds are flagged and left out. The checks under Methods show that this choice does not change the results.</p>
+  <p lang="tr">Veri, Candy Crush Saga'dan <span data-f="cc_rows"></span> satırdan oluşuyor. Her satır bir oyuncunun bir gündeki tek bir seviyesini gösteriyor. Veri 15 seviyelik bir bölümü ve Ocak 2014'ün ilk haftasını kapsıyor (OpenML #43471): <span data-f="cc_players"></span> oyuncu, <span data-f="cc_attempts"></span> deneme. <span data-f="cc_bad"></span> satırda galibiyet sayısı deneme sayısından fazla, <span data-f="cc_empty"></span> satır ise boş. İkisi de işaretlenip dışarıda bırakıldı. Yöntem bölümündeki kontroller bu tercihin sonucu değiştirmediğini gösteriyor.</p>
+  <p lang="en">The usual difficulty metric is wins divided by attempts. This number mixes two things: how hard a level is and who plays it. Strong players reach late levels, and weak players make more attempts. A Rasch model fitted as a mixed model separates the two. Every level gets a difficulty and every player gets a skill. A day term absorbs good and bad days. This model beats the model with levels only by <span data-f="aic_gain"></span> AIC points. It also brings overdispersion down from <span data-f="disp0"></span> to <span data-f="dispersion"></span>. Player skill has a standard deviation of <span data-f="sigma"></span> on the logit scale (95% CI <span data-f="sigma_ci"></span>).</p>
+  <p lang="tr">Alışılmış zorluk ölçüsü, galibiyetlerin denemelere oranı. Bu oran iki şeyi karıştırıyor: seviyenin ne kadar zor olduğunu ve onu kimin oynadığını. Güçlü oyuncular ileri seviyelere ulaşıyor, zayıf oyuncular daha çok deneme yapıyor. Karma model olarak kurulan bir Rasch modeli bu ikisini ayırıyor. Her seviyeye bir zorluk, her oyuncuya bir beceri düzeyi veriliyor. Bir gün terimi de iyi ve kötü günleri topluyor. Bu model, yalnızca seviyeye bakan modelden <span data-f="aic_gain"></span> AIC puanı daha iyi. Aşırı yayılımı da <span data-f="disp0"></span> düzeyinden <span data-f="dispersion"></span> düzeyine indiriyor. Oyuncu becerisinin standart sapması logit ölçeğinde <span data-f="sigma"></span> (%95 GA <span data-f="sigma_ci"></span>).</p>
+  <p lang="en">Level <span data-f="hard_level"></span> is the hardest. The typical player clears it on <span data-f="hard_p50"></span> of tries, so about <span data-f="hard_tries50"></span> attempts. A player in the bottom 10% of skill needs about <span data-f="hard_tries10"></span>. A player in the top 10% needs about <span data-f="hard_tries90"></span>. A single difficulty number per level hides this spread.</p>
+  <p lang="tr">En zor seviye <span data-f="hard_level"></span>. Tipik oyuncunun bu seviyeyi tek denemede geçme olasılığı <span data-f="hard_p50"></span>. Bu da yaklaşık <span data-f="hard_tries50"></span> deneme demek. Beceride en alt %10'daki bir oyuncu yaklaşık <span data-f="hard_tries10"></span> denemeye ihtiyaç duyuyor. En üst %10'daki bir oyuncu için bu sayı yaklaşık <span data-f="hard_tries90"></span>. Seviye başına tek bir zorluk sayısı bu farkı gizliyor.</p>
+
+  <figure class="fig" id="c-diff">
+    <h3 class="ft"><span lang="en">Expected tries to clear each level</span><span lang="tr">Her seviyeyi geçmek için beklenen deneme sayısı</span></h3>
+    <p class="fs"><span lang="en">Rasch model fitted as a mixed model, log scale. The band covers players from the 10th to the 90th skill percentile.</span><span lang="tr">Karma model olarak kurulan Rasch modeli, logaritmik ölçek. Bant, beceride 10. ile 90. yüzdelik arasındaki oyuncuları kapsıyor.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <p lang="en">The naive rate makes late levels look up to <span data-f="naive_over"></span> easier than they are (level <span data-f="naive_over_level"></span>). The reason is that players who get that far are better than average. Grouping players by the furthest level they reached shows this selection. Players who stopped within levels <span data-f="sel_low_band"></span> would clear a level of median difficulty <span data-f="sel_low"></span> of the time. For players who reached the last level, the figure is <span data-f="sel_last"></span>.</p>
+  <p lang="tr">Basit oran ileri seviyeleri olduğundan daha kolay gösteriyor. Bu fark <span data-f="naive_over_level"></span>. seviyede <span data-f="naive_over"></span> düzeyine çıkıyor. Bunun nedeni, oraya kadar gelen oyuncuların ortalamadan iyi olması. Oyuncuları ulaştıkları en ileri seviyeye göre gruplamak bu seçilimi açıkça gösteriyor. <span data-f="sel_low_band"></span>. seviyeler arasında bırakanların medyan zorluktaki bir seviyeyi geçme olasılığı <span data-f="sel_low"></span>. Son seviyeye ulaşanlarda bu olasılık <span data-f="sel_last"></span>.</p>
+
+  <figure class="fig" id="c-sel">
+    <h3 class="ft"><span lang="en">Who reaches the late levels</span><span lang="tr">İleri seviyelere kim ulaşıyor</span></h3>
+    <p class="fs"><span lang="en">Players are grouped by the furthest level they reached. Each dot shows the group's chance to clear a level of median difficulty. Lines: 95% intervals.</span><span lang="tr">Oyuncular ulaştıkları en ileri seviyeye göre gruplandı. Her nokta, grubun medyan zorluktaki bir seviyeyi geçme olasılığını gösteriyor. Çizgiler: %95 aralıklar.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <p lang="en">A simulation shows what this spread costs in waiting time. It plays the whole episode under the lives rule: five lives, one life back every 30 minutes, one life lost per failed try. Breaks a player would take anyway are left out. The median player needs about <span data-f="tries_med"></span> tries and waits at least <span data-f="wait_med"></span> for lives. A player in the bottom 10% needs about <span data-f="tries_p10"></span> tries and waits at least <span data-f="wait_p10"></span> (<span data-f="wait_p10_days"></span> days). A player in the top 10% needs <span data-f="tries_p90"></span> tries and waits <span data-f="wait_p90"></span>. The same content costs one player about a day of waiting and another most of a week. This is why difficulty should be tuned to the player as well as to the level.</p>
+  <p lang="tr">Bir simülasyon, bu farkın bekleme süresi olarak bedelini gösteriyor. Simülasyon tüm bölümü can kuralıyla oynatıyor: beş can, her 30 dakikada bir can geri geliyor, başarısız her deneme bir can götürüyor. Oyuncunun zaten vereceği molalar hesaba katılmadı. Medyan oyuncu yaklaşık <span data-f="tries_med"></span> denemeye ihtiyaç duyuyor ve can için en az <span data-f="wait_med"></span> bekliyor. En alt %10'daki oyuncu yaklaşık <span data-f="tries_p10"></span> deneme yapıyor ve en az <span data-f="wait_p10"></span> bekliyor (<span data-f="wait_p10_days"></span> gün). En üst %10'daki oyuncu için bu sayılar <span data-f="tries_p90"></span> deneme ve <span data-f="wait_p90"></span>. Aynı içerik bir oyuncuya yaklaşık bir gün, diğerine neredeyse bir hafta bekleme olarak dönüyor. Bu yüzden zorluk seviyeyle birlikte oyuncuya göre de ayarlanmalı.</p>
+
+  <figure class="fig" id="c-lives">
+    <h3 class="ft"><span lang="en">Hours spent waiting for lives to finish the episode</span><span lang="tr">Bölümü bitirmek için can beklemeye harcanan saat</span></h3>
+    <p class="fs"><span lang="en">Simulated: 5 lives, one back every 30 minutes, 3 minutes per try. Column: median run for a player at that skill percentile. Line: 90th percentile of runs.</span><span lang="tr">Simülasyon: 5 can, her 30 dakikada bir can, deneme başına 3 dakika. Sütun: o beceri yüzdeliğindeki oyuncu için medyan sonuç. Çizgi: simülasyon sonuçlarının 90. yüzdeliği.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+</div></section>
+
+<!-- ───────────────────────── experiment ───────────────────────── -->
+<section class="band" id="experiment"><div class="wrap steps">
+  <h2><span lang="en">The best known A/B result shrinks by more than half</span><span lang="tr">En bilinen A/B sonucu yarıdan fazla küçülüyor</span></h2>
+  <p lang="en">Cookie Cats is one of the most used datasets for teaching mobile A/B tests. It has <span data-f="ck_players"></span> players, randomly assigned to a progress gate at level 30 or level 40. The usual analysis says that day 7 retention falls from <span data-f="d7_30"></span> to <span data-f="d7_40"></span> when the gate is at 40. That is a gap of <span data-f="naive"></span> in favour of gate 30 (<span data-f="naive_p"></span>). Four checks change this picture.</p>
+  <p lang="tr">Cookie Cats, mobil A/B testlerini öğretmek için en çok kullanılan veri setlerinden biri. <span data-f="ck_players"></span> oyuncu, rastgele olarak 30. ya da 40. seviyedeki bir ilerleme kapısına atanmış. Yaygın analize göre kapı 40'ta olunca 7. gün elde tutma oranı <span data-f="d7_30"></span> düzeyinden <span data-f="d7_40"></span> düzeyine düşüyor. Bu, 30. seviye lehine <span data-f="naive"></span> fark demek (<span data-f="naive_p"></span>). Dört kontrol bu tabloyu değiştiriyor.</p>
+
+  <h3><span lang="en">The groups are not the same size</span><span lang="tr">Gruplar eşit büyüklükte değil</span></h3>
+  <p lang="en">Gate 30 has <span data-f="ck_n30"></span> players and gate 40 has <span data-f="ck_n40"></span>. A fair coin flip would rarely produce a gap of <span data-f="srm_gap"></span> (chi squared test, <span data-f="srm_p"></span>). This is called a sample ratio mismatch. It warns that the groups may not be comparable. Reaching level 30 takes at least 29 rounds. Players with fewer rounds never met either gate, so the test cannot have changed anything for them. All of the imbalance is in this group: gate 40 has <span data-f="srm_gap_never"></span> more of these players (<span data-f="srm_p_never"></span>). Among players who could reach a gate, the groups differ by only <span data-f="srm_gap_reach_abs"></span> (<span data-f="srm_p_reach"></span>).</p>
+  <p lang="tr">30. seviye grubunda <span data-f="ck_n30"></span>, 40. seviye grubunda <span data-f="ck_n40"></span> oyuncu var. Adil bir yazı tura <span data-f="srm_gap"></span> kişilik bir farkı nadiren üretir (ki kare testi, <span data-f="srm_p"></span>). Buna örneklem oranı uyumsuzluğu (SRM) deniyor. Grupların karşılaştırılabilir olmayabileceğini gösteren bir uyarı bu. 30. seviyeye ulaşmak en az 29 tur gerektiriyor. Daha az tur oynayanlar hiçbir kapıyla karşılaşmadı. Yani deney onlarda hiçbir şeyi değiştirmiş olamaz. Dengesizliğin tamamı bu grupta: 40. seviye grubunda bu oyunculardan <span data-f="srm_gap_never"></span> fazla var (<span data-f="srm_p_never"></span>). Kapıya ulaşabilen oyuncularda ise iki grup arasındaki fark yalnızca <span data-f="srm_gap_reach_abs"></span> oyuncu (<span data-f="srm_p_reach"></span>).</p>
+
+  <figure class="fig" id="c-srm">
+    <h3 class="ft"><span lang="en">Extra players in the gate 40 group, by whether they could reach a gate</span><span lang="tr">Kapıya ulaşıp ulaşamamalarına göre 40. seviye grubundaki fazla oyuncu</span></h3>
+    <p class="fs"><span lang="en">Players in gate 40 minus players in gate 30. The grey band is the 95% range a fair coin flip would produce.</span><span lang="tr">40. seviye grubundaki oyuncu sayısı eksi 30. seviye grubundaki. Gri bant, adil bir yazı turanın üreteceği %95 aralık.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <h3><span lang="en">Players quit right after the gate</span><span lang="tr">Oyuncular kapıdan hemen sonra bırakıyor</span></h3>
+  <p lang="en">If the gate has any effect, it should change where players stop. Among players who could reach a gate, <span data-f="pile_total"></span> more per 1,000 in the gate 30 group stop between rounds <span data-f="pile_lo"></span> and <span data-f="pile_hi"></span>. This is right after the gate at level 30. The two bands show <span data-f="pile_a"></span> and <span data-f="pile_b"></span> per 1,000, and both are outside the noise. So the test did reach players and acted where it should.</p>
+  <p lang="tr">Kapının bir etkisi varsa, oyuncuların nerede bıraktığını değiştirmesi gerekir. Kapıya ulaşabilen oyuncular arasında, 30. seviye grubunda her 1.000 oyuncudan <span data-f="pile_total"></span> tanesi daha <span data-f="pile_lo"></span> ile <span data-f="pile_hi"></span>. turlar arasında bırakıyor. Bu aralık, 30. seviyedeki kapının hemen ardı. İki aralıkta değerler 1.000 oyuncuda <span data-f="pile_a"></span> ve <span data-f="pile_b"></span>, ikisi de gürültü sınırının dışında. Yani deney oyunculara ulaşmış ve olması gereken yerde etki etmiş.</p>
+
+  <figure class="fig" id="c-fp">
+    <h3 class="ft"><span lang="en">Where players stop: gate 30 minus gate 40, per 1,000 players</span><span lang="tr">Oyuncular nerede bırakıyor: 30. seviye eksi 40. seviye, 1.000 oyuncu başına</span></h3>
+    <p class="fs"><span lang="en">Players who could reach a gate (29 rounds or more), by total rounds played, in bands of five rounds. Lines: 95% intervals.</span><span lang="tr">Kapıya ulaşabilen oyuncular (29 tur ve üzeri), oynanan toplam tura göre beşer turluk aralıklarda. Çizgiler: %95 aralıklar.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <h3><span lang="en">The corrected effect is smaller and less certain</span><span lang="tr">Düzeltilmiş etki daha küçük ve daha belirsiz</span></h3>
+  <p lang="en">Players who never saw a gate still show a day 7 gap of <span data-f="placebo"></span>. By design the true effect in this group is zero. So this gap shows the noise and group mix that the simple comparison carries. Among players who could reach a gate, the groups are balanced. Here the gap is <span data-f="exposed"></span>, and a beta binomial model gives a <span data-f="exposed_prob"></span> chance that gate 30 is better. Only <span data-f="exposed_share"></span> of players get that far. So the effect for all players is <span data-f="exposed_share"></span> × <span data-f="exposed"></span> = <b><span data-f="robust"></span></b>. Its 95% bootstrap interval still includes zero (<span data-f="robust_p"></span>).</p>
+  <p lang="tr">Hiç kapı görmeyen oyuncularda bile 7. gün farkı <span data-f="placebo"></span>. Bu grupta gerçek etki tasarım gereği sıfır. Yani bu fark, basit karşılaştırmanın taşıdığı gürültüyü ve grup yapısının etkisini gösteriyor. Kapıya ulaşabilen oyuncularda gruplar dengeli. Burada fark <span data-f="exposed"></span> ve beta binom modeline göre 30. seviyenin daha iyi olma olasılığı <span data-f="exposed_prob"></span>. Oraya ulaşan oyuncuların payı yalnızca <span data-f="exposed_share"></span>. Bu yüzden tüm oyuncular için etki <span data-f="exposed_share"></span> × <span data-f="exposed"></span> = <b><span data-f="robust"></span></b>. Bu tahminin %95 bootstrap aralığı sıfırı da içeriyor (<span data-f="robust_p"></span>).</p>
+
+  <figure class="fig" id="c-forest">
+    <h3 class="ft"><span lang="en">Day 7 retention difference, gate 30 minus gate 40</span><span lang="tr">7. gün elde tutma farkı, 30. seviye eksi 40. seviye</span></h3>
+    <p class="fs"><span lang="en">Percentage points. Dots are estimates and lines are 95% intervals. Right of zero favours gate 30.</span><span lang="tr">Yüzde puan. Noktalar tahmin, çizgiler %95 aralık. Sıfırın sağı 30. seviye lehine.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <h3><span lang="en">What the raw gap is made of</span><span lang="tr">Ham fark nelerden oluşuyor</span></h3>
+  <p lang="en">Group mix explains <span data-f="composition_share"></span> of the raw gap (<span data-f="composition_abs"></span>). Gate 40 simply has more players with low engagement, and they rarely come back on day 7. Another <span data-f="placebo_share"></span> (<span data-f="placebo_noise_abs"></span>) is the placebo gap among players who never saw a gate. The remaining <span data-f="kept_share"></span> is the corrected effect.</p>
+  <p lang="en">The effect still favours gate 30. But with <span data-f="ck_players"></span> players, the smallest day 7 effect this test can detect with 80% power is <span data-f="mde_d7"></span>. That is about twice the corrected effect. A new test with 80% power for the <span data-f="exposed"></span> effect among exposed players would need about <span data-f="rerun_installs"></span> installs. That is <span data-f="rerun_x"></span> the original. Per 100,000 installs, the raw reading says a gate at 40 costs <span data-f="per100k_naive"></span> day 7 players. The corrected reading says <span data-f="per100k_robust"></span>. Its 95% interval includes zero, and its upper end is <span data-f="per100k_hi"></span>.</p>
+  <p lang="tr">Ham farkın parçaları şöyle. Grup yapısının payı <span data-f="composition_share"></span> (<span data-f="composition_abs"></span>). 40. seviye grubunda oyuna az bağlanan oyuncular daha fazla ve bu oyuncular 7. gün nadiren geri dönüyor. Kapı görmemiş oyunculardaki plasebo farkının payı <span data-f="placebo_share"></span> (<span data-f="placebo_noise_abs"></span>). Geriye kalan <span data-f="kept_share"></span> düzeltilmiş etki.</p>
+  <p lang="tr">Etki hâlâ 30. seviye lehine. Ama <span data-f="ck_players"></span> oyuncuyla bu testin %80 güçle yakalayabileceği en küçük 7. gün etkisi <span data-f="mde_d7"></span>. Bu, düzeltilmiş etkinin yaklaşık iki katı. Kapıya ulaşan oyunculardaki <span data-f="exposed"></span> etkiyi %80 güçle yakalayacak yeni bir test yaklaşık <span data-f="rerun_installs"></span> kurulum gerektirir. Bu, ilk testin <span data-f="rerun_k"></span> katı. 100.000 kurulum başına ham okuma, 40. seviyedeki kapının <span data-f="per100k_naive"></span> yedinci gün oyuncusuna mal olduğunu söylüyor. Düzeltilmiş okuma <span data-f="per100k_robust"></span> diyor. Bu tahminin %95 aralığı sıfırı da içeriyor ve üst sınırı <span data-f="per100k_hi"></span>.</p>
+
+  <figure class="fig" id="c-water">
+    <h3 class="ft"><span lang="en">What the raw day 7 gap is made of</span><span lang="tr">Ham 7. gün farkının parçaları</span></h3>
+    <p class="fs"><span lang="en">Percentage points, gate 30 minus gate 40.</span><span lang="tr">Yüzde puan, 30. seviye eksi 40. seviye.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <p class="small" lang="en">Two smaller notes. Day 1 retention behaves the same way. The overall gap is <span data-f="d1_naive"></span>. Among players who could reach a gate it is <span data-f="d1_exposed_abs"></span>, and this time in favour of gate 40. One gate 30 player also logged <span data-f="outlier"></span> rounds. Without that single row, the two groups have the same mean rounds (<span data-f="mean_wo30"></span> and <span data-f="mean_wo40"></span>).</p>
+  <p class="small" lang="tr">İki küçük not daha. 1. gün elde tutma da aynı şekilde davranıyor. Genel fark <span data-f="d1_naive"></span>. Kapıya ulaşabilen oyuncularda ise fark <span data-f="d1_exposed_abs"></span> ve bu kez 40. seviye lehine. Ayrıca 30. seviye grubundaki bir oyuncu <span data-f="outlier"></span> tur kaydetmiş. Bu tek satır çıkarılınca iki grubun ortalama tur sayısı aynı (<span data-f="mean_wo30"></span> ve <span data-f="mean_wo40"></span>).</p>
+</div></section>
+
+<!-- ───────────────────────── reviews ───────────────────────── -->
+<section class="band alt" id="reviews"><div class="wrap">
+  <h2><span lang="en">Every game gets its own complaints</span><span lang="tr">Her oyun farklı şikâyetler alıyor</span></h2>
+  <p lang="en"><span data-f="rev_total"></span> App Store reviews of eight puzzle games were collected from the US, UK, Canadian and Australian stores. The analysis uses the <span data-f="rev_en"></span> English reviews posted since <span data-f="rev_since"></span>. A filter based on common function words removed <span data-f="rev_fr"></span> French and Spanish reviews. Reviewer names were never stored, and no review is quoted here.</p>
+  <p lang="tr">Sekiz bulmaca oyunu için ABD, Birleşik Krallık, Kanada ve Avustralya mağazalarından <span data-f="rev_total"></span> App Store yorumu toplandı. Analiz, <span data-f="rev_since"></span> sonrasında yazılan <span data-f="rev_en"></span> İngilizce yorumu kullanıyor. Sık geçen işlev sözcüklerine dayanan bir filtre <span data-f="rev_fr"></span> Fransızca ve İspanyolca yorumu ayıkladı. Yorum yazanların adları hiç saklanmadı ve burada hiçbir yorum alıntılanmıyor.</p>
+  <p lang="en">Written reviews average between <span data-f="written_lo"></span> and <span data-f="written_hi"></span> per game. The same games have lifetime store ratings between <span data-f="life_lo"></span> and <span data-f="life_hi"></span>. Most ratings are silent taps. The text is where players explain what went wrong. So the text is useful for finding problems. As a score, it would make every game look worse than its rating.</p>
+  <p lang="tr">Yazılı yorumların oyun başına ortalaması <span data-f="written_lo"></span> ile <span data-f="written_hi"></span> arasında. Aynı oyunların mağazadaki genel puanı ise <span data-f="life_lo"></span> ile <span data-f="life_hi"></span> arasında. Puanların çoğu yorumsuz verilen yıldızlar. Oyuncu neyin ters gittiğini metinde anlatıyor. Bu yüzden metin, sorunları bulmak için kullanışlı. Bir puan olarak kullanılırsa her oyunu mağaza puanından daha kötü gösterir.</p>
+
+  <figure class="fig" id="c-dumb">
+    <h3 class="ft"><span lang="en">Written reviews against the lifetime store rating</span><span lang="tr">Yazılı yorumlar ve mağazadaki genel puan</span></h3>
+    <p class="fs"><span lang="en">Mean stars of written reviews (last 12 months, four stores) and the lifetime rating in the US App Store.</span><span lang="tr">Yazılı yorumların ortalama yıldızı (son 12 ay, dört mağaza) ve ABD App Store'daki genel puan.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <p lang="en">The topics in the chart at the top of this page come from a topic model (NMF) on weighted word counts. The number of topics was chosen by stability. For each candidate K, the model was fitted 20 times on random 80% samples, and the runs were matched by their top words. K = <span data-f="k"></span> was the most stable. Verdict words such as love or hate were held out, so the topics describe what a review is about. Each topic was then scored with an ordinal regression of the star rating on topic shares (<span data-f="polr_n"></span> reviews with enough text). Game and country were held fixed.</p>
+  <p lang="tr">Sayfanın başındaki grafikteki konular, ağırlıklı kelime sayıları üzerinde kurulan bir konu modelinden (NMF) geliyor. Konu sayısı kararlılığa göre seçildi. Her aday K için model, rastgele %80'lik örneklemlerde 20 kez kuruldu ve sonuçlar en sık kelimelerine göre eşleştirildi. En kararlı sonuç K = <span data-f="k"></span> oldu. Love ya da hate gibi hüküm kelimeleri dışarıda tutuldu. Böylece konular yorumun neyle ilgili olduğunu anlatıyor. Ardından her konu, yıldız puanının konu paylarına göre sıralı regresyonuyla puanlandı (yeterli metni olan <span data-f="polr_n"></span> yorum). Oyun ve ülke sabit tutuldu.</p>
+  <p lang="en">Two complaints cost far more than difficulty. A review about paying to progress has an expected rating of <span data-f="pay_stars"></span>. A review about the game not matching its ads gets <span data-f="ads_stars"></span>. A review about hard levels gets <span data-f="hard_stars"></span>. The words point the same way. Challenging is one of the most reliable markers of a 4 or 5 star review (z = <span data-f="z_challenging"></span>). Impossible marks 1 and 2 star reviews (z = <span data-f="z_impossible"></span>), next to money and pay. Players accept a hard level. They object when the way out is a purchase.</p>
+  <p lang="tr">İki şikâyet zorluktan çok daha pahalı. İlerlemek için ödeme baskısından söz eden bir yorumun beklenen puanı <span data-f="pay_stars"></span>. Oyunun reklamındaki gibi olmadığını söyleyen bir yorumunki <span data-f="ads_stars"></span>. Zor seviyelerden söz eden bir yorumunki ise <span data-f="hard_stars"></span>. Kelimeler de aynı yönü gösteriyor. Challenging (zorlayıcı), 4 ve 5 yıldızlı yorumların en güvenilir işaretlerinden biri (z = <span data-f="z_challenging"></span>). Impossible (imkânsız) ise money ve pay ile birlikte 1 ve 2 yıldızlı yorumlarda öne çıkıyor (z = <span data-f="z_impossible"></span>). Oyuncu zor bir seviyeyi kabul ediyor. İtiraz ettiği şey, çıkış yolunun satın alma olması.</p>
+
+  <figure class="fig" id="c-words">
+    <h3 class="ft"><span lang="en">Words that separate unhappy from happy reviews</span><span lang="tr">Mutsuz ve mutlu yorumları ayıran kelimeler</span></h3>
+    <p class="fs"><span lang="en">Fightin' Words method with an informative prior (Monroe, Colaresi and Quinn 2008). Bar length is the z score, on one scale for both panels. Each review counts once per word. Praise is general and consistent. Complaints are specific and spread over many words.</span><span lang="tr">Bilgilendirici önsel dağılımlı Fightin' Words yöntemi (Monroe, Colaresi ve Quinn 2008). Çubuk uzunluğu z skoru ve iki panelde aynı ölçekte. Her yorum bir kelimeyi bir kez sayar. Övgü genel ve tutarlı. Şikâyetler ise özgül ve pek çok kelimeye dağılmış.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <p lang="en">Each game has its own mix. Royal Kingdom's reviews spend <span data-f="rk_ads"></span> of their text on advertising, the highest share in the sample. Its unhappy reviewers mostly mention ads that do not match the game. <span data-f="pay_top_game"></span> has the largest share about paying to progress (<span data-f="pay_top"></span>). Unhappy Candy Crush Saga reviews mention crashes and the gold bar economy. Gardenscapes and Homescapes players write about losing team chat.</p>
+  <p lang="tr">Her oyunun kendi karışımı var. Royal Kingdom yorumlarında reklamların payı <span data-f="rk_ads"></span>, örneklemdeki en yüksek pay. Mutsuz yorumcular en çok oyunla uyuşmayan reklamlardan söz ediyor. İlerlemek için ödeme baskısının en yüksek payı <span data-f="pay_top_game"></span> oyununda (<span data-f="pay_top"></span>). Candy Crush Saga'nın mutsuz yorumları çökmelerden ve altın külçe ekonomisinden söz ediyor. Gardenscapes ve Homescapes oyuncuları ise takım sohbetinin kaldırılmasından yakınıyor.</p>
+
+  <figure class="fig" id="c-prev">
+    <h3 class="ft"><span lang="en">Share of review text by topic and game</span><span lang="tr">Konu ve oyuna göre yorum metni payı</span></h3>
+    <p class="fs"><span lang="en">Average topic share per review. Rows run from the lowest rated topic down. Cells of 20% or more are labelled.</span><span lang="tr">Yorum başına ortalama konu payı. Satırlar en düşük puanlı konudan başlıyor. %20 ve üzeri hücreler etiketli.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <figure class="fig" id="t-sig">
+    <h3 class="ft"><span lang="en">What unhappy players of each game mention most</span><span lang="tr">Her oyunda mutsuz oyuncuların en çok andığı konular</span></h3>
+    <p class="fs"><span lang="en">Words that appear more often in a game's 1 and 2 star reviews than in the other seven games (z scores). Strong: at least one word above z = 4. Weak: no word above z = 3.</span><span lang="tr">Bir oyunun 1 ve 2 yıldızlı yorumlarında diğer yedi oyuna göre daha sık geçen kelimeler (z skorları). Güçlü: en az bir kelime z = 4'ün üstünde. Zayıf: hiçbir kelime z = 3'ün üstünde değil.</span></p>
+    <div class="tbl"></div>
+  </figure>
+</div></section>
+
+<!-- ───────────────────────── playbook ───────────────────────── -->
+<section class="band" id="playbook"><div class="wrap">
+  <h2><span lang="en">What a puzzle team can do</span><span lang="tr">Bir bulmaca ekibi için öneriler</span></h2>
+  <div class="play">
+    <div><h3><span lang="en">Check group sizes before the effect</span><span lang="tr">Etkiye bakmadan önce grup sayılarını kontrol et</span></h3>
+      <p lang="en">A sample ratio test is one line of SQL. Run it on every experiment and split it by exposure. An imbalance among players who never reached the change points to a problem in assignment or logging. The feature itself cannot cause it.</p>
+      <p lang="tr">Örneklem oranı testi tek satır SQL. Her deneyde çalıştırın ve maruz kalmaya göre ayırın. Değişikliğe hiç ulaşmamış oyuncular arasındaki dengesizlik, atamada ya da kayıtta bir sorun olduğunu gösterir. Özelliğin kendisi buna yol açamaz.</p></div>
+    <div><h3><span lang="en">Measure the players the change can reach</span><span lang="tr">Değişikliğin ulaşabildiği oyuncuları ölç</span></h3>
+      <p lang="en">Define exposure before launch. For a level gate, that means reaching the level. Then size the test for exposed players. Everyone else adds noise, but they also give you a free placebo group.</p>
+      <p lang="tr">Maruz kalmayı test başlamadan tanımlayın. Seviye kapısı için bu, o seviyeye ulaşmak demek. Örneklemi de maruz kalan oyunculara göre hesaplayın. Geri kalan herkes gürültü katar, ama size bedava bir plasebo grubu da verir.</p></div>
+    <div><h3><span lang="en">Tune difficulty to the player</span><span lang="tr">Zorluğu oyuncuya göre ayarla</span></h3>
+      <p lang="en">Level difficulty estimated with player skill held fixed is a stable design target. The spread in tries shows how much room a dynamic difficulty system has. Players at risk of leaving can lose fewer lives, and the rest keep the full challenge.</p>
+      <p lang="tr">Oyuncu becerisi sabit tutularak tahmin edilen seviye zorluğu sağlam bir tasarım hedefi. Denemelerdeki fark, dinamik bir zorluk sisteminin ne kadar alanı olduğunu gösteriyor. Oyunu bırakma riski olan oyuncular daha az can kaybedebilir, diğerleri aynı zorlukla oynamaya devam eder.</p></div>
+    <div><h3><span lang="en">Make hard levels winnable without paying</span><span lang="tr">Zor seviyeler ödeme yapmadan da geçilebilmeli</span></h3>
+      <p lang="en">Reviews reward challenge. They punish the feeling that progress is for sale. For every release, track the share of reviews about paying to progress next to revenue.</p>
+      <p lang="tr">Yorumlar zorluğu ödüllendiriyor, ilerlemenin satılık olduğu hissini cezalandırıyor. Her sürümde, ödeme baskısından söz eden yorumların payını gelirle yan yana izleyin.</p></div>
+    <div><h3><span lang="en">Track whether ads match the game</span><span lang="tr">Reklamın oyunla uyuşup uyuşmadığını izle</span></h3>
+      <p lang="en">The lowest rated topic is a game that does not match its ads. Players who install expecting something else are the least satisfied reviewers in this sample. Track this topic's share for each campaign creative.</p>
+      <p lang="tr">En düşük puanlı konu, reklamıyla uyuşmayan oyun. Başka bir şey bekleyerek indiren oyuncular bu örneklemdeki en memnuniyetsiz yorumcular. Bu konunun payını her reklam kreatifi için ayrı izleyin.</p></div>
+  </div>
+</div></section>
+
+<!-- ───────────────────────── methods ───────────────────────── -->
+<section class="band alt" id="methods"><div class="wrap">
+  <h2><span lang="en">Data, methods and limits</span><span lang="tr">Veri, yöntem ve sınırlar</span></h2>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th><span lang="en">Source</span><span lang="tr">Kaynak</span></th><th><span lang="en">Content</span><span lang="tr">İçerik</span></th><th><span lang="en">Size</span><span lang="tr">Boyut</span></th><th><span lang="en">Terms and handling</span><span lang="tr">Koşullar ve kullanım</span></th></tr></thead>
+    <tbody>
+      <tr><td>Apple App Store RSS: top grossing games and Puzzle charts</td><td><span lang="en"><span data-f="stores"></span> countries, collected <span data-f="collected"></span></span><span lang="tr"><span data-f="stores"></span> ülke, <span data-f="collected"></span> tarihinde toplandı</span></td><td><span lang="en"><span data-f="chart_rows"></span> ranked rows</span><span lang="tr"><span data-f="chart_rows"></span> sıralı satır</span></td><td><span lang="en">Public feed. A rank is not revenue.</span><span lang="tr">Açık akış. Sıra, gelir değildir.</span></td></tr>
+      <tr><td>Apple App Store RSS: customer reviews</td><td><span lang="en">8 puzzle games; US, UK, Canada, Australia</span><span lang="tr">8 bulmaca oyunu; ABD, Birleşik Krallık, Kanada, Avustralya</span></td><td><span lang="en"><span data-f="rev_total"></span> reviews, <span data-f="rev_en"></span> analysed</span><span lang="tr"><span data-f="rev_total"></span> yorum, <span data-f="rev_en"></span> tanesi incelendi</span></td><td><span lang="en">Public feed. Names were not stored. Text was analysed in aggregate and not quoted.</span><span lang="tr">Açık akış. Adlar saklanmadı. Metin toplu olarak incelendi ve alıntılanmadı.</span></td></tr>
+      <tr><td><a href="https://performance-partners.apple.com/search-api">iTunes Lookup API</a></td><td><span lang="en">Lifetime ratings, versions, release dates</span><span lang="tr">Genel puan, sürümler, çıkış tarihleri</span></td><td><span lang="en">8 apps</span><span lang="tr">8 uygulama</span></td><td><span lang="en">Public API.</span><span lang="tr">Açık API.</span></td></tr>
+      <tr><td>Candy Crush Saga level data (<a href="https://www.openml.org/search?type=data&amp;id=43471">OpenML #43471</a>)</td><td><span lang="en">15 levels, 1 to 7 January 2014</span><span lang="tr">15 seviye, 1 ile 7 Ocak 2014</span></td><td><span lang="en"><span data-f="cc_rows"></span> rows</span><span lang="tr"><span data-f="cc_rows"></span> satır</span></td><td><span lang="en">Public research dataset.</span><span lang="tr">Açık araştırma veri seti.</span></td></tr>
+      <tr><td>Cookie Cats A/B test (<a href="https://github.com/robguilarr/ab_testing_cookie_cats">GitHub</a>)</td><td><span lang="en">Progress gate at level 30 or 40</span><span lang="tr">30. ya da 40. seviyede ilerleme kapısı</span></td><td><span lang="en"><span data-f="ck_players"></span> players</span><span lang="tr"><span data-f="ck_players"></span> oyuncu</span></td><td><span lang="en">Public teaching dataset. The copy used was checked against its GitHub source.</span><span lang="tr">Açık eğitim veri seti. Kullanılan kopya GitHub kaynağıyla karşılaştırıldı.</span></td></tr>
+    </tbody>
+  </table></div>
+  <p lang="en">The cleaned data behind every chart is in one Excel file. <a href="https://duruunalan.com/puzzle/puzzle_game_data.xlsx" download>Download the Excel file</a>. Its README sheet lists the sources, their terms and each cleaning step. Review texts are not in the file. Reviewers own their words, and this study uses them only in aggregate. The code is on GitHub: <a href="https://github.com/mfduru/puzzle-game-analytics">github.com/mfduru/puzzle-game-analytics</a>.</p>
+  <p lang="tr">Grafiklerin arkasındaki temizlenmiş veri tek bir Excel dosyasında. <a href="https://duruunalan.com/puzzle/puzzle_game_data.xlsx" download>Excel dosyasını indir</a>. Dosyadaki README sayfası kaynakları, kullanım koşullarını ve her temizlik adımını listeliyor. Yorum metinleri dosyada yok. Metinler yorumu yazanlara ait ve bu çalışma onları yalnızca toplu olarak kullanıyor. Kod GitHub'da: <a href="https://github.com/mfduru/puzzle-game-analytics">github.com/mfduru/puzzle-game-analytics</a>.</p>
+
+  <h3><span lang="en">Pipeline</span><span lang="tr">İşlem hattı</span></h3>
+  <p lang="en">Python collects the App Store data with its standard library only. DuckDB SQL loads every source, removes duplicate reviews and flags bad rows instead of deleting them. R fits the mixed models (lme4, checked against glmmTMB), the ordinal regression (MASS) and the word statistics. Python runs the experiment analysis (pandas, NumPy, SciPy) and the topic model (sklearn). Every number in the text is generated from the result files at build time, so the text always matches the charts.</p>
+  <p lang="tr">App Store verisini Python, yalnızca standart kütüphanesiyle topluyor. DuckDB SQL tüm kaynakları yüklüyor, tekrar eden yorumları çıkarıyor ve hatalı satırları silmek yerine işaretliyor. R karma modelleri (lme4, glmmTMB ile karşılaştırmalı), sıralı regresyonu (MASS) ve kelime istatistiklerini kuruyor. Python deney analizini (pandas, NumPy, SciPy) ve konu modelini (sklearn) çalıştırıyor. Metindeki her sayı, derleme sırasında sonuç dosyalarından üretiliyor. Böylece metin her zaman grafiklerle uyumlu kalıyor.</p>
+
+  <h3><span lang="en">Methods used</span><span lang="tr">Kullanılan yöntemler</span></h3>
+  <p lang="en">Each method below is listed with the work it comes from. The full references are at the end of this section.</p>
+  <p lang="tr">Aşağıda her yöntem, dayandığı çalışmayla birlikte yer alıyor. Kaynakların tamamı bu bölümün sonunda.</p>
+  <div class="scroll"><table class="stack">
+    <thead><tr><th><span lang="en">Method</span><span lang="tr">Yöntem</span></th><th><span lang="en">Used for</span><span lang="tr">Kullanıldığı yer</span></th><th><span lang="en">Reference</span><span lang="tr">Kaynak</span></th></tr></thead>
+    <tbody>
+      <tr><td><span lang="en">Rasch model fitted as a binomial mixed model</span><span lang="tr">Binom karma model olarak kurulan Rasch modeli</span></td><td><span lang="en">Level difficulty and player skill</span><span lang="tr">Seviye zorluğu ve oyuncu becerisi</span></td><td>Rasch 1960; De Boeck <span lang="en">et al.</span><span lang="tr">vd.</span> 2011; Bates <span lang="en">et al.</span><span lang="tr">vd.</span> 2015</td></tr>
+      <tr><td><span lang="en">Random effect for each observation</span><span lang="tr">Her gözlem için rastgele etki</span></td><td><span lang="en">Overdispersion: good and bad days</span><span lang="tr">Aşırı yayılım: iyi ve kötü günler</span></td><td>Harrison 2014</td></tr>
+      <tr><td><span lang="en">Second fit in another package</span><span lang="tr">Başka bir paketle ikinci tahmin</span></td><td><span lang="en">Checking the difficulty model</span><span lang="tr">Zorluk modelinin kontrolü</span></td><td>Brooks <span lang="en">et al.</span><span lang="tr">vd.</span> 2017</td></tr>
+      <tr><td><span lang="en">Simulation of the lives rule</span><span lang="tr">Can kuralının simülasyonu</span></td><td><span lang="en">Waiting time for lives</span><span lang="tr">Can için bekleme süresi</span></td><td><span lang="en">Own model, see Limits</span><span lang="tr">Bu çalışmanın modeli, bkz. Sınırlar</span></td></tr>
+      <tr><td><span lang="en">Sample ratio test (chi squared and binomial tests)</span><span lang="tr">Örneklem oranı testi (ki kare ve binom testleri)</span></td><td><span lang="en">Group sizes in Cookie Cats</span><span lang="tr">Cookie Cats grup büyüklükleri</span></td><td>Fabijan <span lang="en">et al.</span><span lang="tr">vd.</span> 2019</td></tr>
+      <tr><td><span lang="en">Triggered analysis: effect among exposed players, scaled to all players</span><span lang="tr">Tetiklenmiş analiz: maruz kalan oyunculardaki etki, tüm oyunculara ölçeklendi</span></td><td><span lang="en">Corrected gate effect</span><span lang="tr">Düzeltilmiş kapı etkisi</span></td><td>Deng <span lang="en">and</span><span lang="tr">ve</span> Hu 2015; Kohavi <span lang="en">et al.</span><span lang="tr">vd.</span> 2020</td></tr>
+      <tr><td><span lang="en">Negative control group</span><span lang="tr">Negatif kontrol grubu</span></td><td><span lang="en">Players who never met a gate (placebo)</span><span lang="tr">Kapıyla hiç karşılaşmayan oyuncular (plasebo)</span></td><td>Lipsitch <span lang="en">et al.</span><span lang="tr">vd.</span> 2010</td></tr>
+      <tr><td><span lang="en">Bootstrap intervals</span><span lang="tr">Bootstrap aralıkları</span></td><td><span lang="en">Gate effect and expected stars</span><span lang="tr">Kapı etkisi ve beklenen yıldız</span></td><td>Efron <span lang="en">and</span><span lang="tr">ve</span> Tibshirani 1993</td></tr>
+      <tr><td><span lang="en">Beta binomial model</span><span lang="tr">Beta binom modeli</span></td><td><span lang="en">Chance that gate 30 is better</span><span lang="tr">30. seviyenin daha iyi olma olasılığı</span></td><td>Gelman <span lang="en">et al.</span><span lang="tr">vd.</span> 2013</td></tr>
+      <tr><td><span lang="en">Power and minimum detectable effect</span><span lang="tr">Güç ve saptanabilir en küçük etki</span></td><td><span lang="en">Size of a new test</span><span lang="tr">Yeni bir testin büyüklüğü</span></td><td>Kohavi <span lang="en">et al.</span><span lang="tr">vd.</span> 2020</td></tr>
+      <tr><td><span lang="en">Term weighting and nonnegative matrix factorisation (NMF)</span><span lang="tr">Kelime ağırlıklandırma ve negatif olmayan matris ayrıştırması (NMF)</span></td><td><span lang="en">Review topics</span><span lang="tr">Yorum konuları</span></td><td>Salton <span lang="en">and</span><span lang="tr">ve</span> Buckley 1988; Lee <span lang="en">and</span><span lang="tr">ve</span> Seung 1999</td></tr>
+      <tr><td><span lang="en">Number of topics by stability, runs matched with the Hungarian algorithm</span><span lang="tr">Kararlılığa göre konu sayısı, Macar algoritmasıyla eşleştirme</span></td><td><span lang="en">Choosing K</span><span lang="tr">K seçimi</span></td><td>Greene <span lang="en">et al.</span><span lang="tr">vd.</span> 2014; Kuhn 1955</td></tr>
+      <tr><td><span lang="en">Topic coherence (NPMI)</span><span lang="tr">Konu tutarlılığı (NPMI)</span></td><td><span lang="en">A second check on K</span><span lang="tr">K için ikinci kontrol</span></td><td>Bouma 2009; Lau <span lang="en">et al.</span><span lang="tr">vd.</span> 2014</td></tr>
+      <tr><td><span lang="en">Fightin' Words: log odds with an informative Dirichlet prior</span><span lang="tr">Fightin' Words: bilgilendirici Dirichlet önselli log odds</span></td><td><span lang="en">Words of unhappy and happy reviews</span><span lang="tr">Mutsuz ve mutlu yorumların kelimeleri</span></td><td>Monroe <span lang="en">et al.</span><span lang="tr">vd.</span> 2008</td></tr>
+      <tr><td><span lang="en">Ordinal regression (proportional odds)</span><span lang="tr">Sıralı regresyon (orantılı odds)</span></td><td><span lang="en">Expected stars by topic</span><span lang="tr">Konuya göre beklenen yıldız</span></td><td>McCullagh 1980; Venables <span lang="en">and</span><span lang="tr">ve</span> Ripley 2002</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3><span lang="en">Robustness</span><span lang="tr">Sağlamlık</span></h3>
+  <ul class="list" lang="en">
+    <li>Difficulty: lme4 and glmmTMB agree to within <span data-f="tmb_diff"></span> on the logit scale. Three changes keep the level order almost the same: repairing the <span data-f="cc_bad"></span> impossible rows, dropping replayed levels and dropping the day term. The rank correlation stays at <span data-f="rank_corr_min"></span> or higher.</li>
+    <li>Experiment: the correction relies only on a split the test cannot change, which is whether a player reached 29 rounds. Classical, bootstrap and Bayesian (beta binomial) intervals agree.</li>
+    <li>Reviews: game and brand names are masked before modelling, and spelling variants of ads are merged. Each review counts once per word, so a review that repeats a word hundreds of times cannot dominate a list.</li>
+    <li>Topics: K = <span data-f="k"></span> had the highest stability among K = 5 to 14 (mean matched overlap <span data-f="k_stab"></span>).</li>
+  </ul>
+  <ul class="list" lang="tr">
+    <li>Zorluk: lme4 ve glmmTMB logit ölçeğinde <span data-f="tmb_diff"></span> farkla aynı sonucu veriyor. Üç değişiklik seviye sıralamasını neredeyse hiç değiştirmiyor: <span data-f="cc_bad"></span> imkânsız satırı onarmak, tekrar oynanan seviyeleri çıkarmak ve gün terimini kaldırmak. Sıra korelasyonu en az <span data-f="rank_corr_min"></span>.</li>
+    <li>Deney: düzeltme yalnızca deneyin değiştiremeyeceği bir ayrıma dayanıyor. Bu ayrım, oyuncunun 29 tura ulaşıp ulaşmadığı. Klasik, bootstrap ve Bayesçi (beta binom) aralıklar örtüşüyor.</li>
+    <li>Yorumlar: modelden önce oyun ve marka adları maskeleniyor, ads kelimesinin yazım çeşitleri birleştiriliyor. Her yorum bir kelimeyi bir kez sayıyor. Böylece bir kelimeyi yüzlerce kez tekrarlayan tek bir yorum bir listeye hâkim olamıyor.</li>
+    <li>Konular: K = 5 ile 14 arasında en yüksek kararlılık K = <span data-f="k"></span> için (ortalama eşleşmiş örtüşme <span data-f="k_stab"></span>).</li>
+  </ul>
+
+  <figure class="fig" id="c-ksel">
+    <h3 class="ft"><span lang="en">Choosing the number of topics</span><span lang="tr">Konu sayısını seçmek</span></h3>
+    <p class="fs"><span lang="en">Stability: mean overlap of each topic's top 10 words across 20 refits on 80% samples, matched with the Hungarian algorithm. Band: one standard deviation.</span><span lang="tr">Kararlılık: %80'lik örneklemlerde 20 yeniden kurulumda her konunun ilk 10 kelimesinin ortalama örtüşmesi, Macar algoritmasıyla eşleştirildi. Bant: bir standart sapma.</span></p>
+    <div class="plot"></div>
+    <details class="tv"><summary><span lang="en">Table view</span><span lang="tr">Tablo görünümü</span></summary><div class="tbl"></div></details>
+  </figure>
+
+  <figure class="fig" id="t-models">
+    <h3 class="ft"><span lang="en">Difficulty models compared</span><span lang="tr">Zorluk modellerinin karşılaştırması</span></h3>
+    <p class="fs"><span lang="en">Lower AIC and BIC are better. A dispersion near 1 means the model explains the spread in wins.</span><span lang="tr">Düşük AIC ve BIC daha iyi. 1'e yakın yayılım, modelin galibiyetlerdeki dağılımı açıkladığı anlamına gelir.</span></p>
+    <div class="tbl"></div>
+  </figure>
+
+  <h3><span lang="en">Limits</span><span lang="tr">Sınırlar</span></h3>
+  <ul class="list" lang="en">
+    <li>Chart ranks are a snapshot of one day. A rank shows position by grossing. Apple does not publish revenue.</li>
+    <li>The Candy Crush data are from 2014 and cover one episode. The lives simulation assumes no boosters, purchases or voluntary breaks.</li>
+    <li>Cookie Cats does not document why its groups are unbalanced. The correction assumes the gate cannot affect a player who never reached level 30. This holds by game design.</li>
+    <li>Review feeds return only the most recent reviews for each country and game. People who write reviews are not a random sample of players.</li>
+    <li>Topic names are human labels for word groups found by the model. One topic mixes boring with challenging and is named for both.</li>
+    <li>A studio's location follows the publisher's public headquarters. Peak Games, for example, counts as based in Türkiye.</li>
+  </ul>
+  <ul class="list" lang="tr">
+    <li>Liste sıraları tek günün anlık görüntüsü. Sıra, hasılata göre konumu gösteriyor. Apple gelir verisi yayımlamıyor.</li>
+    <li>Candy Crush verisi 2014'ten ve tek bir bölümü kapsıyor. Can simülasyonu güçlendirici, satın alma ya da gönüllü mola olmadığını varsayıyor.</li>
+    <li>Cookie Cats, grupların neden dengesiz olduğunu belgelemiyor. Düzeltme, 30. seviyeye hiç ulaşmamış bir oyuncunun kapıdan etkilenemeyeceğini varsayıyor. Oyunun tasarımı gereği bu doğru.</li>
+    <li>Yorum akışları her ülke ve oyun için yalnızca en son yorumları veriyor. Yorum yazanlar da oyuncuların rastgele bir örneklemi değil.</li>
+    <li>Konu adları, modelin bulduğu kelime gruplarına insanların verdiği etiketler. Bir konu boring ile challenging kelimelerini birlikte taşıyor ve adı ikisini de yansıtıyor.</li>
+    <li>Stüdyonun konumu, yayıncının kamuya açık merkez bilgisine göre belirlendi. Örneğin Peak Games Türkiye merkezli sayıldı.</li>
+  </ul>
+
+  <div class="codehead"><p><span lang="en">Sample ratio check by exposure (DuckDB SQL, simplified from the project code)</span><span lang="tr">Maruz kalmaya göre örneklem oranı kontrolü (DuckDB SQL, proje kodundan sadeleştirildi)</span></p><button class="copy" type="button"><span lang="en">Copy</span><span lang="tr">Kopyala</span></button></div>
+<pre><code>SELECT could_reach_gate,
+       count(*) FILTER (WHERE arm = 'gate_30') AS n_gate30,
+       count(*) FILTER (WHERE arm = 'gate_40') AS n_gate40
+FROM cookie
+GROUP BY could_reach_gate;</code></pre>
+  <div class="codehead"><p><span lang="en">Level difficulty with player skill and day noise held apart (R, lme4)</span><span lang="tr">Oyuncu becerisi ve gün gürültüsünden ayrılmış seviye zorluğu (R, lme4)</span></p><button class="copy" type="button"><span lang="en">Copy</span><span lang="tr">Kopyala</span></button></div>
+<pre><code>m &lt;- glmer(cbind(wins, fails) ~ 0 + level_f + (1 | player_id) + (1 | obs),
+           family = binomial, data = candy)</code></pre>
+  <div class="codehead"><p><span lang="en">Effect for all players from the balanced exposed group (Python, pandas)</span><span lang="tr">Dengeli maruz kalan gruptan tüm oyuncular için etki (Python, pandas)</span></p><button class="copy" type="button"><span lang="en">Copy</span><span lang="tr">Kopyala</span></button></div>
+<pre><code>exposed = df[df.could_reach_gate]
+d7 = exposed.groupby("arm").d7.mean()
+robust = df.could_reach_gate.mean() * (d7["gate_30"] - d7["gate_40"])</code></pre>
+  <h3 id="refs"><span lang="en">References</span><span lang="tr">Kaynakça</span></h3>
+  <p lang="en">Paper and book titles are given as published.</p>
+  <p lang="tr">Makale ve kitap adları yayımlandığı haliyle verildi.</p>
+  <p class="refh"><span lang="en">Data</span><span lang="tr">Veri</span></p>
+  <ul class="refs">
+    <li>Apple. <span lang="en">App Store RSS feeds: top grossing games (genre 6014), Puzzle chart (genre 7012) and customer reviews. Collected <span data-f="collected"></span>.</span><span lang="tr">App Store RSS akışları: en çok hasılat yapan oyunlar (tür 6014), Bulmaca listesi (tür 7012) ve kullanıcı yorumları. <span data-f="collected"></span> tarihinde toplandı.</span></li>
+    <li>Apple. <cite>iTunes Search API</cite>. <span lang="en">Lookup endpoint for ratings, versions and release dates.</span><span lang="tr">Puan, sürüm ve çıkış tarihi için lookup uç noktası.</span> <a href="https://performance-partners.apple.com/search-api"><span lang="en">Link</span><span lang="tr">Bağlantı</span></a></li>
+    <li>Candy Crush Saga <span lang="en">level data. OpenML dataset 43471, credited to DataCamp.</span><span lang="tr">seviye verisi. OpenML veri seti 43471, kaynak olarak DataCamp gösteriliyor.</span> <a href="https://www.openml.org/search?type=data&amp;id=43471"><span lang="en">Link</span><span lang="tr">Bağlantı</span></a></li>
+    <li>Cookie Cats <span lang="en">A/B test data (Tactile Entertainment). Public copy used here: robguilarr/ab_testing_cookie_cats on GitHub.</span><span lang="tr">A/B testi verisi (Tactile Entertainment). Burada kullanılan açık kopya: GitHub'da robguilarr/ab_testing_cookie_cats.</span> <a href="https://github.com/robguilarr/ab_testing_cookie_cats"><span lang="en">Link</span><span lang="tr">Bağlantı</span></a></li>
+    <li>Vanschoren, J., van Rijn, J. N., Bischl, B. &amp; Torgo, L. (2013). <cite>OpenML: networked science in machine learning</cite>. SIGKDD Explorations 15(2). <a href="https://doi.org/10.1145/2641190.2641198">DOI</a></li>
+  </ul>
+  <p class="refh"><span lang="en">Methods</span><span lang="tr">Yöntemler</span></p>
+  <ul class="refs">
+    <li>Bates, D., Mächler, M., Bolker, B. &amp; Walker, S. (2015). <cite>Fitting Linear Mixed-Effects Models Using lme4</cite>. Journal of Statistical Software 67(1). <a href="https://doi.org/10.18637/jss.v067.i01">DOI</a></li>
+    <li>Bouma, G. (2009). <cite>Normalized (Pointwise) Mutual Information in Collocation Extraction</cite>. Proceedings of GSCL 2009.</li>
+    <li>Brooks, M. E. <span lang="en">et al.</span><span lang="tr">vd.</span> (2017). <cite>glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling</cite>. The R Journal 9(2). <a href="https://doi.org/10.32614/RJ-2017-066">DOI</a></li>
+    <li>De Boeck, P. <span lang="en">et al.</span><span lang="tr">vd.</span> (2011). <cite>The Estimation of Item Response Models with the lmer Function from the lme4 Package in R</cite>. Journal of Statistical Software 39(12). <a href="https://doi.org/10.18637/jss.v039.i12">DOI</a></li>
+    <li>Deng, A. &amp; Hu, V. (2015). <cite>Diluted Treatment Effect Estimation for Trigger Analysis in Online Controlled Experiments</cite>. Proceedings of WSDM 2015. <a href="https://doi.org/10.1145/2684822.2685307">DOI</a></li>
+    <li>Efron, B. &amp; Tibshirani, R. J. (1993). <cite>An Introduction to the Bootstrap</cite>. Chapman &amp; Hall. <a href="https://doi.org/10.1201/9780429246593">DOI</a></li>
+    <li>Fabijan, A. <span lang="en">et al.</span><span lang="tr">vd.</span> (2019). <cite>Diagnosing Sample Ratio Mismatch in Online Controlled Experiments: A Taxonomy and Rules of Thumb for Practitioners</cite>. Proceedings of KDD 2019. <a href="https://doi.org/10.1145/3292500.3330722">DOI</a></li>
+    <li>Gelman, A. <span lang="en">et al.</span><span lang="tr">vd.</span> (2013). <cite>Bayesian Data Analysis</cite>. <span lang="en">3rd edition</span><span lang="tr">3. baskı</span>. CRC Press. <a href="https://doi.org/10.1201/b16018">DOI</a></li>
+    <li>Greene, D., O'Callaghan, D. &amp; Cunningham, P. (2014). <cite>How Many Topics? Stability Analysis for Topic Models</cite>. ECML PKDD 2014, Lecture Notes in Computer Science 8724. <a href="https://doi.org/10.1007/978-3-662-44848-9_32">DOI</a></li>
+    <li>Harrison, X. A. (2014). <cite>Using observation-level random effects to model overdispersion in count data in ecology and evolution</cite>. PeerJ 2, e616. <a href="https://doi.org/10.7717/peerj.616">DOI</a></li>
+    <li>Kohavi, R., Tang, D. &amp; Xu, Y. (2020). <cite>Trustworthy Online Controlled Experiments: A Practical Guide to A/B Testing</cite>. Cambridge University Press. <a href="https://doi.org/10.1017/9781108653985">DOI</a></li>
+    <li>Kuhn, H. W. (1955). <cite>The Hungarian method for the assignment problem</cite>. Naval Research Logistics Quarterly 2. <a href="https://doi.org/10.1002/nav.3800020109">DOI</a></li>
+    <li>Lau, J. H., Newman, D. &amp; Baldwin, T. (2014). <cite>Machine Reading Tea Leaves: Automatically Evaluating Topic Coherence and Topic Model Quality</cite>. Proceedings of EACL 2014. <a href="https://doi.org/10.3115/v1/E14-1056">DOI</a></li>
+    <li>Lee, D. D. &amp; Seung, H. S. (1999). <cite>Learning the parts of objects by non-negative matrix factorization</cite>. Nature 401. <a href="https://doi.org/10.1038/44565">DOI</a></li>
+    <li>Lipsitch, M., Tchetgen Tchetgen, E. &amp; Cohen, T. (2010). <cite>Negative Controls: A Tool for Detecting Confounding and Bias in Observational Studies</cite>. Epidemiology 21(3). <a href="https://doi.org/10.1097/EDE.0b013e3181d61eeb">DOI</a></li>
+    <li>McCullagh, P. (1980). <cite>Regression Models for Ordinal Data</cite>. Journal of the Royal Statistical Society, Series B 42(2). <a href="https://doi.org/10.1111/j.2517-6161.1980.tb01109.x">DOI</a></li>
+    <li>Monroe, B. L., Colaresi, M. P. &amp; Quinn, K. M. (2008). <cite>Fightin' Words: Lexical Feature Selection and Evaluation for Identifying the Content of Political Conflict</cite>. Political Analysis 16(4). <a href="https://doi.org/10.1093/pan/mpn018">DOI</a></li>
+    <li>Rasch, G. (1960). <cite>Probabilistic Models for Some Intelligence and Attainment Tests</cite>. Danish Institute for Educational Research, Copenhagen.</li>
+    <li>Salton, G. &amp; Buckley, C. (1988). <cite>Term-weighting approaches in automatic text retrieval</cite>. Information Processing &amp; Management 24(5). <a href="https://doi.org/10.1016/0306-4573(88)90021-0">DOI</a></li>
+    <li>Venables, W. N. &amp; Ripley, B. D. (2002). <cite>Modern Applied Statistics with S</cite>. <span lang="en">4th edition</span><span lang="tr">4. baskı</span>. Springer. <a href="https://doi.org/10.1007/978-0-387-21706-2">DOI</a></li>
+  </ul>
+  <p class="refh"><span lang="en">Software</span><span lang="tr">Yazılım</span></p>
+  <ul class="refs">
+    <li>Harris, C. R. <span lang="en">et al.</span><span lang="tr">vd.</span> (2020). <cite>Array programming with NumPy</cite>. Nature 585. <a href="https://doi.org/10.1038/s41586-020-2649-2">DOI</a></li>
+    <li>McKinney, W. (2010). <cite>Data Structures for Statistical Computing in Python</cite>. Proceedings of the 9th Python in Science Conference. <a href="https://doi.org/10.25080/Majora-92bf1922-00a">DOI</a></li>
+    <li>Pedregosa, F. <span lang="en">et al.</span><span lang="tr">vd.</span> (2011). <cite>Scikit-learn: Machine Learning in Python</cite>. Journal of Machine Learning Research 12. <a href="https://jmlr.org/papers/v12/pedregosa11a.html"><span lang="en">Link</span><span lang="tr">Bağlantı</span></a></li>
+    <li>Python Software Foundation (2023). <cite>Python 3.12</cite>. python.org. <a href="https://www.python.org/"><span lang="en">Link</span><span lang="tr">Bağlantı</span></a></li>
+    <li>R Core Team (2024). <cite>R: A Language and Environment for Statistical Computing</cite>. R Foundation for Statistical Computing, Vienna. <a href="https://www.R-project.org/"><span lang="en">Link</span><span lang="tr">Bağlantı</span></a></li>
+    <li>Raasveldt, M. &amp; Mühleisen, H. (2019). <cite>DuckDB: an Embeddable Analytical Database</cite>. Proceedings of SIGMOD 2019. <a href="https://doi.org/10.1145/3299869.3320212">DOI</a></li>
+    <li>Virtanen, P. <span lang="en">et al.</span><span lang="tr">vd.</span> (2020). <cite>SciPy 1.0: fundamental algorithms for scientific computing in Python</cite>. Nature Methods 17. <a href="https://doi.org/10.1038/s41592-019-0686-2">DOI</a></li>
+    <li><span lang="en">R packages</span><span lang="tr">R paketleri</span> <a href="https://CRAN.R-project.org/package=data.table">data.table</a> <span lang="en">and</span><span lang="tr">ve</span> <a href="https://CRAN.R-project.org/package=jsonlite">jsonlite</a> (CRAN).</li>
+  </ul>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <p lang="en">By Duru Ünalan, December 2026. Independent analysis of public data. It is not affiliated with or endorsed by any company or game named here. Names and trademarks belong to their owners. Built with Python, DuckDB SQL and R. <a href="https://duruunalan.com">duruunalan.com</a></p>
+  <p lang="tr">Hazırlayan: Duru Ünalan, Aralık 2026. Açık verilerin bağımsız analizi. Burada adı geçen hiçbir şirket ya da oyunla bağlantılı değildir ve onların onayını taşımaz. İsimler ve markalar sahiplerine aittir. Python, DuckDB SQL ve R ile hazırlandı. <a href="https://duruunalan.com">duruunalan.com</a></p>
+</div></footer>
+
+<div id="tip" role="tooltip" hidden></div>
+
+<script>
+{
+const D = window.DATA, F = window.FACTS, root = document.documentElement, tipEl = document.getElementById("tip");
+let LANG = "en";
+const T = (en, tr) => (LANG === "tr" ? tr : en);
+const esc = s => String(s).replace(/[&<>"']/g, ch => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[ch]));
+const nf = (x, d = 0) => (x < 0 && Math.abs(x) >= 0.5 * 10 ** -d ? "−" : "") + Math.abs(x).toLocaleString(LANG === "tr" ? "tr-TR" : "en-US", {minimumFractionDigits: d, maximumFractionDigits: d});
+const pct = (x, d = 0) => (LANG === "tr" ? "%" + nf(x * 100, d) : nf(x * 100, d) + "%");
+const pp = (x, d = 2) => (x > 0 ? "+" : "") + nf(x * 100, d) + (LANG === "tr" ? " puan" : " pp");
+const ppa = (x, d = 2) => nf(Math.abs(x) * 100, d) + (LANG === "tr" ? " puan" : " pp");
+const st = (x, d = 1) => nf(x, d) + "★";
+const rng = (a, b) => `${a} ${T("to", "ile")} ${b}`;
+const pval = p => (p < 0.001 ? T("p < 0.001", "p < 0,001") : "p = " + nf(p, p < 0.01 ? 3 : 2));
+const cname = cc => (D.market.stores[cc] || {})[LANG] || cc.toUpperCase();
+const meas = (() => { const cx = document.createElement("canvas").getContext("2d"); return (s, px = 13, w = 400) => { cx.font = `${w} ${px}px system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`; return cx.measureText(s).width; }; })();
+
+/* ── tooltip ── */
+function showTip(html, x, y) {
+  tipEl.innerHTML = html; tipEl.hidden = false;
+  const r = tipEl.getBoundingClientRect();
+  let left = x + 14, top = y + 14;
+  if (left + r.width > innerWidth - 8) left = Math.max(8, x - r.width - 14);
+  if (top + r.height > innerHeight - 8) top = Math.max(8, y - r.height - 14);
+  tipEl.style.left = left + "px"; tipEl.style.top = top + "px";
+}
+const hideTip = () => { tipEl.hidden = true; };
+const tipHtml = (title, rows) => `<b>${esc(title)}</b><table>${rows.map(([k, v]) => `<tr><td>${esc(k)}</td><td>${esc(v)}</td></tr>`).join("")}</table>`;
+
+/* ── tables ── */
+function tableHtml(head, rows, right = [], cls = "numtab") {
+  const c = i => (right.includes(i) ? ' class="r"' : "");
+  return `<div class="scroll"><table class="${cls}"><thead><tr>${head.map((h, i) => `<th${c(i)}>${esc(h)}</th>`).join("")}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((v, i) => `<td${c(i)}>${esc(v)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`;
+}
+
+/* ── chart registry ── */
+const charts = [];
+function chart(id, draw) {
+  const fig = document.getElementById(id); if (!fig) return;
+  const c = {fig, box: fig.querySelector(".plot"), draw, tips: [], lastW: 0, first: true};
+  c.tip = html => { c.tips.push(html); return c.tips.length - 1; };
+  c.table = (head, rows, right, cls) => { fig.querySelector(".tbl").innerHTML = tableHtml(head, rows, right, cls); };
+  const at = e => { const t = e.target.closest && e.target.closest("[data-t]"); return t && c.box.contains(t) ? t : null; };
+  const move = e => {
+    const t = at(e), xh = c.box.querySelector(".xh");
+    if (!t) { hideTip(); if (xh) xh.style.display = "none"; return; }
+    showTip(c.tips[+t.dataset.t], e.clientX, e.clientY);
+    if (xh && t.dataset.x) { xh.setAttribute("x1", t.dataset.x); xh.setAttribute("x2", t.dataset.x); xh.style.display = ""; }
+  };
+  c.box.addEventListener("pointermove", move);
+  c.box.addEventListener("pointerdown", move);
+  c.box.addEventListener("pointerleave", () => { hideTip(); const xh = c.box.querySelector(".xh"); if (xh) xh.style.display = "none"; });
+  c.box.addEventListener("focusin", e => { const t = at(e); if (!t) return; const r = t.getBoundingClientRect(); showTip(c.tips[+t.dataset.t], r.left + r.width / 2, r.top + 4); });
+  c.box.addEventListener("focusout", hideTip);
+  charts.push(c);
+  const ro = new ResizeObserver(() => { if (c.box.clientWidth !== c.lastW) render(c); });
+  ro.observe(c.box);
+}
+function render(c) {
+  const W = c.box.clientWidth; if (!W) return;
+  c.lastW = W; c.tips = [];
+  try { c.draw(c, W); } catch (err) { console.error(c.fig.id, err); c.box.textContent = T("This chart could not be drawn; the table view has every value.", "Bu grafik çizilemedi; tüm değerler tablo görünümünde."); }
+  if (c.first) { c.first = false; c.box.classList.add("anim"); setTimeout(() => c.box.classList.remove("anim"), 1400); }
+}
+const svgOpen = (W, H, label) => `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(label)}">`;
+const f1 = v => Math.round(v * 10) / 10;
+function hbar(x0, y, x1, h, r = 4) {
+  const w = x1 - x0; if (Math.abs(w) < 0.5) return "";
+  const k = Math.min(r, Math.abs(w), h / 2), s = w > 0 ? 1 : -1;
+  return `M${f1(x0)},${f1(y)}H${f1(x1 - s * k)}Q${f1(x1)},${f1(y)} ${f1(x1)},${f1(y + k)}V${f1(y + h - k)}Q${f1(x1)},${f1(y + h)} ${f1(x1 - s * k)},${f1(y + h)}H${f1(x0)}Z`;
+}
+function vbar(x, y0, y1, w, r = 4) {
+  const h = y1 - y0; if (Math.abs(h) < 0.5) return "";
+  const k = Math.min(r, Math.abs(h), w / 2), s = h < 0 ? -1 : 1;
+  return `M${f1(x)},${f1(y0)}V${f1(y1 - s * k)}Q${f1(x)},${f1(y1)} ${f1(x + k)},${f1(y1)}H${f1(x + w - k)}Q${f1(x + w)},${f1(y1)} ${f1(x + w)},${f1(y1 - s * k)}V${f1(y0)}Z`;
+}
+function ticks(lo, hi, n = 5) {
+  const raw = (hi - lo) / n, mag = 10 ** Math.floor(Math.log10(raw)), e = raw / mag;
+  const step = (e >= 7.5 ? 10 : e >= 3.5 ? 5 : e >= 1.5 ? 2 : 1) * mag, out = [];
+  for (let v = Math.ceil(lo / step - 1e-9) * step; v <= hi + 1e-9; v += step) out.push(+v.toFixed(10));
+  return out;
+}
+const legend = items => `<div class="lg">${items.map(([cls, label]) => `<span><i class="sw ${cls}"></i>${esc(label)}</span>`).join("")}</div>`;
+
+/* ── 0 · hero: expected stars per topic ── */
+chart("c-stars", (c, W) => {
+  const R = D.reviews.stars, avg = D.reviews.written_all;
+  const name = r => (LANG === "tr" ? r.tr : r.en);
+  const longest = Math.max(...R.map(r => meas(name(r), 13, 700)));
+  const stacked = longest > W * 0.44 || W < 480;
+  const labW = stacked ? 0 : longest + 14, rowH = stacked ? 46 : 34, top = 30, bot = 30;
+  const H = top + R.length * rowH + bot, x0 = labW + 14, x1 = W - 46;
+  const x = v => x0 + (v - 1) / 4 * (x1 - x0);
+  let s = svgOpen(W, H, T("Expected stars by review topic", "Konuya göre beklenen yıldız"));
+  for (let v = 1; v <= 5; v++) s += `<line class="grid" x1="${x(v)}" x2="${x(v)}" y1="${top - 6}" y2="${H - bot}"/><text x="${x(v)}" y="${H - bot + 19}" text-anchor="middle" class="num">${nf(v)}★</text>`;
+  s += `<line class="ref" x1="${x(avg)}" x2="${x(avg)}" y1="${top - 10}" y2="${H - bot}"/><text x="${x(avg)}" y="${top - 15}" text-anchor="middle" class="sm">${esc(T("Average written review ", "Ortalama yazılı yorum ") + st(avg))}</text>`;
+  R.forEach((r, i) => {
+    const yc = top + i * rowH + (stacked ? 30 : rowH / 2), em = r.topic === "t4" || r.topic === "t1";
+    s += stacked ? `<text x="${x0}" y="${yc - 13}" class="ink halo${em ? " em" : ""}">${esc(name(r))}</text>`
+                 : `<text x="${labW}" y="${yc + 4.5}" text-anchor="end" class="ink${em ? " em" : ""}">${esc(name(r))}</text>`;
+    const t = c.tip(tipHtml(name(r), [[T("Expected stars", "Beklenen yıldız"), st(r.est, 2)], [T("95% interval", "%95 aralık"), rng(st(r.lo, 2), st(r.hi, 2))], [T("Top words", "En sık kelimeler"), (D.reviews.terms[r.topic] || []).slice(0, 5).join(", ")]]));
+    s += `<g data-t="${t}" tabindex="0" style="--dx:${f1(x(avg) - x(r.est))}px"><rect class="hit" x="${x0 - 6}" y="${yc - rowH / 2}" width="${x1 - x0 + 12}" height="${rowH}"/><line class="l-ci" x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${yc}" y2="${yc}"/><circle class="f-s1 ring dot" cx="${x(r.est)}" cy="${yc}" r="6"/></g><text x="${W}" y="${yc + 4.5}" text-anchor="end" class="ink num">${esc(st(r.est))}</text>`;
+  });
+  c.box.innerHTML = s + "</svg>";
+  c.table([T("Topic", "Konu"), T("Expected stars", "Beklenen yıldız"), T("95% interval", "%95 aralık"), T("Top words", "En sık kelimeler")],
+    R.map(r => [name(r), st(r.est, 2), rng(st(r.lo, 2), st(r.hi, 2)), (D.reviews.terms[r.topic] || []).slice(0, 6).join(", ")]), [1, 2], "stack");
+});
+
+/* ── market: studio leaderboard (html rows) ── */
+chart("c-lead", (c, W) => {
+  const L = D.market.leaderboard, max = Math.max(...L.map(r => r.top10));
+  let h = legend([["s1", T("Based in Türkiye", "Türkiye merkezli")], ["mu", T("Other studios", "Diğer stüdyolar")]]) + '<div class="rows">';
+  L.forEach(r => {
+    const t = c.tip(tipHtml(r.studio, [[T("Top 10 slots", "İlk 10 sırası"), nf(r.top10)], [T("Top 100 slots", "İlk 100 sırası"), nf(r.top100)], [T("Countries charted", "Listede olduğu ülke"), nf(r.stores)], [T("Apps in a top 100", "İlk 100'deki uygulama"), nf(r.apps)], [T("Puzzle share of its top 100 slots", "İlk 100 sıralarında bulmaca payı"), pct(r.puzzle_share)]]));
+    h += `<div class="row" data-t="${t}" tabindex="0"><span class="lab">${esc(r.studio)}</span><span class="trk"><span class="bar ${r.turkish ? "s1" : "mu"}" style="width:${(r.top10 / max * 84).toFixed(2)}%"></span><span class="val">${nf(r.top10)}</span></span></div>`;
+  });
+  c.box.innerHTML = h + "</div>";
+  c.table([T("Studio", "Stüdyo"), T("Top 10 slots", "İlk 10 sırası"), T("Top 100 slots", "İlk 100 sırası"), T("Countries", "Ülke"), T("Apps", "Uygulama"), T("Puzzle share", "Bulmaca payı"), T("Based in Türkiye", "Türkiye merkezli")],
+    L.map(r => [r.studio, nf(r.top10), nf(r.top100), nf(r.stores), nf(r.apps), pct(r.puzzle_share), r.turkish ? T("Yes", "Evet") : T("No", "Hayır")]), [1, 2, 3, 4, 5]);
+});
+
+/* ── market: rank heatmap ── */
+const binRank = r => (r == null ? "i-none" : r <= 3 ? "i4" : r <= 10 ? "i3" : r <= 25 ? "i2" : r <= 50 ? "i1" : "i0");
+chart("c-heat", (c, W) => {
+  const G = D.market.heat.map(g => { const v = Object.values(g.ranks).filter(x => x != null).sort((a, b) => a - b); return {...g, med: v.length ? v[(v.length - 1) >> 1] : 999}; }).sort((a, b) => a.med - b.med);
+  const regions = D.market.regions, ncol = regions.reduce((a, [, cs]) => a + cs.length, 0), gap = 10;
+  const labW = Math.max(...G.map(g => meas(g.game, 13))) + 16;
+  const cw = Math.max(15, Math.min(24, Math.floor((W - labW - gap * (regions.length - 1)) / ncol)));
+  const vertical = cw < 22, ch = 24, top = vertical ? 62 : 46;
+  const Wn = labW + ncol * cw + gap * (regions.length - 1), Hn = top + G.length * ch + 2;
+  const RN = {americas: [["Americas", "Amerika"]], europe: [["Europe", "Avrupa"]], mea: [["Middle East and Africa", "Orta Doğu ve Afrika"], ["ME and Africa", "OD ve Afrika"], ["MEA", "ODA"]], apac: [["Asia Pacific", "Asya Pasifik"]]};
+  let s = svgOpen(Wn, Hn, T("Top grossing rank of eight puzzle games in 47 countries", "Sekiz bulmaca oyununun 47 ülkedeki hasılat sırası")), xc = labW;
+  const colX = {};
+  regions.forEach(([key, codes]) => {
+    const w = codes.length * cw;
+    const lab = RN[key].map(p => T(p[0], p[1])).find(l => meas(l, 12, 600) <= w - 2) || "";
+    s += `<text x="${xc}" y="13" class="ink sm em">${esc(lab)}</text><line class="axis" x1="${xc}" x2="${xc + w - 2}" y1="19" y2="19"/>`;
+    codes.forEach(cc => {
+      colX[cc] = xc;
+      s += vertical ? `<text transform="translate(${xc + cw / 2 + 4},${top - 6}) rotate(-90)" class="sm">${cc.toUpperCase()}</text>`
+                    : `<text x="${xc + cw / 2}" y="${top - 8}" text-anchor="middle" class="sm">${cc.toUpperCase()}</text>`;
+      xc += cw;
+    });
+    xc += gap;
+  });
+  G.forEach((g, ri) => {
+    const y = top + ri * ch;
+    s += `<text x="${labW - 10}" y="${y + ch / 2 + 4.5}" text-anchor="end" class="ink">${esc(g.game)}</text>`;
+    for (const [, codes] of regions) for (const cc of codes) {
+      const r = g.ranks[cc];
+      const t = c.tip(tipHtml(`${g.game} · ${cname(cc)}`, [[T("Top grossing rank", "Hasılat sırası"), r == null ? T("Not in the top 100", "İlk 100'de değil") : T("#" + nf(r), nf(r) + ".")], [T("Studio", "Stüdyo"), g.studio]]));
+      s += `<rect class="${binRank(r)}" x="${colX[cc] + 1}" y="${y + 1}" width="${cw - 2}" height="${ch - 2}" rx="3" data-t="${t}"/>`;
+    }
+  });
+  c.box.innerHTML = legend([["i4", T("Top 3", "İlk 3")], ["i3", T("4 to 10", "4 ile 10")], ["i2", T("11 to 25", "11 ile 25")], ["i1", T("26 to 50", "26 ile 50")], ["i0", T("51 to 100", "51 ile 100")], ["none", T("Not in the top 100", "İlk 100'de değil")]]) + s + "</svg>";
+  const order = regions.flatMap(([, cs]) => cs);
+  c.table([T("Country", "Ülke"), ...G.map(g => g.game)], order.map(cc => [cname(cc), ...G.map(g => (g.ranks[cc] == null ? ">100" : nf(g.ranks[cc])))]), G.map((_, i) => i + 1));
+});
+
+/* ── difficulty: tries per level ── */
+chart("c-diff", (c, W) => {
+  const L = D.difficulty.levels, narrow = W < 520, ml = 40, mr = narrow ? 12 : 82, top = 12, bot = 42, H = narrow ? 300 : 360;
+  const x = l => ml + (l - 1) / (L.length - 1) * (W - ml - mr);
+  const y = v => top + (1 - Math.log(v) / Math.log(100)) * (H - top - bot), step = (W - ml - mr) / (L.length - 1);
+  let s = svgOpen(W, H, T("Expected tries to clear each level", "Her seviyeyi geçmek için beklenen deneme"));
+  for (const v of [1, 2, 5, 10, 20, 50, 100]) s += `<line class="${v === 1 ? "axis" : "grid"}" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4.5}" text-anchor="end" class="num">${nf(v)}</text>`;
+  const up = L.map(l => `${f1(x(l.level))},${f1(y(1 / l.p10))}`), lo = L.map(l => `${f1(x(l.level))},${f1(y(1 / l.p90))}`).reverse();
+  s += `<path class="f-band" d="M${up.join("L")}L${lo.join("L")}Z"/><line class="xh" x1="0" x2="0" y1="${top}" y2="${H - bot}" style="display:none"/>`;
+  s += `<path class="l-s1" d="M${L.map(l => `${f1(x(l.level))},${f1(y(1 / l.p50))}`).join("L")}"/>`;
+  L.forEach(l => { s += `<circle class="f-s2 ring" cx="${x(l.level)}" cy="${y(1 / l.p_naive)}" r="4"/>`; });
+  L.forEach(l => { s += `<circle class="f-s1 ring" cx="${x(l.level)}" cy="${y(1 / l.p50)}" r="4.5"/>`; });
+  L.forEach(l => { if (!narrow || l.level % 2) s += `<text x="${x(l.level)}" y="${H - bot + 18}" text-anchor="middle" class="num">${l.level}</text>`; });
+  s += `<text x="${ml + (W - ml - mr) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Level", "Seviye"))}</text>`;
+  const last = L[L.length - 1];
+  if (!narrow) s += `<text x="${x(last.level) + 10}" y="${y(1 / last.p50) + 4.5}" class="ink">${esc(nf(1 / last.p50) + T(" tries", " deneme"))}</text>`;
+  L.forEach(l => {
+    const t = c.tip(tipHtml(T("Level ", "Seviye ") + l.level, [[T("Typical player", "Tipik oyuncu"), nf(1 / l.p50, 1) + T(" tries", " deneme")], [T("95% interval", "%95 aralık"), rng(nf(1 / l.p50_hi, 1), nf(1 / l.p50_lo, 1))], [T("Bottom 10% of skill", "Beceride en alt %10"), nf(1 / l.p10, 1)], [T("Top 10% of skill", "Beceride en üst %10"), nf(1 / l.p90, 1)], [T("Naive rate", "Basit oran"), nf(1 / l.p_naive, 1)], [T("Players", "Oyuncu"), nf(l.players)], [T("Attempts", "Deneme"), nf(l.attempts)]]));
+    s += `<rect class="hit" data-t="${t}" data-x="${f1(x(l.level))}" tabindex="0" x="${x(l.level) - step / 2}" y="${top}" width="${step}" height="${H - top - bot}"/>`;
+  });
+  c.box.innerHTML = legend([["ln s1", T("Typical player (median skill)", "Tipik oyuncu (medyan beceri)")], ["wash", T("Middle 80% of players", "Oyuncuların ortadaki %80'i")], ["dot s2", T("Naive rate (wins ÷ attempts)", "Basit oran (galibiyet ÷ deneme)")]]) + s + "</svg>";
+  c.table([T("Level", "Seviye"), T("Typical win rate", "Tipik kazanma oranı"), T("Typical tries", "Tipik deneme"), T("Bottom 10% tries", "En alt %10 deneme"), T("Top 10% tries", "En üst %10 deneme"), T("Naive tries", "Basit oran deneme"), T("Players", "Oyuncu"), T("Attempts", "Deneme")],
+    L.map(l => [l.level, pct(l.p50, 1), nf(1 / l.p50, 1), nf(1 / l.p10, 1), nf(1 / l.p90, 1), nf(1 / l.p_naive, 1), nf(l.players), nf(l.attempts)]), [1, 2, 3, 4, 5, 6, 7]);
+});
+
+/* ── difficulty: selection ── */
+const bandName = b => b.includes("-") ? b.replace("-", T(" to ", " ile ")) : b;
+chart("c-sel", (c, W) => {
+  const S = D.difficulty.selection, ml = 48, mr = 64, top = 14, H = 250, lo = 0.16, hi = 0.205, stp = (W - ml - mr) / S.length;
+  const stag = Math.max(...S.map(r => meas(bandName(r.band)))) > stp - 6, bot = stag ? 62 : 46;
+  const y = v => top + (1 - (v - lo) / (hi - lo)) * (H - top - bot), x = i => ml + stp * (i + 0.5);
+  let s = svgOpen(W, H, T("Player skill by furthest level reached", "Ulaşılan en ileri seviyeye göre oyuncu becerisi"));
+  for (const v of [0.16, 0.17, 0.18, 0.19, 0.2]) s += `<line class="grid" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4.5}" text-anchor="end" class="num">${pct(v)}</text>`;
+  S.forEach((r, i) => {
+    const t = c.tip(tipHtml(T("Furthest level ", "En ileri seviye ") + bandName(r.band), [[T("Players", "Oyuncu"), nf(r.players)], [T("Chance on a median level", "Medyan seviyede olasılık"), pct(r.p, 1)], [T("95% interval", "%95 aralık"), rng(pct(r.lo, 1), pct(r.hi, 1))]]));
+    s += `<g data-t="${t}" tabindex="0"><rect class="hit" x="${x(i) - stp / 2}" y="${top}" width="${stp}" height="${H - top - bot}"/><line class="l-ci" x1="${x(i)}" x2="${x(i)}" y1="${y(r.lo)}" y2="${y(r.hi)}"/><circle class="f-s1 ring" cx="${x(i)}" cy="${y(r.p)}" r="6"/></g><text x="${x(i)}" y="${H - bot + 18 + (stag && i % 2 ? 16 : 0)}" text-anchor="middle">${esc(bandName(r.band))}</text>`;
+    if (i === 0 || i === S.length - 1) s += `<text x="${x(i) + 12}" y="${y(r.p) + 4.5}" class="ink num halo">${esc(pct(r.p, 1))}</text>`;
+  });
+  s += `<text x="${ml + (W - ml - mr) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Furthest level reached", "Ulaşılan en ileri seviye"))}</text>`;
+  c.box.innerHTML = s + "</svg>";
+  c.table([T("Furthest level", "En ileri seviye"), T("Players", "Oyuncu"), T("Chance on a median level", "Medyan seviyede olasılık"), T("95% interval", "%95 aralık")], S.map(r => [bandName(r.band), nf(r.players), pct(r.p, 1), rng(pct(r.lo, 1), pct(r.hi, 1))]), [1, 2, 3]);
+});
+
+/* ── difficulty: waiting for lives ── */
+chart("c-lives", (c, W) => {
+  const V = D.difficulty.lives, narrow = W < 520;
+  const NM = {10: [["Bottom 10%", "En alt %10"], ["10th", "10."]], 25: [["25th percentile", "25. yüzdelik"], ["25th", "25."]], 50: [["Median", "Medyan"], ["Median", "Medyan"]], 75: [["75th percentile", "75. yüzdelik"], ["75th", "75."]], 90: [["Top 10%", "En üst %10"], ["90th", "90."]]};
+  const nmL = p => T(...NM[p][0]), nm = p => T(...NM[p][narrow ? 1 : 0]), hrs = v => nf(v) + T(" h", " sa");
+  const ml = 44, mr = 12, top = 14, bot = narrow ? 64 : 46, H = narrow ? 300 : 290, ymax = Math.ceil(Math.max(...V.map(v => v.wait90)) / 50) * 50;
+  const y = v => top + (1 - v / ymax) * (H - top - bot), stp = (W - ml - mr) / V.length, bw = Math.min(24, stp * 0.4);
+  let s = svgOpen(W, H, T("Hours waiting for lives", "Can için beklenen saat"));
+  for (const v of ticks(0, ymax, 4)) s += `<line class="${v ? "grid" : "axis"}" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4.5}" text-anchor="end" class="num">${nf(v)}</text>`;
+  V.forEach((v, i) => {
+    const cx = ml + stp * (i + 0.5), t = c.tip(tipHtml(nmL(v.pct), [[T("Tries to finish", "Bitirmek için deneme"), nf(v.tries)], [T("Hours waiting, median", "Bekleme saati, medyan"), nf(v.wait, 1)], [T("Hours waiting, 90th percentile", "Bekleme saati, 90. yüzdelik"), nf(v.wait90, 1)], [T("Total hours incl. play, median", "Oyun dahil toplam saat, medyan"), nf(v.total, 1)]]));
+    s += `<g data-t="${t}" tabindex="0"><rect class="hit" x="${cx - stp / 2}" y="${top}" width="${stp}" height="${H - top - bot}"/><path class="f-s1" d="${vbar(cx - bw / 2, y(0), y(v.wait), bw)}"/><line class="l-thin" x1="${cx}" x2="${cx}" y1="${y(v.wait)}" y2="${y(v.wait90)}"/><line class="l-thin" x1="${cx - 5}" x2="${cx + 5}" y1="${y(v.wait90)}" y2="${y(v.wait90)}"/></g>`;
+    s += narrow ? `<text x="${cx}" y="${H - bot + 34}" text-anchor="middle" class="ink num">${esc(hrs(v.wait))}</text>` : `<text x="${cx + bw / 2 + 5}" y="${y(v.wait) + 12}" class="ink num halo">${esc(hrs(v.wait))}</text>`;
+    s += `<text x="${cx}" y="${H - bot + 18}" text-anchor="middle">${esc(nm(v.pct))}</text>`;
+  });
+  s += `<text x="${ml + (W - ml - mr) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Player skill percentile", "Oyuncu beceri yüzdeliği"))}</text>`;
+  c.box.innerHTML = s + "</svg>";
+  c.table([T("Skill", "Beceri"), T("Tries", "Deneme"), T("Hours waiting, median", "Bekleme saati, medyan"), T("Hours waiting, 90th pct", "Bekleme saati, 90. yüzdelik"), T("Total hours, median", "Toplam saat, medyan")], V.map(v => [nmL(v.pct), nf(v.tries), nf(v.wait, 1), nf(v.wait90, 1), nf(v.total, 1)]), [1, 2, 3, 4]);
+});
+
+/* ── experiment: where the extra players are ── */
+chart("c-srm", (c, W) => {
+  const lim = 1000, edge = Math.ceil(Math.max(meas(nf(-lim)), meas("+" + nf(lim))) / 2) + 3;
+  const S = D.gate.strata, ml = edge, mr = edge, rowH = 70, top = 6, bot = 44, H = top + S.length * rowH + bot;
+  const x = v => ml + (v + lim) / (2 * lim) * (W - ml - mr);
+  const NM = {never: T("Fewer than 29 rounds: never met a gate", "29 turdan az: hiçbir kapıyla karşılaşmadı"), reach: T("29 rounds or more: could meet a gate", "29 tur ve üzeri: kapıyla karşılaşabilirdi")};
+  let s = svgOpen(W, H, T("Extra players in gate 40 by stratum", "Gruba göre 40. seviyedeki fazla oyuncu"));
+  const TK = [-1000, -500, 0, 500, 1000];
+  for (const v of TK) s += `<text x="${x(v)}" y="${H - bot + 18}" text-anchor="middle" class="num">${(v > 0 ? "+" : "") + nf(v)}</text>`;
+  S.forEach((r, i) => {
+    const y0 = top + i * rowH, band = 1.96 * Math.sqrt(r.n30 + r.n40), yb = y0 + 30;
+    for (const v of TK) s += `<line class="${v ? "grid" : "axis"}" x1="${x(v)}" x2="${x(v)}" y1="${y0 + 24}" y2="${y0 + rowH - (i === S.length - 1 ? 0 : 12)}"/>`;
+    const t = c.tip(tipHtml(NM[r.key], [[T("Gate 30", "30. seviye"), nf(r.n30)], [T("Gate 40", "40. seviye"), nf(r.n40)], [T("Difference", "Fark"), (r.gap > 0 ? "+" : "") + nf(r.gap)], [T("Fair coin 95% range", "Adil yazı tura %95 aralığı"), "±" + nf(band)], [T("Binomial test", "Binom testi"), pval(r.p)]]));
+    s += `<text x="${ml}" y="${y0 + 18}" class="ink">${esc(NM[r.key])}</text><g data-t="${t}" tabindex="0"><rect class="hit" x="${ml}" y="${y0 + 24}" width="${W - ml - mr}" height="30"/><rect class="f-chance" x="${x(-band)}" y="${yb - 4}" width="${x(band) - x(-band)}" height="26" rx="3"/><path class="f-s1" d="${hbar(x(0), yb + 1, x(r.gap), 16)}"/></g>`;
+    // Full label, then the short one; each tried past the bar and band, then inside the bar.
+    // If neither fits, the tooltip and table view carry the value.
+    const short = nf(Math.abs(r.gap)) + " " + (r.gap > 0 ? T("more", "fazla") : T("fewer", "eksik")), outX = Math.max(x(r.gap), x(band)) + 8;
+    for (const lab of [`${short} (${pval(r.p)})`, short]) {
+      const lw = meas(lab);
+      if (outX + lw <= W) { s += `<text x="${outX}" y="${yb + 13.5}" class="ink num halo" pointer-events="none">${esc(lab)}</text>`; break; }
+      if (r.gap > 0 && x(r.gap) - x(0) >= lw + 16) { s += `<text x="${x(r.gap) - 8 - lw}" y="${yb + 13.5}" class="on2 num" pointer-events="none">${esc(lab)}</text>`; break; }
+    }
+  });
+  s += `<text x="${(W) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Players in gate 40 minus players in gate 30", "Oyuncu farkı: 40. seviye eksi 30. seviye"))}</text>`;
+  c.box.innerHTML = legend([["s1", T("Observed difference", "Gözlenen fark")], ["chance", T("95% range under a fair coin flip", "Adil yazı turada %95 aralık")]]) + s + "</svg>";
+  c.table([T("Group", "Grup"), T("Gate 30", "30. seviye"), T("Gate 40", "40. seviye"), T("Difference", "Fark"), T("Binomial test", "Binom testi")], S.map(r => [NM[r.key], nf(r.n30), nf(r.n40), (r.gap > 0 ? "+" : "") + nf(r.gap), pval(r.p)]), [1, 2, 3, 4]);
+});
+
+/* ── experiment: fingerprint ── */
+chart("c-fp", (c, W) => {
+  const P = D.gate.fingerprint, n = P.bins.length, narrow = W < 560, ml = 40, mr = 8, top = 16, bot = 46, H = 310, lo = -12, hi = 24;
+  const y = v => top + (hi - v) / (hi - lo) * (H - top - bot), stp = (W - ml - mr) / n, bw = Math.min(14, stp * 0.62);
+  const x = i => ml + stp * i + (stp - bw) / 2, sig = i => P.diff_per_1000[i] - P.ci95[i] > 0 || P.diff_per_1000[i] + P.ci95[i] < 0;
+  const lab = i => (i === n - 1 ? P.start[i] + "+" : String(P.start[i]));
+  let s = svgOpen(W, H, T("Where players stop, gate 30 minus gate 40", "Oyuncular nerede bırakıyor, 30. eksi 40. seviye"));
+  for (const v of [-10, 0, 10, 20]) s += `<line class="${v ? "grid" : "axis"}" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4.5}" text-anchor="end" class="num">${(v > 0 ? "+" : "") + nf(v)}</text>`;
+  for (let i = 0; i < n; i++) {
+    const d = P.diff_per_1000[i], e = P.ci95[i];
+    const t = c.tip(tipHtml(T("Rounds ", "Tur ") + P.bins[i].replace("-", T(" to ", " ile ")), [[T("Gate 30, per 1,000", "30. seviye, 1.000'de"), nf(P.gate30_per_1000[i], 1)], [T("Gate 40, per 1,000", "40. seviye, 1.000'de"), nf(P.gate40_per_1000[i], 1)], [T("Difference", "Fark"), (d > 0 ? "+" : "") + nf(d, 1)], [T("95% interval", "%95 aralık"), rng((d - e > 0 ? "+" : "") + nf(d - e, 1), (d + e > 0 ? "+" : "") + nf(d + e, 1))]]));
+    s += `<g data-t="${t}" tabindex="0"><rect class="hit" x="${ml + stp * i}" y="${top}" width="${stp}" height="${H - top - bot}"/><path class="${sig(i) ? "f-s1" : "f-mu"}" d="${vbar(x(i), y(0), y(d), bw, 3)}"/><line class="l-thin" x1="${x(i) + bw / 2}" x2="${x(i) + bw / 2}" y1="${y(d - e)}" y2="${y(d + e)}"/></g>`;
+    if (i % (narrow ? 6 : 4) === 0 || i === n - 1) s += `<text x="${Math.min(x(i) + bw / 2, W - meas(lab(i)) / 2 - 1)}" y="${H - bot + 18}" text-anchor="middle" class="num">${esc(lab(i))}</text>`;
+  }
+  const pk = P.diff_per_1000.indexOf(Math.max(...P.diff_per_1000));
+  if (!narrow) s += `<text x="${x(pk + 1) + bw + 14}" y="${y(P.diff_per_1000[pk]) + 4}" class="ink halo">${esc(T("Gate 30 players stop here, right after the gate", "30. seviye oyuncuları burada, kapının hemen ardından bırakıyor"))}</text>`;
+  s += `<text x="${ml + (W - ml - mr) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Total rounds played", "Oynanan toplam tur"))}</text>`;
+  c.box.innerHTML = legend([["s1", T("Clear difference: 95% interval excludes zero", "Belirgin fark: %95 aralık sıfırı içermiyor")], ["mu", T("Within noise", "Gürültü içinde")]]) + s + "</svg>";
+  c.table([T("Rounds", "Tur"), T("Gate 30 per 1,000", "30. seviye, 1.000'de"), T("Gate 40 per 1,000", "40. seviye, 1.000'de"), T("Difference", "Fark"), T("95% ±", "%95 ±")], P.bins.map((b, i) => [b.replace("-", T(" to ", " ile ")), nf(P.gate30_per_1000[i], 1), nf(P.gate40_per_1000[i], 1), (P.diff_per_1000[i] > 0 ? "+" : "") + nf(P.diff_per_1000[i], 1), nf(P.ci95[i], 1)]), [1, 2, 3, 4]);
+});
+
+/* ── experiment: forest ── */
+chart("c-forest", (c, W) => {
+  const R = D.gate.forest;
+  const NM = {all: T("All players, raw", "Tüm oyuncular, ham"), placebo: T("Never met a gate: placebo, should be zero", "Kapıyla hiç karşılaşmayanlar: plasebo, sıfır olmalı"), exposed: T("Could meet a gate", "Kapıyla karşılaşabilenler"), robust: T("All players, corrected", "Tüm oyuncular, düzeltilmiş")};
+  const CL = {all: ["l-s2", "f-s2"], placebo: ["l-ink2", "f-ink2"], exposed: ["l-ink2", "f-ink2"], robust: ["l-s1", "f-s1"]};
+  const longest = Math.max(...R.map(r => meas(NM[r.key], 13))), stacked = longest > W * 0.42;
+  const labW = stacked ? 0 : longest + 16, top = 8, bot = 44;
+  const lo = -0.005, hi = 0.0225, x0 = labW + 12, x1 = W - 74, x = v => x0 + (v - lo) / (hi - lo) * (x1 - x0);
+  // Stacked labels that still do not fit wrap once, at the colon or the last space that fits.
+  const room = W - x0 - 2, wrap = str => {
+    if (!stacked || meas(str, 13, 700) <= room) return [str];
+    const k = str.indexOf(": "); if (k > 0) return [str.slice(0, k + 1), str.slice(k + 2)];
+    const ws = str.split(" "); let a = ws.length - 1; while (a > 1 && meas(ws.slice(0, a).join(" "), 13, 700) > room) a--;
+    return [ws.slice(0, a).join(" "), ws.slice(a).join(" ")];
+  };
+  let yy = top; const rows = R.map(r => { const lines = wrap(NM[r.key]), h = stacked ? 54 + (lines.length - 1) * 16 : 40, o = {r, lines, h, y0: yy}; yy += h; return o; });
+  const H = yy + bot;
+  let s = svgOpen(W, H, T("Day 7 retention difference estimates", "7. gün elde tutma farkı tahminleri"));
+  for (const v of [0, 0.005, 0.01, 0.015, 0.02]) s += `<line class="${v ? "grid" : "axis"}" x1="${x(v)}" x2="${x(v)}" y1="${top}" y2="${H - bot}"/><text x="${x(v)}" y="${H - bot + 18}" text-anchor="middle" class="num">${(v > 0 ? "+" : "") + nf(v * 100, 1)}</text>`;
+  rows.forEach(({r, lines, h: rowH, y0}) => {
+    const yc = y0 + (stacked ? rowH - 18 : rowH / 2), [lc, fc] = CL[r.key], em = r.key === "robust" ? " em" : "";
+    s += stacked ? `<text x="${x0}" y="${yc - 13 - (lines.length - 1) * 16}" class="ink halo${em}">${lines.map((l, j) => `<tspan x="${x0}" dy="${j ? 16 : 0}">${esc(l)}</tspan>`).join("")}</text>` : `<text x="${labW}" y="${yc + 4.5}" text-anchor="end" class="ink${em}">${esc(NM[r.key])}</text>`;
+    const t = c.tip(tipHtml(NM[r.key], [[T("Estimate", "Tahmin"), pp(r.est)], [T("95% interval", "%95 aralık"), rng(pp(r.lo), pp(r.hi))], [T("Players", "Oyuncu"), nf(r.n)]]));
+    s += `<g data-t="${t}" tabindex="0"><rect class="hit" x="${x0}" y="${yc - rowH / 2}" width="${x1 - x0}" height="${rowH}"/><line class="${lc}" x1="${x(r.lo)}" x2="${x(r.hi)}" y1="${yc}" y2="${yc}"/><circle class="${fc} ring" cx="${x(r.est)}" cy="${yc}" r="6"/></g><text x="${W}" y="${yc + 4.5}" text-anchor="end" class="ink num${r.key === "robust" ? " em" : ""}">${esc(pp(r.est))}</text>`;
+  });
+  s += `<text x="${x0 + (x1 - x0) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Percentage points", "Yüzde puan"))}</text>`;
+  c.box.innerHTML = s + "</svg>";
+  c.table([T("Estimate", "Tahmin"), T("Difference", "Fark"), T("95% interval", "%95 aralık"), T("Players", "Oyuncu")], R.map(r => [NM[r.key], pp(r.est), rng(pp(r.lo), pp(r.hi)), nf(r.n)]), [1, 2, 3], "stack");
+});
+
+/* ── experiment: waterfall ── */
+chart("c-water", (c, W) => {
+  const w = D.gate.waterfall;
+  const B = [{n: T("Raw gap", "Ham fark"), a: 0, b: w.naive, tot: true},
+             {n: T("Group mix", "Grup yapısı"), a: w.naive, b: w.naive - w.composition},
+             {n: T("Placebo gap", "Plasebo farkı"), a: w.reweighted, b: w.reweighted - w.placebo_noise},
+             {n: T("Corrected effect", "Düzeltilmiş etki"), a: 0, b: w.robust, tot: true}];
+  const ml = 44, mr = 12, top = 24, bot = 50, H = 300, ymax = 0.009, y = v => top + (1 - v / ymax) * (H - top - bot);
+  const stp = (W - ml - mr) / B.length, bw = 24, cx = i => ml + stp * (i + 0.5);
+  // Axis names: one line if each fits its slot, else two lines, else one line staggered over two rows.
+  const split = str => { const ws = str.split(" "), mid = Math.ceil(ws.length / 2); return ws.length > 1 ? [ws.slice(0, mid).join(" "), ws.slice(mid).join(" ")] : [str]; };
+  const fitsSlot = parts => parts.every(p => meas(p) <= stp - 8);
+  const mode = B.every(b => fitsSlot([b.n])) ? "one" : B.every(b => fitsSlot(split(b.n))) ? "two" : "stagger";
+  let s = svgOpen(W, H, T("Parts of the day 7 gap", "7. gün farkının parçaları"));
+  for (const v of [0, 0.002, 0.004, 0.006, 0.008]) s += `<line class="${v ? "grid" : "axis"}" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4.5}" text-anchor="end" class="num">${nf(v * 100, 1)}</text>`;
+  B.forEach((b, i) => {
+    const d = b.b - b.a, lab = b.tot ? pp(b.b) : ppa(d);
+    const t = c.tip(tipHtml(b.n, [[b.tot ? T("Percentage points", "Yüzde puan") : T("Removed", "Çıkarılan"), lab], [T("Share of the raw gap", "Ham farktaki payı"), pct(Math.abs(b.tot ? b.b : d) / w.naive)]]));
+    const path = b.tot ? vbar(cx(i) - bw / 2, y(0), y(b.b), bw) : `M${cx(i) - bw / 2},${y(b.a)}h${bw}V${y(b.b)}h${-bw}Z`;
+    s += `<g data-t="${t}" tabindex="0"><rect class="hit" x="${cx(i) - stp / 2}" y="${top}" width="${stp}" height="${H - top - bot}"/><path class="${b.tot ? "f-s1" : "f-mu"}" d="${path}"/></g>`;
+    s += `<text x="${cx(i)}" y="${b.tot ? y(b.b) - 8 : y(b.b) + 17}" text-anchor="middle" class="ink num halo">${esc(lab)}</text>`;
+    if (i < B.length - 1) s += `<line class="l-thin" x1="${cx(i) + bw / 2}" x2="${cx(i + 1) - bw / 2}" y1="${y(b.b)}" y2="${y(b.b)}" opacity=".5"/>`;
+    if (mode === "two") { const [a, z] = split(b.n); s += `<text x="${cx(i)}" y="${H - bot + 20}" text-anchor="middle"><tspan x="${cx(i)}">${esc(a)}</tspan>${z ? `<tspan x="${cx(i)}" dy="16">${esc(z)}</tspan>` : ""}</text>`; }
+    else { const hw = meas(b.n) / 2, tx = Math.min(Math.max(cx(i), hw + 1), W - hw - 1); s += `<text x="${tx}" y="${H - bot + 20 + (mode === "stagger" && i % 2 ? 16 : 0)}" text-anchor="middle">${esc(b.n)}</text>`; }
+  });
+  c.box.innerHTML = legend([["s1", T("Estimate", "Tahmin")], ["mu", T("Removed", "Çıkarılan")]]) + s + "</svg>";
+  c.table([T("Step", "Adım"), T("Percentage points", "Yüzde puan"), T("Share of the raw gap", "Ham farktaki payı")], B.map(b => [b.n, b.tot ? pp(b.b) : T(ppa(b.b - b.a) + " removed", ppa(b.b - b.a) + " çıkarıldı"), pct(Math.abs(b.tot ? b.b : b.b - b.a) / w.naive)]), [1, 2]);
+});
+
+/* ── reviews: written vs all-time ── */
+chart("c-dumb", (c, W) => {
+  const R = [...D.reviews.dumbbell].reverse(), labW = Math.max(...R.map(r => meas(r.game, 13))) + 14;
+  const rowH = 32, top = 6, bot = 40, H = top + R.length * rowH + bot, x0 = labW + 10, x1 = W - 14, x = v => x0 + (v - 1) / 4 * (x1 - x0);
+  let s = svgOpen(W, H, T("Written reviews against lifetime rating", "Yazılı yorumlar ve genel puan"));
+  for (let v = 1; v <= 5; v++) s += `<line class="grid" x1="${x(v)}" x2="${x(v)}" y1="${top}" y2="${H - bot}"/><text x="${x(v)}" y="${H - bot + 18}" text-anchor="middle" class="num">${nf(v)}★</text>`;
+  R.forEach((r, i) => {
+    const yc = top + i * rowH + rowH / 2;
+    const t = c.tip(tipHtml(r.game, [[T("Written reviews, mean", "Yazılı yorum ortalaması"), st(r.written, 2)], [T("Reviews", "Yorum"), nf(r.n)], [T("Share with 1 or 2 stars", "1 ya da 2 yıldız payı"), pct(r.low_share)], [T("Lifetime rating, US", "Genel puan, ABD"), st(r.lifetime, 2)], [T("Ratings behind it", "Puan sayısı"), nf(r.ratings)]]));
+    s += `<text x="${labW}" y="${yc + 4.5}" text-anchor="end" class="ink">${esc(r.game)}</text><g data-t="${t}" tabindex="0"><rect class="hit" x="${x0}" y="${yc - rowH / 2}" width="${x1 - x0}" height="${rowH}"/><line class="l-thin" x1="${x(r.written)}" x2="${x(r.lifetime)}" y1="${yc}" y2="${yc}"/><circle class="f-s1 ring" cx="${x(r.written)}" cy="${yc}" r="6"/><circle class="f-s2 ring" cx="${x(r.lifetime)}" cy="${yc}" r="6"/></g>`;
+  });
+  c.box.innerHTML = legend([["dot s1", T("Written reviews, last 12 months", "Yazılı yorumlar, son 12 ay")], ["dot s2", T("Lifetime rating, US store", "Genel puan, ABD mağazası")]]) + s + "</svg>";
+  c.table([T("Game", "Oyun"), T("Written reviews", "Yazılı yorumlar"), T("Reviews", "Yorum"), T("1 or 2 stars", "1 ya da 2 yıldız"), T("Lifetime rating", "Genel puan"), T("Ratings", "Puan sayısı")], R.map(r => [r.game, st(r.written, 2), nf(r.n), pct(r.low_share), st(r.lifetime, 2), nf(r.ratings)]), [1, 2, 3, 4, 5]);
+});
+
+/* ── reviews: fightin' words (html rows, shared scale) ── */
+chart("c-words", (c, W) => {
+  const lo = D.reviews.low.slice(0, 12), hi = D.reviews.high.slice(0, 12), max = Math.max(...lo.map(r => r.z), ...hi.map(r => r.z));
+  const panel = (rows, cls, title) => `<div><p class="pt"><i class="sw ${cls}"></i>${esc(title)}</p><div class="rows">${rows.map((r, i) => {
+    const em = r.term === "impossible" || r.term === "challenging", t = c.tip(tipHtml(r.term, [["z", nf(r.z, 1)], [T("Reviews using it", "Kullanan yorum"), nf(r.n)]]));
+    return `<div class="row" data-t="${t}" tabindex="0"><span class="lab${em ? " em" : ""}">${esc(r.term)}</span><span class="trk"><span class="bar ${cls}" style="width:${(r.z / max * 82).toFixed(2)}%"></span>${em || i === 0 ? `<span class="val">z ${nf(r.z, 1)}</span>` : ""}</span></div>`;
+  }).join("")}</div></div>`;
+  c.box.innerHTML = `<div class="pns">${panel(lo, "s1", T("1 and 2 star reviews", "1 ve 2 yıldızlı yorumlar"))}${panel(hi, "s2", T("4 and 5 star reviews", "4 ve 5 yıldızlı yorumlar"))}</div>`;
+  c.table(["#", T("1 and 2 stars", "1 ve 2 yıldız"), "z", T("4 and 5 stars", "4 ve 5 yıldız"), "z"], lo.map((r, i) => [i + 1, r.term, nf(r.z, 1), hi[i].term, nf(hi[i].z, 1)]), [0, 2, 4]);
+});
+
+/* ── reviews: topic by game heatmap ── */
+const binShare = v => (v < 0.05 ? 0 : v < 0.1 ? 1 : v < 0.2 ? 2 : v < 0.3 ? 3 : 4);
+const SHORT = {"Royal Match": "RM", "Royal Kingdom": "RK", "Candy Crush Saga": "CCS", "Candy Crush Soda": "CCSo", "Toon Blast": "TB", "Match Factory!": "MF", "Gardenscapes": "GS", "Homescapes": "HS"};
+chart("c-prev", (c, W) => {
+  const P = D.reviews.prevalence, G = P.games, Tp = P.topics, nm = t => P.names[t][LANG];
+  const longest = Math.max(...Tp.map(t => meas(nm(t), 13))), stacked = longest > W * 0.36 || W < 600;
+  const labW = stacked ? 0 : longest + 14, cw = (W - labW) / G.length, abbr = cw < 78, ch = 30;
+  const gname = g => (abbr ? SHORT[g] || g : g);
+  const head = abbr ? 24 : 40, rowH = stacked ? ch + 20 : ch, H = head + Tp.length * rowH + 4;
+  let s = svgOpen(W, H, T("Share of review text by topic and game", "Konu ve oyuna göre yorum metni payı"));
+  G.forEach((g, j) => {
+    const cx = labW + cw * (j + 0.5), words = gname(g).split(" "), two = !abbr && meas(gname(g), 12) > cw - 6 && words.length > 1, mid = Math.ceil(words.length / 2);
+    // keep the edge columns' names inside the chart
+    const hw = Math.max(...(two ? [words.slice(0, mid).join(" "), words.slice(mid).join(" ")] : [gname(g)]).map(z => meas(z, 12))) / 2, hx = Math.min(Math.max(cx, hw + 1), W - hw - 1);
+    s += two ? `<text x="${hx}" y="${head - 22}" text-anchor="middle" class="sm"><tspan x="${hx}">${esc(words.slice(0, mid).join(" "))}</tspan><tspan x="${hx}" dy="14">${esc(words.slice(mid).join(" "))}</tspan></text>` : `<text x="${hx}" y="${head - 8}" text-anchor="middle" class="sm">${esc(gname(g))}</text>`;
+  });
+  Tp.forEach((tp, i) => {
+    const y = head + i * rowH + (stacked ? 20 : 0);
+    s += stacked ? `<text x="0" y="${y - 6}" class="ink">${esc(nm(tp))}</text>` : `<text x="${labW - 10}" y="${y + ch / 2 + 4.5}" text-anchor="end" class="ink">${esc(nm(tp))}</text>`;
+    G.forEach((g, j) => {
+      const v = P.share[g][tp], b = binShare(v), t = c.tip(tipHtml(`${g} · ${nm(tp)}`, [[T("Share of review text", "Yorum metnindeki pay"), pct(v, 1)]]));
+      s += `<rect class="i${b}" x="${labW + cw * j + 1}" y="${y + 1}" width="${cw - 2}" height="${ch - 2}" rx="3" data-t="${t}"/>`;
+      if (b >= 3) s += `<text x="${labW + cw * (j + 0.5)}" y="${y + ch / 2 + 4.5}" text-anchor="middle" class="on${b} num" pointer-events="none">${esc(pct(v))}</text>`;
+    });
+  });
+  const key = abbr ? `<p class="small">${G.map(g => `${esc(SHORT[g])} ${esc(g)}`).join(" · ")}</p>` : "";
+  c.box.innerHTML = legend([["i0", T("Under 5%", "%5'ten az")], ["i1", T("5% to 10%", "%5 ile %10")], ["i2", T("10% to 20%", "%10 ile %20")], ["i3", T("20% to 30%", "%20 ile %30")], ["i4", T("30% or more", "%30 ve üzeri")]]) + s + "</svg>" + key;
+  c.table([T("Topic", "Konu"), ...G], Tp.map(tp => [nm(tp), ...G.map(g => pct(P.share[g][tp], 1))]), G.map((_, i) => i + 1));
+});
+
+/* ── methods: choosing K ── */
+chart("c-ksel", (c, W) => {
+  const S = D.reviews.selection, K = D.reviews.k, ml = 44, mr = 16, top = 22, bot = 44, H = 240, lo = 0.4, hi = 0.9;
+  const x = k => ml + (k - S[0].k) / (S[S.length - 1].k - S[0].k) * (W - ml - mr), y = v => top + (1 - (v - lo) / (hi - lo)) * (H - top - bot), stp = (W - ml - mr) / (S.length - 1);
+  let s = svgOpen(W, H, T("Topic stability by number of topics", "Konu sayısına göre kararlılık"));
+  for (const v of [0.4, 0.5, 0.6, 0.7, 0.8, 0.9]) s += `<line class="grid" x1="${ml}" x2="${W - mr}" y1="${y(v)}" y2="${y(v)}"/><text x="${ml - 8}" y="${y(v) + 4.5}" text-anchor="end" class="num">${nf(v, 1)}</text>`;
+  const up = S.map(r => `${f1(x(r.k))},${f1(y(Math.min(hi, r.stability + r.stability_sd)))}`), dn = S.map(r => `${f1(x(r.k))},${f1(y(Math.max(lo, r.stability - r.stability_sd)))}`).reverse();
+  s += `<path class="f-band" d="M${up.join("L")}L${dn.join("L")}Z"/><line class="xh" x1="0" x2="0" y1="${top}" y2="${H - bot}" style="display:none"/><path class="l-s1" d="M${S.map(r => `${f1(x(r.k))},${f1(y(r.stability))}`).join("L")}"/>`;
+  S.forEach(r => {
+    s += `<circle class="f-s1 ring" cx="${x(r.k)}" cy="${y(r.stability)}" r="${r.k === K ? 6.5 : 4}"/><text x="${x(r.k)}" y="${H - bot + 18}" text-anchor="middle" class="num">${r.k}</text>`;
+    const t = c.tip(tipHtml("K = " + r.k, [[T("Stability", "Kararlılık"), nf(r.stability, 3)], [T("Standard deviation", "Standart sapma"), nf(r.stability_sd, 3)], ["NPMI", nf(r.npmi, 3)]]));
+    s += `<rect class="hit" data-t="${t}" data-x="${f1(x(r.k))}" tabindex="0" x="${x(r.k) - stp / 2}" y="${top}" width="${stp}" height="${H - top - bot}"/>`;
+  });
+  const best = S.find(r => r.k === K);
+  s += `<text x="${x(K)}" y="${y(best.stability) - 14}" text-anchor="middle" class="ink em">K = ${K}</text><text x="${ml + (W - ml - mr) / 2}" y="${H - 4}" text-anchor="middle">${esc(T("Number of topics", "Konu sayısı"))}</text>`;
+  c.box.innerHTML = s + "</svg>";
+  c.table(["K", T("Stability", "Kararlılık"), T("Standard deviation", "Standart sapma"), "NPMI"], S.map(r => [r.k, nf(r.stability, 3), nf(r.stability_sd, 3), nf(r.npmi, 3)]), [0, 1, 2, 3]);
+});
+
+/* ── static tables that follow the language ── */
+const THEME = {
+  "Royal Match": ["Misleading ads, reduced rewards", "Yanıltıcı reklamlar, azaltılan ödüller"],
+  "Royal Kingdom": ["Ads that do not match the game", "Oyunla uyuşmayan reklamlar"],
+  "Candy Crush Saga": ["Crashes, gold bars, pop ups", "Çökmeler, altın külçeler, açılır pencereler"],
+  "Candy Crush Soda": ["No clear signature", "Belirgin bir imza yok"],
+  "Toon Blast": ["Champions League, boosters, paying for extra moves", "Champions League, güçlendiriciler, ekstra hamle için ödeme"],
+  "Match Factory!": ["No clear signature", "Belirgin bir imza yok"],
+  "Gardenscapes": ["Garden content, boosters, team chat removed", "Bahçe içeriği, güçlendiriciler, kaldırılan takım sohbeti"],
+  "Homescapes": ["A recent update, UK team chat, ultra hard levels", "Son güncelleme, Birleşik Krallık'ta takım sohbeti, ultra zor seviyeler"]};
+function staticTables() {
+  const sig = document.querySelector("#t-sig .tbl"), order = D.market.heat.map(h => h.game);
+  sig.innerHTML = tableHtml([T("Game", "Oyun"), T("Theme", "Tema"), T("Most distinctive words (z)", "En ayırt edici kelimeler (z)"), T("Signal", "Sinyal")], order.map(g => {
+    const w = D.reviews.signatures[g] || [], top1 = w.length ? w[0].z : 0;
+    const strength = top1 >= 4 ? T("Strong", "Güçlü") : top1 >= 3 ? T("Moderate", "Orta") : T("Weak", "Zayıf");
+    return [g, THEME[g] ? THEME[g][LANG === "tr" ? 1 : 0] : "", w.slice(0, 6).map(x => `${x.term} (${nf(x.z, 1)})`).join(", "), `${strength}, z ${nf(top1, 1)}`];
+  }), [], "stack sig");
+  const MN = {"level only (naive GLM)": ["Level only, no player term", "Yalnızca seviye, oyuncu terimi yok"], "level + player skill (Rasch)": ["Level and player skill (Rasch)", "Seviye ve oyuncu becerisi (Rasch)"], "Rasch + extra day-level noise": ["Rasch and a day term, used here", "Rasch ve gün terimi, burada kullanılan"]};
+  document.querySelector("#t-models .tbl").innerHTML = tableHtml([T("Model", "Model"), "AIC", "BIC", T("Dispersion", "Yayılım")], D.difficulty.models.map(m => [MN[m.model] ? MN[m.model][LANG === "tr" ? 1 : 0] : m.model, nf(m.aic), nf(m.bic), nf(m.dispersion, 2)]), [1, 2, 3]);
+}
+
+/* ── facts, language, copy ── */
+function fillFacts() {
+  for (const el of document.querySelectorAll("[data-f]")) {
+    const f = F[el.dataset.f]; if (!f) { console.warn("missing fact", el.dataset.f); continue; }
+    const host = el.closest("[lang]"), l = host && host.getAttribute("lang").slice(0, 2) === "tr" ? "tr" : "en";
+    el.textContent = f[l];
+  }
+}
+function setLang(l) {
+  LANG = l; root.lang = l; root.dataset.lang = l;
+  const M = window.META || {};
+  if (M[l]) document.title = M[l].title;
+  const brand = document.querySelector(".brand");
+  if (brand) brand.href = l === "tr" ? "https://duruunalan.com/tr" : "https://duruunalan.com/";
+  for (const b of document.querySelectorAll("[data-setlang]")) b.setAttribute("aria-pressed", String(b.dataset.setlang === l));
+  fillFacts(); staticTables(); hideTip();
+  for (const c of charts) render(c);
+  try { localStorage.setItem("pga-lang", l); } catch (e) { /* storage may be unavailable */ }
+}
+for (const b of document.querySelectorAll("[data-setlang]")) b.addEventListener("click", () => setLang(b.dataset.setlang));
+for (const b of document.querySelectorAll(".copy")) b.addEventListener("click", async () => {
+  const code = b.parentElement.nextElementSibling.textContent;
+  try { await navigator.clipboard.writeText(code); b.dataset.done = "1"; b.textContent = T("Copied", "Kopyalandı"); }
+  catch (e) { b.textContent = T("Select and copy", "Seçip kopyalayın"); }
+  setTimeout(() => { b.innerHTML = '<span lang="en">Copy</span><span lang="tr">Kopyala</span>'; }, 1800);
+});
+addEventListener("scroll", hideTip, {passive: true});
+let start = root.dataset.page || "en";
+if (root.dataset.page) {
+  // old links with ?lang=xx land on that language's own address
+  const q = new URLSearchParams(location.search).get("lang"), alt = q && document.querySelector('.langs a[hreflang="' + q + '"]');
+  if (alt && q !== root.dataset.page) location.replace(alt.href + location.hash);
+} else {
+  try {
+    const q = new URLSearchParams(location.search).get("lang") || (location.hash === "#tr" ? "tr" : "") || localStorage.getItem("pga-lang");
+    start = q === "tr" || q === "en" ? q : (navigator.language || "").toLowerCase().startsWith("tr") ? "tr" : "en";
+  } catch (e) { start = (navigator.language || "").toLowerCase().startsWith("tr") ? "tr" : "en"; }
+}
+setLang(start);
+}
+</script>
+</body>
+</html>

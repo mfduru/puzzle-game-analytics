@@ -1,0 +1,22 @@
+languages: {'en': 9835, 'fr': 130, 'es': 52}
+9835 reviews, 2266 terms, 1474 reviews empty after cleaning
+K= 5  stability=0.593 ±0.137  NPMI=0.108
+K= 6  stability=0.581 ±0.125  NPMI=0.120
+K= 7  stability=0.674 ±0.109  NPMI=0.104
+K= 8  stability=0.679 ±0.122  NPMI=0.106
+K= 9  stability=0.639 ±0.123  NPMI=0.093
+K=10  stability=0.626 ±0.079  NPMI=0.069
+K=11  stability=0.550 ±0.101  NPMI=0.078
+K=12  stability=0.593 ±0.079  NPMI=0.093
+K=13  stability=0.603 ±0.104  NPMI=0.094
+K=14  stability=0.612 ±0.086  NPMI=0.091
+chosen K = 8
+0 ads, misleading, fake, fake ads, ads level, different, annoying, misleading ads, downloaded, download, level ads, long
+1 level, hard, impossible, pass, coins, hard level, moves, pay, win, level hard, stuck, beat
+2 easy, easy level, learn, entertaining, easy hard, quick, hours, relax, graphics, puzzle, win, hard
+3 relaxing, mind, long, puzzles, calm, relax, annoying ads, stress, brain, annoying, calming, far
+4 money, spend, spend money, spending, spending money, pay, grab, money grab, win, unless, coins, impossible
+5 update, years, crash, team, stop, keeps, latest, latest update, long, fix, chat, anymore
+6 false, false ads, fake, ads false, add, save, fake ads, actual, different, ads actual, ads, shown
+7 boring, challenging, repetitive, misleading, ads boring, add, download, save, puzzles, quite, boring ads, challenges
+saved results/topics.json

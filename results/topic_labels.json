@@ -1,0 +1,23 @@
+{
+  "reference": "t5",
+  "names": {
+    "t0": "Misleading & intrusive ads",
+    "t1": "Hard levels, getting stuck",
+    "t2": "Easy to pick up",
+    "t3": "Relaxing brain break",
+    "t4": "Pay to progress",
+    "t5": "Updates, bugs & years of play",
+    "t6": "Not the game from the ads",
+    "t7": "Boring vs challenging"
+  },
+  "names_tr": {
+    "t0": "Yanıltıcı ve rahatsız edici reklamlar",
+    "t1": "Zor seviyeler, takılıp kalmak",
+    "t2": "Kolay öğrenilir, hızlı eğlence",
+    "t3": "Rahatlatan beyin molası",
+    "t4": "İlerlemek için ödeme baskısı",
+    "t5": "Güncellemeler, hatalar ve yılların oyuncusu",
+    "t6": "Reklamdaki oyun bu değil",
+    "t7": "Sıkıcı mı, zorlayıcı mı"
+  }
+}

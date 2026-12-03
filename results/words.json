@@ -1,0 +1,2032 @@
+{
+  "low_words": [
+    {
+      "group": "low",
+      "term": "money",
+      "n": 916,
+      "total": 1078,
+      "log_odds": 0.218468520770215,
+      "z": 6.04076971427
+    },
+    {
+      "group": "low",
+      "term": "impossible",
+      "n": 420,
+      "total": 475,
+      "log_odds": 0.265982688434053,
+      "z": 4.85283350731015
+    },
+    {
+      "group": "low",
+      "term": "pay",
+      "n": 414,
+      "total": 474,
+      "log_odds": 0.250517851384177,
+      "z": 4.57473552269271
+    },
+    {
+      "group": "low",
+      "term": "scam",
+      "n": 169,
+      "total": 176,
+      "log_odds": 0.375318251612054,
+      "z": 4.1040988798931
+    },
+    {
+      "group": "low",
+      "term": "false",
+      "n": 180,
+      "total": 193,
+      "log_odds": 0.334948457516117,
+      "z": 3.85857304734162
+    },
+    {
+      "group": "low",
+      "term": "spend",
+      "n": 435,
+      "total": 520,
+      "log_odds": 0.198232422432998,
+      "z": 3.81497557781266
+    },
+    {
+      "group": "low",
+      "term": "anymore",
+      "n": 221,
+      "total": 249,
+      "log_odds": 0.270000128539857,
+      "z": 3.56444964250212
+    },
+    {
+      "group": "low",
+      "term": "waste",
+      "n": 168,
+      "total": 184,
+      "log_odds": 0.306458291831806,
+      "z": 3.46089295833726
+    },
+    {
+      "group": "low",
+      "term": "ruined",
+      "n": 109,
+      "total": 113,
+      "log_odds": 0.381475241562707,
+      "z": 3.33914997693092
+    },
+    {
+      "group": "low",
+      "term": "fake",
+      "n": 136,
+      "total": 146,
+      "log_odds": 0.333095627950315,
+      "z": 3.33824902228759
+    },
+    {
+      "group": "low",
+      "term": "terrible",
+      "n": 107,
+      "total": 111,
+      "log_odds": 0.380523907997424,
+      "z": 3.3016953535096
+    },
+    {
+      "group": "low",
+      "term": "worse",
+      "n": 96,
+      "total": 98,
+      "log_odds": 0.40361388770492,
+      "z": 3.27863673799286
+    },
+    {
+      "group": "low",
+      "term": "ads",
+      "n": 1549,
+      "total": 2058,
+      "log_odds": 0.0827699779477071,
+      "z": 3.20535054832133
+    },
+    {
+      "group": "low",
+      "term": "update",
+      "n": 453,
+      "total": 560,
+      "log_odds": 0.159458868431838,
+      "z": 3.19787641979657
+    },
+    {
+      "group": "low",
+      "term": "shame",
+      "n": 105,
+      "total": 110,
+      "log_odds": 0.366643828586935,
+      "z": 3.17362464094668
+    },
+    {
+      "group": "low",
+      "term": "longer",
+      "n": 151,
+      "total": 167,
+      "log_odds": 0.293617631240718,
+      "z": 3.16448012668635
+    },
+    {
+      "group": "low",
+      "term": "grab",
+      "n": 108,
+      "total": 114,
+      "log_odds": 0.356127573473008,
+      "z": 3.14311056045729
+    },
+    {
+      "group": "low",
+      "term": "spending",
+      "n": 223,
+      "total": 260,
+      "log_odds": 0.227470113498872,
+      "z": 3.08481293303622
+    },
+    {
+      "group": "low",
+      "term": "greed",
+      "n": 81,
+      "total": 82,
+      "log_odds": 0.415766609858382,
+      "z": 3.08329375384151
+    },
+    {
+      "group": "low",
+      "term": "greedy",
+      "n": 116,
+      "total": 125,
+      "log_odds": 0.32790567586996,
+      "z": 3.04294582686109
+    },
+    {
+      "group": "low",
+      "term": "unless",
+      "n": 196,
+      "total": 226,
+      "log_odds": 0.240952771525392,
+      "z": 3.04153828371941
+    },
+    {
+      "group": "low",
+      "term": "deleting",
+      "n": 136,
+      "total": 150,
+      "log_odds": 0.297121029677084,
+      "z": 3.03341671240236
+    },
+    {
+      "group": "low",
+      "term": "stupid",
+      "n": 131,
+      "total": 144,
+      "log_odds": 0.301506102743191,
+      "z": 3.01418848768641
+    },
+    {
+      "group": "low",
+      "term": "rigged",
+      "n": 96,
+      "total": 101,
+      "log_odds": 0.36065387928906,
+      "z": 2.99402442803878
+    },
+    {
+      "group": "low",
+      "term": "boring",
+      "n": 216,
+      "total": 253,
+      "log_odds": 0.221869482304045,
+      "z": 2.97003865970354
+    },
+    {
+      "group": "low",
+      "term": "sucks",
+      "n": 107,
+      "total": 115,
+      "log_odds": 0.331405099885576,
+      "z": 2.94834759141159
+    },
+    {
+      "group": "low",
+      "term": "disappointed",
+      "n": 144,
+      "total": 162,
+      "log_odds": 0.271618284537777,
+      "z": 2.89159745056738
+    },
+    {
+      "group": "low",
+      "term": "deleted",
+      "n": 155,
+      "total": 176,
+      "log_odds": 0.259927545036579,
+      "z": 2.88856705506968
+    },
+    {
+      "group": "low",
+      "term": "misleading",
+      "n": 134,
+      "total": 150,
+      "log_odds": 0.277946809277203,
+      "z": 2.8449107741338
+    },
+    {
+      "group": "low",
+      "term": "purchase",
+      "n": 137,
+      "total": 154,
+      "log_odds": 0.2726240789428,
+      "z": 2.82935715842892
+    },
+    {
+      "group": "low",
+      "term": "worst",
+      "n": 88,
+      "total": 93,
+      "log_odds": 0.35437553176014,
+      "z": 2.8256212731366
+    },
+    {
+      "group": "low",
+      "term": "buy",
+      "n": 242,
+      "total": 290,
+      "log_odds": 0.19475153531634,
+      "z": 2.79985428806395
+    },
+    {
+      "group": "low",
+      "term": "powerups",
+      "n": 181,
+      "total": 211,
+      "log_odds": 0.227508517022732,
+      "z": 2.77937636038297
+    },
+    {
+      "group": "low",
+      "term": "bother",
+      "n": 66,
+      "total": 67,
+      "log_odds": 0.41161735025205,
+      "z": 2.7610604858851
+    },
+    {
+      "group": "low",
+      "term": "crash",
+      "n": 173,
+      "total": 202,
+      "log_odds": 0.225520821752542,
+      "z": 2.69632325303744
+    },
+    {
+      "group": "low",
+      "term": "ai",
+      "n": 75,
+      "total": 79,
+      "log_odds": 0.358899908005825,
+      "z": 2.6357158037679
+    },
+    {
+      "group": "low",
+      "term": "latest",
+      "n": 83,
+      "total": 89,
+      "log_odds": 0.334424304934728,
+      "z": 2.61618365807062
+    },
+    {
+      "group": "low",
+      "term": "boosters",
+      "n": 205,
+      "total": 245,
+      "log_odds": 0.197809667010021,
+      "z": 2.61295860265544
+    },
+    {
+      "group": "low",
+      "term": "lies",
+      "n": 69,
+      "total": 72,
+      "log_odds": 0.372039478206407,
+      "z": 2.60316885160593
+    },
+    {
+      "group": "low",
+      "term": "completely",
+      "n": 136,
+      "total": 156,
+      "log_odds": 0.247192067413772,
+      "z": 2.59035545350622
+    }
+  ],
+  "high_words": [
+    {
+      "group": "high",
+      "term": "love",
+      "n": 944,
+      "total": 1103,
+      "log_odds": 0.75408109802633,
+      "z": 21.0696960234147
+    },
+    {
+      "group": "high",
+      "term": "fun",
+      "n": 1185,
+      "total": 1846,
+      "log_odds": 0.460557545436635,
+      "z": 17.0599424316572
+    },
+    {
+      "group": "high",
+      "term": "great",
+      "n": 672,
+      "total": 842,
+      "log_odds": 0.66976981656434,
+      "z": 16.4953711877552
+    },
+    {
+      "group": "high",
+      "term": "good",
+      "n": 660,
+      "total": 974,
+      "log_odds": 0.503960133010696,
+      "z": 13.525085950912
+    },
+    {
+      "group": "high",
+      "term": "best",
+      "n": 355,
+      "total": 394,
+      "log_odds": 0.81171756658278,
+      "z": 13.4456271341325
+    },
+    {
+      "group": "high",
+      "term": "amazing",
+      "n": 204,
+      "total": 216,
+      "log_odds": 0.872911577712705,
+      "z": 10.6114521361043
+    },
+    {
+      "group": "high",
+      "term": "addictive",
+      "n": 221,
+      "total": 262,
+      "log_odds": 0.728339155384979,
+      "z": 9.93841813720019
+    },
+    {
+      "group": "high",
+      "term": "awesome",
+      "n": 138,
+      "total": 145,
+      "log_odds": 0.882785772254513,
+      "z": 8.77860904835772
+    },
+    {
+      "group": "high",
+      "term": "nice",
+      "n": 128,
+      "total": 152,
+      "log_odds": 0.725310811284985,
+      "z": 7.54009954035929
+    },
+    {
+      "group": "high",
+      "term": "relaxing",
+      "n": 134,
+      "total": 177,
+      "log_odds": 0.607141726328225,
+      "z": 6.89182681545265
+    },
+    {
+      "group": "high",
+      "term": "challenging",
+      "n": 116,
+      "total": 151,
+      "log_odds": 0.622300799228509,
+      "z": 6.51573421440207
+    },
+    {
+      "group": "high",
+      "term": "easy",
+      "n": 172,
+      "total": 272,
+      "log_odds": 0.438065974105544,
+      "z": 6.23242982442814
+    },
+    {
+      "group": "high",
+      "term": "brain",
+      "n": 77,
+      "total": 89,
+      "log_odds": 0.757312382857141,
+      "z": 6.00114552432618
+    },
+    {
+      "group": "high",
+      "term": "excellent",
+      "n": 60,
+      "total": 61,
+      "log_odds": 0.928952530215449,
+      "z": 5.94780206042968
+    },
+    {
+      "group": "high",
+      "term": "thank",
+      "n": 78,
+      "total": 96,
+      "log_odds": 0.683281852910487,
+      "z": 5.67062192218312
+    },
+    {
+      "group": "high",
+      "term": "recommend",
+      "n": 108,
+      "total": 165,
+      "log_odds": 0.467376527815156,
+      "z": 5.17156644720073
+    },
+    {
+      "group": "high",
+      "term": "entertaining",
+      "n": 64,
+      "total": 79,
+      "log_odds": 0.679819671770445,
+      "z": 5.11978236413878
+    },
+    {
+      "group": "high",
+      "term": "addicted",
+      "n": 61,
+      "total": 78,
+      "log_odds": 0.640819368527615,
+      "z": 4.81389821955775
+    },
+    {
+      "group": "high",
+      "term": "cool",
+      "n": 69,
+      "total": 94,
+      "log_odds": 0.574903789782646,
+      "z": 4.76801815383796
+    },
+    {
+      "group": "high",
+      "term": "perfect",
+      "n": 49,
+      "total": 57,
+      "log_odds": 0.749175883085994,
+      "z": 4.75549078223459
+    },
+    {
+      "group": "high",
+      "term": "helps",
+      "n": 48,
+      "total": 56,
+      "log_odds": 0.745619643213304,
+      "z": 4.69320318450236
+    },
+    {
+      "group": "high",
+      "term": "relax",
+      "n": 45,
+      "total": 51,
+      "log_odds": 0.781382845499635,
+      "z": 4.6729507238914
+    },
+    {
+      "group": "high",
+      "term": "review",
+      "n": 106,
+      "total": 174,
+      "log_odds": 0.406350124882874,
+      "z": 4.62968928264846
+    },
+    {
+      "group": "high",
+      "term": "favorite",
+      "n": 59,
+      "total": 77,
+      "log_odds": 0.618970455379535,
+      "z": 4.62908533327583
+    },
+    {
+      "group": "high",
+      "term": "satisfying",
+      "n": 44,
+      "total": 50,
+      "log_odds": 0.77801678347298,
+      "z": 4.60894235682818
+    },
+    {
+      "group": "high",
+      "term": "enjoy",
+      "n": 142,
+      "total": 257,
+      "log_odds": 0.330753572075102,
+      "z": 4.58918189902082
+    },
+    {
+      "group": "high",
+      "term": "bored",
+      "n": 61,
+      "total": 82,
+      "log_odds": 0.588316394171985,
+      "z": 4.55229112783334
+    },
+    {
+      "group": "high",
+      "term": "addicting",
+      "n": 51,
+      "total": 65,
+      "log_odds": 0.644258500839859,
+      "z": 4.41657278763205
+    },
+    {
+      "group": "high",
+      "term": "brilliant",
+      "n": 45,
+      "total": 55,
+      "log_odds": 0.690847263963234,
+      "z": 4.33607462742979
+    },
+    {
+      "group": "high",
+      "term": "super",
+      "n": 131,
+      "total": 242,
+      "log_odds": 0.315683007665196,
+      "z": 4.25132849733382
+    },
+    {
+      "group": "high",
+      "term": "highly",
+      "n": 42,
+      "total": 52,
+      "log_odds": 0.676188055358873,
+      "z": 4.13299583095198
+    },
+    {
+      "group": "high",
+      "term": "stress",
+      "n": 43,
+      "total": 54,
+      "log_odds": 0.660358202316107,
+      "z": 4.11969073481448
+    },
+    {
+      "group": "high",
+      "term": "stars",
+      "n": 112,
+      "total": 205,
+      "log_odds": 0.322245125354502,
+      "z": 3.99380229035531
+    },
+    {
+      "group": "high",
+      "term": "mind",
+      "n": 72,
+      "total": 116,
+      "log_odds": 0.421479446418424,
+      "z": 3.91855272753039
+    },
+    {
+      "group": "high",
+      "term": "keeps",
+      "n": 88,
+      "total": 152,
+      "log_odds": 0.365659807597862,
+      "z": 3.89876718009959
+    },
+    {
+      "group": "high",
+      "term": "enjoying",
+      "n": 57,
+      "total": 85,
+      "log_odds": 0.488553283422656,
+      "z": 3.87547768096012
+    },
+    {
+      "group": "high",
+      "term": "exciting",
+      "n": 30,
+      "total": 34,
+      "log_odds": 0.781210220565598,
+      "z": 3.81460537110094
+    },
+    {
+      "group": "high",
+      "term": "interesting",
+      "n": 45,
+      "total": 62,
+      "log_odds": 0.563407570120069,
+      "z": 3.79814587289292
+    },
+    {
+      "group": "high",
+      "term": "fantastic",
+      "n": 31,
+      "total": 36,
+      "log_odds": 0.751040680521589,
+      "z": 3.78774656835112
+    },
+    {
+      "group": "high",
+      "term": "hi",
+      "n": 32,
+      "total": 38,
+      "log_odds": 0.724232567229726,
+      "z": 3.76444522976817
+    }
+  ],
+  "game_words": [
+    {
+      "group": "Candy Crush Saga",
+      "term": "crash",
+      "n": 102,
+      "total": 173,
+      "log_odds": 0.577353516034388,
+      "z": 6.56476820373987
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "bars",
+      "n": 52,
+      "total": 69,
+      "log_odds": 0.79832254012623,
+      "z": 5.66024369374917
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "gold",
+      "n": 74,
+      "total": 140,
+      "log_odds": 0.495253689064016,
+      "z": 5.07391947905576
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "ups",
+      "n": 28,
+      "total": 44,
+      "log_odds": 0.638676673823342,
+      "z": 3.6537258906862
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "pop",
+      "n": 33,
+      "total": 62,
+      "log_odds": 0.499426618999956,
+      "z": 3.40484787482851
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "watching",
+      "n": 30,
+      "total": 56,
+      "log_odds": 0.503984149495776,
+      "z": 3.26526466676306
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "keeps",
+      "n": 32,
+      "total": 64,
+      "log_odds": 0.45637430416182,
+      "z": 3.16185392830866
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "music",
+      "n": 19,
+      "total": 30,
+      "log_odds": 0.634426839712723,
+      "z": 2.99743836305876
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "candies",
+      "n": 13,
+      "total": 17,
+      "log_odds": 0.812751725223055,
+      "z": 2.85655826475664
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "ipad",
+      "n": 20,
+      "total": 35,
+      "log_odds": 0.551493565553142,
+      "z": 2.82235830185954
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "lives",
+      "n": 62,
+      "total": 189,
+      "log_odds": 0.226337201031033,
+      "z": 2.67697807070026
+    },
+    {
+      "group": "Candy Crush Saga",
+      "term": "annoying",
+      "n": 52,
+      "total": 156,
+      "log_odds": 0.233361388877015,
+      "z": 2.5085595541699
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "bear",
+      "n": 11,
+      "total": 18,
+      "log_odds": 0.734499573504473,
+      "z": 2.69130966680252
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "moves",
+      "n": 51,
+      "total": 320,
+      "log_odds": 0.124349559504407,
+      "z": 1.87608813503141
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "screen",
+      "n": 14,
+      "total": 54,
+      "log_odds": 0.262302997197761,
+      "z": 1.64764683691627
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "bars",
+      "n": 16,
+      "total": 69,
+      "log_odds": 0.224745074320012,
+      "z": 1.59072236686888
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "close",
+      "n": 18,
+      "total": 99,
+      "log_odds": 0.15532711661847,
+      "z": 1.30797137383417
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "quit",
+      "n": 10,
+      "total": 42,
+      "log_odds": 0.233183612330549,
+      "z": 1.28863607446828
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "daily",
+      "n": 10,
+      "total": 43,
+      "log_odds": 0.225561584353303,
+      "z": 1.26041920594211
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "streak",
+      "n": 9,
+      "total": 37,
+      "log_odds": 0.24024180007723,
+      "z": 1.24687431288969
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "continue",
+      "n": 16,
+      "total": 92,
+      "log_odds": 0.144236669862789,
+      "z": 1.16946617332826
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "store",
+      "n": 10,
+      "total": 47,
+      "log_odds": 0.198229575886122,
+      "z": 1.155143573563
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "watch",
+      "n": 17,
+      "total": 104,
+      "log_odds": 0.129590042647632,
+      "z": 1.11533082337015
+    },
+    {
+      "group": "Candy Crush Soda",
+      "term": "row",
+      "n": 8,
+      "total": 35,
+      "log_odds": 0.220030165398801,
+      "z": 1.10870919217474
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "garden",
+      "n": 23,
+      "total": 26,
+      "log_odds": 0.976093555635402,
+      "z": 4.16621025035168
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "rainbow",
+      "n": 22,
+      "total": 31,
+      "log_odds": 0.732933333330575,
+      "z": 3.49937858499911
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "flowers",
+      "n": 14,
+      "total": 16,
+      "log_odds": 0.962202147845937,
+      "z": 3.22732411601973
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "chat",
+      "n": 39,
+      "total": 89,
+      "log_odds": 0.369269610948521,
+      "z": 3.01439612699164
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "removed",
+      "n": 29,
+      "total": 67,
+      "log_odds": 0.361934696615707,
+      "z": 2.5630817350716
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "team",
+      "n": 51,
+      "total": 167,
+      "log_odds": 0.190734701905668,
+      "z": 2.1165684422676
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "recent",
+      "n": 28,
+      "total": 77,
+      "log_odds": 0.2691550841893,
+      "z": 2.03693194841739
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "taken",
+      "n": 25,
+      "total": 66,
+      "log_odds": 0.289476741759025,
+      "z": 2.02998891124641
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "event",
+      "n": 28,
+      "total": 79,
+      "log_odds": 0.256762239149785,
+      "z": 1.96707331282657
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "update",
+      "n": 110,
+      "total": 453,
+      "log_odds": 0.105665566038365,
+      "z": 1.91882110577011
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "powerups",
+      "n": 52,
+      "total": 181,
+      "log_odds": 0.16611747848804,
+      "z": 1.9159061121953
+    },
+    {
+      "group": "Gardenscapes",
+      "term": "boosters",
+      "n": 57,
+      "total": 205,
+      "log_odds": 0.153553982367516,
+      "z": 1.88304858137072
+    },
+    {
+      "group": "Homescapes",
+      "term": "update",
+      "n": 149,
+      "total": 453,
+      "log_odds": 0.215124660228521,
+      "z": 3.93936892212598
+    },
+    {
+      "group": "Homescapes",
+      "term": "uk",
+      "n": 31,
+      "total": 52,
+      "log_odds": 0.571327177078553,
+      "z": 3.56059895698215
+    },
+    {
+      "group": "Homescapes",
+      "term": "chat",
+      "n": 44,
+      "total": 89,
+      "log_odds": 0.435628490724526,
+      "z": 3.55908913271086
+    },
+    {
+      "group": "Homescapes",
+      "term": "house",
+      "n": 18,
+      "total": 24,
+      "log_odds": 0.779204455607952,
+      "z": 3.2596461025221
+    },
+    {
+      "group": "Homescapes",
+      "term": "ultra",
+      "n": 24,
+      "total": 39,
+      "log_odds": 0.596972106900877,
+      "z": 3.21905400874566
+    },
+    {
+      "group": "Homescapes",
+      "term": "years",
+      "n": 113,
+      "total": 404,
+      "log_odds": 0.14763337830072,
+      "z": 2.54197293247533
+    },
+    {
+      "group": "Homescapes",
+      "term": "obstacles",
+      "n": 10,
+      "total": 15,
+      "log_odds": 0.665706912430326,
+      "z": 2.21902304143442
+    },
+    {
+      "group": "Homescapes",
+      "term": "powerups",
+      "n": 56,
+      "total": 181,
+      "log_odds": 0.18749121746342,
+      "z": 2.16678539995877
+    },
+    {
+      "group": "Homescapes",
+      "term": "ruined",
+      "n": 38,
+      "total": 109,
+      "log_odds": 0.240346424309499,
+      "z": 2.1620150311437
+    },
+    {
+      "group": "Homescapes",
+      "term": "coins",
+      "n": 100,
+      "total": 388,
+      "log_odds": 0.117354370046796,
+      "z": 1.97563192430802
+    },
+    {
+      "group": "Homescapes",
+      "term": "hard",
+      "n": 99,
+      "total": 390,
+      "log_odds": 0.11199668488593,
+      "z": 1.88947096380613
+    },
+    {
+      "group": "Homescapes",
+      "term": "changing",
+      "n": 12,
+      "total": 24,
+      "log_odds": 0.442574885106992,
+      "z": 1.87768621465207
+    },
+    {
+      "group": "Match Factory!",
+      "term": "ultra",
+      "n": 12,
+      "total": 39,
+      "log_odds": 0.369077532064431,
+      "z": 1.97961954441842
+    },
+    {
+      "group": "Match Factory!",
+      "term": "hard",
+      "n": 39,
+      "total": 390,
+      "log_odds": 0.0806769073729559,
+      "z": 1.32982367674552
+    },
+    {
+      "group": "Match Factory!",
+      "term": "past",
+      "n": 12,
+      "total": 89,
+      "log_odds": 0.129977888053867,
+      "z": 1.02997948906241
+    },
+    {
+      "group": "Match Factory!",
+      "term": "level",
+      "n": 95,
+      "total": 1442,
+      "log_odds": 0.0316319361578361,
+      "z": 0.995734853177642
+    },
+    {
+      "group": "Match Factory!",
+      "term": "loved",
+      "n": 9,
+      "total": 60,
+      "log_odds": 0.151374539349753,
+      "z": 0.987421585241349
+    },
+    {
+      "group": "Match Factory!",
+      "term": "items",
+      "n": 10,
+      "total": 75,
+      "log_odds": 0.127816139885258,
+      "z": 0.92953964907486
+    },
+    {
+      "group": "Match Factory!",
+      "term": "coins",
+      "n": 32,
+      "total": 388,
+      "log_odds": 0.0552428165144967,
+      "z": 0.905128907712041
+    },
+    {
+      "group": "Match Factory!",
+      "term": "cards",
+      "n": 10,
+      "total": 83,
+      "log_odds": 0.109540941243053,
+      "z": 0.836143019137091
+    },
+    {
+      "group": "Match Factory!",
+      "term": "card",
+      "n": 8,
+      "total": 64,
+      "log_odds": 0.115940154205401,
+      "z": 0.777750198375252
+    },
+    {
+      "group": "Match Factory!",
+      "term": "shame",
+      "n": 11,
+      "total": 105,
+      "log_odds": 0.0870832723610189,
+      "z": 0.74547828296791
+    },
+    {
+      "group": "Match Factory!",
+      "term": "impossible",
+      "n": 31,
+      "total": 420,
+      "log_odds": 0.0426303202253742,
+      "z": 0.725430571862295
+    },
+    {
+      "group": "Match Factory!",
+      "term": "frustrating",
+      "n": 15,
+      "total": 168,
+      "log_odds": 0.0648755781416872,
+      "z": 0.700396607697802
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "ads",
+      "n": 542,
+      "total": 1549,
+      "log_odds": 0.282600535584052,
+      "z": 9.58393998533155
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "save",
+      "n": 73,
+      "total": 146,
+      "log_odds": 0.476338587855878,
+      "z": 4.98451404910431
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "lies",
+      "n": 45,
+      "total": 69,
+      "log_odds": 0.679501227344376,
+      "z": 4.86294068913863
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "fake",
+      "n": 61,
+      "total": 136,
+      "log_odds": 0.407406000704274,
+      "z": 4.11217587286353
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "rocks",
+      "n": 16,
+      "total": 16,
+      "log_odds": 1.16849295991361,
+      "z": 3.81628202643031
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "saving",
+      "n": 36,
+      "total": 68,
+      "log_odds": 0.514888974422389,
+      "z": 3.67633583978834
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "false",
+      "n": 65,
+      "total": 180,
+      "log_odds": 0.29027489120285,
+      "z": 3.35820064895065
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "downloaded",
+      "n": 48,
+      "total": 122,
+      "log_odds": 0.333455509365635,
+      "z": 3.18163130328689
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "misleading",
+      "n": 51,
+      "total": 134,
+      "log_odds": 0.316262049885334,
+      "z": 3.16045627417689
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "different",
+      "n": 59,
+      "total": 179,
+      "log_odds": 0.247664120137422,
+      "z": 2.85101842116217
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "snake",
+      "n": 17,
+      "total": 28,
+      "log_odds": 0.618425470838587,
+      "z": 2.82674274212531
+    },
+    {
+      "group": "Royal Kingdom",
+      "term": "lie",
+      "n": 28,
+      "total": 65,
+      "log_odds": 0.383095320008228,
+      "z": 2.67196706727459
+    },
+    {
+      "group": "Royal Match",
+      "term": "ads",
+      "n": 323,
+      "total": 1549,
+      "log_odds": 0.101080191512425,
+      "z": 3.37959092905748
+    },
+    {
+      "group": "Royal Match",
+      "term": "misleading",
+      "n": 48,
+      "total": 134,
+      "log_odds": 0.302920698513487,
+      "z": 3.02317270227978
+    },
+    {
+      "group": "Royal Match",
+      "term": "reduced",
+      "n": 13,
+      "total": 28,
+      "log_odds": 0.444372824893442,
+      "z": 2.03579482205108
+    },
+    {
+      "group": "Royal Match",
+      "term": "saving",
+      "n": 23,
+      "total": 68,
+      "log_odds": 0.275591191859697,
+      "z": 1.9566365739454
+    },
+    {
+      "group": "Royal Match",
+      "term": "false",
+      "n": 46,
+      "total": 180,
+      "log_odds": 0.16346164283885,
+      "z": 1.8738638072262
+    },
+    {
+      "group": "Royal Match",
+      "term": "shown",
+      "n": 20,
+      "total": 59,
+      "log_odds": 0.276553266089191,
+      "z": 1.82902121173795
+    },
+    {
+      "group": "Royal Match",
+      "term": "save",
+      "n": 38,
+      "total": 146,
+      "log_odds": 0.169833219721094,
+      "z": 1.75433027285094
+    },
+    {
+      "group": "Royal Match",
+      "term": "rewards",
+      "n": 41,
+      "total": 162,
+      "log_odds": 0.160011826591215,
+      "z": 1.73970329071353
+    },
+    {
+      "group": "Royal Match",
+      "term": "true",
+      "n": 9,
+      "total": 21,
+      "log_odds": 0.396610284340566,
+      "z": 1.57221267831212
+    },
+    {
+      "group": "Royal Match",
+      "term": "decent",
+      "n": 8,
+      "total": 18,
+      "log_odds": 0.417796978541577,
+      "z": 1.53403088917381
+    },
+    {
+      "group": "Royal Match",
+      "term": "shows",
+      "n": 21,
+      "total": 73,
+      "log_odds": 0.207029116343114,
+      "z": 1.51645072939015
+    },
+    {
+      "group": "Royal Match",
+      "term": "today",
+      "n": 12,
+      "total": 35,
+      "log_odds": 0.281653264841593,
+      "z": 1.43510297925006
+    },
+    {
+      "group": "Toon Blast",
+      "term": "champions",
+      "n": 19,
+      "total": 22,
+      "log_odds": 1.05773579549955,
+      "z": 4.16837868780791
+    },
+    {
+      "group": "Toon Blast",
+      "term": "league",
+      "n": 20,
+      "total": 28,
+      "log_odds": 0.850734289885785,
+      "z": 3.85856805057072
+    },
+    {
+      "group": "Toon Blast",
+      "term": "disco",
+      "n": 14,
+      "total": 17,
+      "log_odds": 1.00117140420871,
+      "z": 3.49075359012431
+    },
+    {
+      "group": "Toon Blast",
+      "term": "coins",
+      "n": 71,
+      "total": 388,
+      "log_odds": 0.134424965091465,
+      "z": 2.24132246163386
+    },
+    {
+      "group": "Toon Blast",
+      "term": "extra",
+      "n": 45,
+      "total": 221,
+      "log_odds": 0.162826830765143,
+      "z": 2.05496901255972
+    },
+    {
+      "group": "Toon Blast",
+      "term": "videos",
+      "n": 10,
+      "total": 30,
+      "log_odds": 0.339633751282026,
+      "z": 1.60104885767564
+    },
+    {
+      "group": "Toon Blast",
+      "term": "moves",
+      "n": 52,
+      "total": 320,
+      "log_odds": 0.105386195082146,
+      "z": 1.59077311029899
+    },
+    {
+      "group": "Toon Blast",
+      "term": "forcing",
+      "n": 10,
+      "total": 34,
+      "log_odds": 0.286514339684435,
+      "z": 1.43313338113281
+    },
+    {
+      "group": "Toon Blast",
+      "term": "fun",
+      "n": 89,
+      "total": 661,
+      "log_odds": 0.0662743386950471,
+      "z": 1.43118644992347
+    },
+    {
+      "group": "Toon Blast",
+      "term": "purchased",
+      "n": 8,
+      "total": 27,
+      "log_odds": 0.289437135315481,
+      "z": 1.29040096664606
+    },
+    {
+      "group": "Toon Blast",
+      "term": "money",
+      "n": 113,
+      "total": 916,
+      "log_odds": 0.0502922706638014,
+      "z": 1.27596424774022
+    },
+    {
+      "group": "Toon Blast",
+      "term": "paying",
+      "n": 20,
+      "total": 107,
+      "log_odds": 0.139191954284688,
+      "z": 1.21945096500166
+    }
+  ],
+  "stars": [
+    {
+      "topic": "t0",
+      "expected_stars": 2.09184826335868,
+      "lo": 1.98349160447468,
+      "hi": 2.18165005502691,
+      "label": "Misleading & intrusive ads"
+    },
+    {
+      "topic": "t1",
+      "expected_stars": 2.61527530685956,
+      "lo": 2.51561972551151,
+      "hi": 2.72842905703618,
+      "label": "Hard levels, getting stuck"
+    },
+    {
+      "topic": "t2",
+      "expected_stars": 4.81577028560698,
+      "lo": 4.70880559481471,
+      "hi": 4.9037686977402,
+      "label": "Easy to pick up"
+    },
+    {
+      "topic": "t3",
+      "expected_stars": 4.96370433494427,
+      "lo": 4.91896000611652,
+      "hi": 4.99028161427072,
+      "label": "Relaxing brain break"
+    },
+    {
+      "topic": "t4",
+      "expected_stars": 1.75563712322858,
+      "lo": 1.6560471828023,
+      "hi": 1.85177803395902,
+      "label": "Pay to progress"
+    },
+    {
+      "topic": "t5",
+      "expected_stars": 3.06048375767052,
+      "lo": 2.95129479222882,
+      "hi": 3.12578038024153,
+      "label": "Updates, bugs & years of play"
+    },
+    {
+      "topic": "t6",
+      "expected_stars": 1.5930206618612,
+      "lo": 1.44801381247593,
+      "hi": 1.76992167142698,
+      "label": "Not the game from the ads"
+    },
+    {
+      "topic": "t7",
+      "expected_stars": 3.39024406564957,
+      "lo": 3.15251324058986,
+      "hi": 3.57781393081684,
+      "label": "Boring vs challenging"
+    }
+  ],
+  "prevalence": [
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t0",
+      "share": 0.134653556509241,
+      "se": 0.0109834422833246,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t0",
+      "share": 0.195398509808259,
+      "se": 0.00782247346916349,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t0",
+      "share": 0.2999812906621,
+      "se": 0.00915532244313889,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t0",
+      "share": 0.0849776908059535,
+      "se": 0.00718100306984826,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t0",
+      "share": 0.102701384249889,
+      "se": 0.00714078820508235,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t0",
+      "share": 0.121294437920965,
+      "se": 0.0094323734679343,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t0",
+      "share": 0.158661025087141,
+      "se": 0.0092615844293899,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t0",
+      "share": 0.123936917286456,
+      "se": 0.0069456269677367,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t1",
+      "share": 0.243636165058298,
+      "se": 0.0123850662455399,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t1",
+      "share": 0.203920482810633,
+      "se": 0.00653170121588992,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t1",
+      "share": 0.167576121849167,
+      "se": 0.00605341959582934,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t1",
+      "share": 0.249687114353102,
+      "se": 0.00937470786744373,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t1",
+      "share": 0.225972715865545,
+      "se": 0.00791807142755756,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t1",
+      "share": 0.246992937453747,
+      "se": 0.010618190028404,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t1",
+      "share": 0.192379337220343,
+      "se": 0.00817737632523088,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t1",
+      "share": 0.227961151212689,
+      "se": 0.00770156718280223,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t2",
+      "share": 0.0143052052779094,
+      "se": 0.00235548777447197,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t2",
+      "share": 0.0303763910022789,
+      "se": 0.00266013095710341,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t2",
+      "share": 0.0313009527488263,
+      "se": 0.00293220386723449,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t2",
+      "share": 0.0506556841874091,
+      "se": 0.00553318786167574,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t2",
+      "share": 0.0453351062007356,
+      "se": 0.00409816318882179,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t2",
+      "share": 0.0925001996516246,
+      "se": 0.00798546827078542,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t2",
+      "share": 0.0249623240717259,
+      "se": 0.00309671159733159,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t2",
+      "share": 0.03252577829762,
+      "se": 0.00329322575498839,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t3",
+      "share": 0.0310735473978658,
+      "se": 0.00528716154485537,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t3",
+      "share": 0.031344651001277,
+      "se": 0.00298799830261769,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t3",
+      "share": 0.0260873685664753,
+      "se": 0.00260088260948012,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t3",
+      "share": 0.0376683222779008,
+      "se": 0.0040209948791373,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t3",
+      "share": 0.0381613136569716,
+      "se": 0.00391451277352738,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t3",
+      "share": 0.061263496099281,
+      "se": 0.00613582763515269,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t3",
+      "share": 0.0290252714176665,
+      "se": 0.00358364247082097,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t3",
+      "share": 0.0457106918830895,
+      "se": 0.00432146377572764,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t4",
+      "share": 0.143924984038915,
+      "se": 0.00999543742408635,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t4",
+      "share": 0.181094567217458,
+      "se": 0.00676130451045804,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t4",
+      "share": 0.128381227948676,
+      "se": 0.00591696642715878,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t4",
+      "share": 0.214658684744312,
+      "se": 0.00925263972226149,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t4",
+      "share": 0.155017769049823,
+      "se": 0.00661742236038535,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t4",
+      "share": 0.148621768595299,
+      "se": 0.0080061173059365,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t4",
+      "share": 0.172814601881385,
+      "se": 0.00778074984479707,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t4",
+      "share": 0.124160642704286,
+      "se": 0.00553609106750264,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t5",
+      "share": 0.360071345904829,
+      "se": 0.0133289080467235,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t5",
+      "share": 0.1999313490226,
+      "se": 0.00652000303887504,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t5",
+      "share": 0.145266215985939,
+      "se": 0.00574017823496339,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t5",
+      "share": 0.257759837227021,
+      "se": 0.0095261111700671,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t5",
+      "share": 0.32494652531841,
+      "se": 0.00951431007338054,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t5",
+      "share": 0.201127216347705,
+      "se": 0.00889670911631801,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t5",
+      "share": 0.29133600017712,
+      "se": 0.00994614689387138,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t5",
+      "share": 0.36380266411314,
+      "se": 0.00904608197665601,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t6",
+      "share": 0.0226494923911609,
+      "se": 0.00277770200331599,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t6",
+      "share": 0.0631111136974934,
+      "se": 0.00378175283243865,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t6",
+      "share": 0.0898547833374767,
+      "se": 0.00453484791243097,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t6",
+      "share": 0.0272989892133867,
+      "se": 0.00299327812424502,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t6",
+      "share": 0.0420680250916027,
+      "se": 0.0031239319749056,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t6",
+      "share": 0.0324678168938577,
+      "se": 0.00308368798064371,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t6",
+      "share": 0.0624407349143766,
+      "se": 0.00475818848618389,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t6",
+      "share": 0.0227495402975246,
+      "se": 0.00172680625639847,
+      "n": 1235
+    },
+    {
+      "game": "Candy Crush Soda",
+      "topic": "t7",
+      "share": 0.0496857034217814,
+      "se": 0.00538473885646642,
+      "n": 491
+    },
+    {
+      "game": "Royal Match",
+      "topic": "t7",
+      "share": 0.0948229354400012,
+      "se": 0.00472587725946932,
+      "n": 1516
+    },
+    {
+      "game": "Royal Kingdom",
+      "topic": "t7",
+      "share": 0.111552038901338,
+      "se": 0.00492548661424135,
+      "n": 1416
+    },
+    {
+      "game": "Toon Blast",
+      "topic": "t7",
+      "share": 0.0772936771909148,
+      "se": 0.00604916830142401,
+      "n": 833
+    },
+    {
+      "game": "Homescapes",
+      "topic": "t7",
+      "share": 0.0657971605670236,
+      "se": 0.00410026171794607,
+      "n": 1141
+    },
+    {
+      "game": "Match Factory!",
+      "topic": "t7",
+      "share": 0.095732127037522,
+      "se": 0.00660868269437009,
+      "n": 753
+    },
+    {
+      "game": "Gardenscapes",
+      "topic": "t7",
+      "share": 0.0683807052302426,
+      "se": 0.00468372891017744,
+      "n": 976
+    },
+    {
+      "game": "Candy Crush Saga",
+      "topic": "t7",
+      "share": 0.0591526142051956,
+      "se": 0.00416128341388961,
+      "n": 1235
+    }
+  ],
+  "n_reviews_model": 8361,
+  "polr": [
+    {
+      "term": "t0",
+      "estimate": -1.1589843439076,
+      "se": 0.0949745240850197
+    },
+    {
+      "term": "t1",
+      "estimate": -0.503611723695523,
+      "se": 0.0937128934871226
+    },
+    {
+      "term": "t2",
+      "estimate": 3.17301297246614,
+      "se": 0.251512366873258
+    },
+    {
+      "term": "t3",
+      "estimate": 4.85234045984392,
+      "se": 0.359035861298157
+    },
+    {
+      "term": "t4",
+      "estimate": -1.68044813028395,
+      "se": 0.109157858692148
+    },
+    {
+      "term": "t6",
+      "estimate": -1.99376485673995,
+      "se": 0.196435342465725
+    },
+    {
+      "term": "t7",
+      "estimate": 0.373675886071387,
+      "se": 0.140540719192906
+    },
+    {
+      "term": "gameCandy Crush Soda",
+      "estimate": -0.162773319119411,
+      "se": 0.102607609099774
+    },
+    {
+      "term": "gameGardenscapes",
+      "estimate": -0.157026289748967,
+      "se": 0.0831810389159901
+    },
+    {
+      "term": "gameHomescapes",
+      "estimate": 0.0110075108505946,
+      "se": 0.0789211731162006
+    },
+    {
+      "term": "gameMatch Factory!",
+      "estimate": 1.15342611096104,
+      "se": 0.0923134941936681
+    },
+    {
+      "term": "gameRoyal Kingdom",
+      "estimate": 0.202848672774322,
+      "se": 0.0786370056088901
+    },
+    {
+      "term": "gameRoyal Match",
+      "estimate": 0.630887890539968,
+      "se": 0.0750517480039214
+    },
+    {
+      "term": "gameToon Blast",
+      "estimate": 0.771056436560656,
+      "se": 0.0871001989583128
+    },
+    {
+      "term": "storeca",
+      "estimate": -0.28605850856106,
+      "se": 0.0754548027546892
+    },
+    {
+      "term": "storegb",
+      "estimate": -0.0474105758516809,
+      "se": 0.0707595505322863
+    },
+    {
+      "term": "storeus",
+      "estimate": 0.109203940650892,
+      "se": 0.0692549686600135
+    },
+    {
+      "term": "1|2",
+      "estimate": -0.570566680265383,
+      "se": 0.0914399231297044
+    },
+    {
+      "term": "2|3",
+      "estimate": -0.0521241672664823,
+      "se": 0.0913099361359177
+    },
+    {
+      "term": "3|4",
+      "estimate": 0.505897311534078,
+      "se": 0.0915484845517813
+    },
+    {
+      "term": "4|5",
+      "estimate": 0.917426560796527,
+      "se": 0.0919905979856138
+    }
+  ]
+}

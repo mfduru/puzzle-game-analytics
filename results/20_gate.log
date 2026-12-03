@@ -1,0 +1,12 @@
+SRM p=0.0086 gap=789  by stratum: [(False, 823, 0.0005), (True, -34, 0.8577)]
+d1      all: 0.4482 vs 0.4423  diff +0.59 pp CI [-0.06 pp, +1.24 pp] p=0.0744  P(30 better)=0.964  n=44700/45489
+d1  exposed: 0.7971 vs 0.7992  diff -0.20 pp CI [-1.06 pp, +0.65 pp] p=0.6440  P(30 better)=0.323  n=16958/16924
+d1  placebo: 0.2349 vs 0.2308  diff +0.40 pp CI [-0.29 pp, +1.10 pp] p=0.2572  P(30 better)=0.872  n=27742/28565
+d7      all: 0.1902 vs 0.1820  diff +0.82 pp CI [+0.31 pp, +1.33 pp] p=0.0016  P(30 better)=0.999  n=44700/45489
+d7  exposed: 0.4340 vs 0.4243  diff +0.97 pp CI [-0.08 pp, +2.02 pp] p=0.0711  P(30 better)=0.965  n=16958/16924
+d7  placebo: 0.0412 vs 0.0384  diff +0.27 pp CI [-0.05 pp, +0.60 pp] p=0.0980  P(30 better)=0.951  n=27742/28565
+robust ITT d7: +0.36 pp CI [-0.05 pp, +0.76 pp] p_boot=0.0790  exposed share=0.372
+worst case d7 diff: [+0.49 pp, +2.22 pp]  plausible +0.56 pp
+QTE: {np.float64(0.1): np.float64(0.0), np.float64(0.2): np.float64(1.0), np.float64(0.3): np.float64(0.0), np.float64(0.4): np.float64(1.0), np.float64(0.5): np.float64(1.0), np.float64(0.6): np.float64(1.0), np.float64(0.7): np.float64(0.0), np.float64(0.75): np.float64(-2.0), np.float64(0.8): np.float64(-2.0), np.float64(0.85): np.float64(-2.0), np.float64(0.9): np.float64(1.0), np.float64(0.95): np.float64(2.0)}
+power: {'mde_d1_all': np.float64(0.93), 'mde_d7_all': np.float64(0.73), 'mde_d7_exposed': np.float64(1.51)}
+per 100k: {'d7_players_lost_naive': np.float64(820.1298315205913), 'd7_players_lost_robust': np.float64(361.0621092365675), 'd7_players_lost_robust_ci': [-46.65829690419983, 761.251963404883]}

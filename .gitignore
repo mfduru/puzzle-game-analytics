@@ -1,0 +1,8 @@
+# Raw and processed data are rebuilt by run_all.sh. Review text stays out of version control.
+data/raw/
+data/processed/
+report/site/
+*.part
+__pycache__/
+.Rhistory
+.DS_Store

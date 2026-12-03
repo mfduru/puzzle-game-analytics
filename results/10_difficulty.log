@@ -1,0 +1,39 @@
+                           model      aic      bic dispersion
+                          <char>    <num>    <num>      <num>
+1:        level only (naive GLM) 33867.07 33982.91   1.869307
+2:  level + player skill (Rasch) 33070.11 33193.68   1.361945
+3: Rasch + extra day-level noise 32959.04 33090.33   1.078518
+Warning message:
+In check_dep_version(dep_pkg = "TMB") : package version mismatch: 
+glmmTMB was built with TMB package version 1.9.19
+Current TMB package version is 1.9.23
+Please re-install glmmTMB from source or restore original ‘TMB’ package (see '?reinstalling' for more information)
+player skill sd (logit): 0.604  CI: 0.559 0.652  | day-level sd: 0.539  CI: 0.481 0.604 
+glmmTMB cross-check: 0.6038 0.5389 0 
+     band players  mean_skill          se p_at_median_level
+   <fctr>   <int>       <num>       <num>             <num>
+1:    1-4     258 -0.07004172 0.014996088         0.1710876
+2:    5-8    1930 -0.03949915 0.005202974         0.1754627
+3:   9-12    1499  0.02415734 0.007497885         0.1848633
+4:  13-14     269  0.09342209 0.020628417         0.1955292
+5:     15    2821  0.07597885 0.005019778         0.1928000
+                                       check  rows max_abs_diff_pp rank_corr
+                                      <char> <int>           <num>     <num>
+1: repair impossible rows (attempts := wins) 16822        1.679573 1.0000000
+2:          drop rows with 2+ wins (replays) 16406        2.637845 1.0000000
+3:     drop the day-level term (plain Rasch) 16698        3.113106 0.9964286
+   skill_percentile expected_tries tries_median wait_h_median wait_h_p90
+              <num>          <num>        <num>         <num>      <num>
+1:               10      280.67579          265       110.000    180.545
+2:               25      199.14821          190        76.225    122.905
+3:               50      137.54680          128        48.300     81.500
+4:               75       96.55234           92        32.075     53.650
+5:               90       71.52648           68        21.400     37.500
+   total_h_median hardest_level  hardest_p
+            <num>         <int>      <num>
+1:        123.250            15 0.01545531
+2:         85.725            15 0.02214628
+3:         54.700            15 0.03291230
+4:         36.675            15 0.04865163
+5:         24.800            15 0.06871108
+saved results/difficulty.json
