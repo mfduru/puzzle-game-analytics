@@ -1,0 +1,6 @@
+# Keep the GitHub language bar about the analysis code.
+# report/index.html is built by python/90_build_report.py from report/template.html.
+report/index.html linguist-generated
+report/template.html linguist-documentation
+# SQL is the data layer of the study, so count it too.
+*.sql linguist-detectable
